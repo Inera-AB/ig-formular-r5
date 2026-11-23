@@ -1,9 +1,10 @@
-*Detta är beskrivningen av [Domännamn] i tjänstedomänen [tjänstedomän/supportprocess]. Denna Implementation Guide (IG) är baserad på RIVTA 2.1 [R2] och regleras genom arkitekturella beslut [R1].*
+### Formulärtjänsten och tjänstekontraktet
 
-*Denna IG är en kravspecifikation. Den ska fungera som ett teknikneutralt, formellt regelverk som reglerar integrationskrav för parter (tjänstekonsumenter och tjänsteproducenter) som avser ansluta system för samverkan enligt denna IG. IG:n är också ett viktigt underlag för skapandet av de tekniska artefakterna (FHIR-profiler och StructureDefinitions).*
+Formulärtjänsten erbjuds i dag via tjänstekontraktet `infrastructure:eservicesupply:forminteraction` 2.1. FHIR-gränssnittet i den här IG:n ger anslutande vårdsystem samma funktioner med FHIR R5. Tjänstekontraktet finns kvar för befintliga konsumenter. Hur kontraktets interaktioner och element motsvaras i FHIR beskrivs på sidan [Mappning mot forminteraction 2.1](mapping-forminteraction.html).
 
-*Detta dokument kompletterar reglerna i de tekniska artefakterna. Tjänsteproducenter och tjänstekonsumenter ska med andra ord följa såväl de maskintolkbara reglerna i FHIR-profilerna, som de regler som uttrycks verbalt i detta dokument.*
+### Designprinciper
 
----
-
-> **Vägledning för författare:** Informationsunderlaget, användningsfall, roller och ansvar samt mappning till profiler beskrivs under Funktionellt (se [Informationsunderlag](information-basis.html), [Användningsfall](use-cases.html), [Roller och ansvar](roles-and-responsibilities.html) och [Mappning till profiler](mappings.html)). Tekniska detaljer om REST-anrop, sökparametrar och konformanskrav hör hemma under Implementering (se t.ex. [CapabilityStatement](capabilitystatement.html)).
+- **FHIR R5.** IG:n följer Ineras anvisning att använda R5 när inga externa krav på R4 finns.
+- **Standardelement före extensions.** Egna extensions används bara där R5 saknar ett element med rätt betydelse. Varje egen extension har ett motiverat designbeslut på mappningssidan.
+- **Svenska basprofiler.** HL7 Swedens basprofiler finns bara för R4. IG:n har därför egna R5-profiler för patient, vårdpersonal, medarbetaruppdrag och organisation som har samma begränsningar som basprofilerna. Se [Mappning till profiler](mappings.html#hl7-swedens-basprofiler).
+- **Versionerade mallar.** En formulärmall pekas alltid ut med url och version, eftersom mallversionen avgör hur ett svar ska tolkas.

@@ -1,12 +1,12 @@
-// External code systems
-Alias: $SCT = http://snomed.info/sct
-Alias: $LOINC = http://loinc.org
-Alias: $ICD10SE = http://hl7.org/fhir/sid/icd-10
-Alias: $v3-NullFlavor = http://terminology.hl7.org/CodeSystem/v3-NullFlavor
-
-// Swedish identifiers
+// Gemensamma alias för IG:n. Identifierarsystemen följer HL7 Swedens basprofiler (hl7se.fhir.base 1.1.0).
 Alias: $personnummer = http://electronichealth.se/identifier/personnummer
 Alias: $samordningsnummer = http://electronichealth.se/identifier/samordningsnummer
-
-// FHIR extensions
-Alias: $patient-birthPlace = http://hl7.org/fhir/StructureDefinition/patient-birthPlace
+Alias: $reservnummer = http://electronichealth.se/identifier/nationelltReservnummer
+Alias: $hsaid = urn:oid:1.2.752.29.4.19
+Alias: $orgnr = urn:oid:2.5.4.97
+Alias: $v2-0203 = http://terminology.hl7.org/CodeSystem/v2-0203
+Alias: $sct = http://snomed.info/sct
+Alias: $loinc = http://loinc.org
+Alias: $ucum = http://unitsofmeasure.org
+Alias: $usage-context-type = http://terminology.hl7.org/CodeSystem/usage-context-type
+Alias: $formid = https://fhir.inera.se/ig/formular-r5/NamingSystem/form-id

@@ -1,3 +1,6 @@
-*Om denna IG definierar formella CapabilityStatements, beskriv dem här och länka till respektive resurs. Ange vilken aktörsroll (t.ex. server/klient) varje CapabilityStatement representerar.*
+IG:n innehåller två CapabilityStatements som anger krav (`kind = requirements`):
 
-Fr.o.m. FHIR R5 kan `CapabilityStatement` uttrycka formella konformanskrav per roll via elementet `obligations`, som ett maskinläsbart alternativ eller komplement till de förväntningar som beskrivs under [Roller och ansvar](roles-and-responsibilities.html) under Funktionellt.
+- [Formulärtjänsten som FHIR-server](CapabilityStatement-formulartjansten-server.html): vad Formulärtjänsten ska erbjuda.
+- [Vårdsystem som FHIR-klient](CapabilityStatement-vardsystem-klient.html): vad ett anslutande vårdsystem minst ska klara.
+
+Formulärtjänstens faktiska förmåga anges av den CapabilityStatement som servern returnerar på `GET /metadata`. Den skapas av servern och skrivs inte för hand. Den anger kravet ovan i `instantiates`.

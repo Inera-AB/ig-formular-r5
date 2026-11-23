@@ -18,4 +18,6 @@ permissions:
 jobs:
   build:
     uses: Inera-AB/fhir-ig-workflows/.github/workflows/build.yml@v1
+    with:
+      tx-server: https://tx.fhir.org/r5
     secrets: inherit

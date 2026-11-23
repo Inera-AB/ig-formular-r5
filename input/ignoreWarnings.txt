@@ -1,22 +1,35 @@
 == Suppressed Messages ==
 
-# Display name for Sweden not available in sv-SE on tx server — acceptable
+# HL7 Swedens värdemängder är R4-resurser som inte kan läsas in i ett R5-bygge.
+# Se sidan Mappning till profiler, avsnittet HL7 Swedens basprofiler.
+%Unable to resolve value set 'http://hl7.se/fhir/ig/base/ValueSet/%
+%En definition kunde inte hittas för kanonisk URL 'http://hl7.se/fhir/ig/base/ValueSet/%
+
+# Bindningar som ärvs från FHIR R5-basresurserna till värdemängder som HL7 har märkt experimentella
+%som är experimentell, men denna%
+
+# SNOMED CT och LOINC har inga svenska visningstexter på den internationella terminologiservern.
+# Exemplen använder de engelska visningstexterna, som är giltiga.
+%for language(s) 'sv'. The display is%
+
+# Kodsystemen är inte nationellt fastställda och har därför ingen OID
+%should have an OID assigned to cater for possible use with OID based terminology systems%
+
+# Extensionen speglar HL7 Swedens adresstyp. Värdemängden kan inte läsas in i R5-bygget, så ett exempel kan inte valideras.
+The Implementation Guide contains no examples for this extension
+
+# Visningstext för Sverige finns inte på svenska på terminologiservern
 There are no valid display names found for the code urn:iso:std:iso:3166#SE
 
-# Auto-generated links in the IG narrative point to the canonical URL which is not live yet.
-# These will resolve once the IG is published at https://fhir.inera.se/ig/template
-The link 'StructureDefinition-IneraPatient.html' for "fake generated link for Implementation Guide" cannot be resolved
-The link 'Patient-IneraPatientExample.html' for "fake generated link for Implementation Guide" cannot be resolved
+# Nedladdningslänken pekar på den publicerade adressen, som inte finns i ett lokalt bygge
+The link 'https://fhir.inera.se/ig/formular-r5/package.tgz' for "Paket (tgz)" cannot be resolved
 
-# The download link is absolute against the canonical URL so that it stays
-# valid wherever the IG is served from. The publisher resolves canonical-
-# prefixed links against the local build, where the package sits at the output
-# root rather than under the canonical path, so it cannot verify this one.
-# A milestone release copies the published IG, package.tgz included, to the IG root.
-The link 'https://fhir.inera.se/ig/template/package.tgz' for "Paket (tgz)" cannot be resolved
-
-# Standard xhtml fragments not included — acceptable when using a custom local template
+# Standardfragment som Ineras grafiska profil inte använder
 The HTML fragment 'ip-statements.xhtml' is not included anywhere in the produced implementation guide
 An HTML fragment from the set [cross-version-analysis.xhtml, cross-version-analysis-inline.xhtml] is not included anywhere in the produced implementation guide
 An HTML fragment from the set [dependency-table.xhtml, dependency-table-short.xhtml, dependency-table-nontech.xhtml] is not included anywhere in the produced implementation guide
 The HTML fragment 'globals-table.xhtml' is not included anywhere in the produced implementation guide
+
+# Identifierarsystemen definieras av HL7 Swedens basprofiler (R4) och finns inte som NamingSystem i R5-bygget
+%Ingen definition kunde hittas för URL-värdet 'urn:oid:1.2.752.29.4.19'%
+%Ingen definition kunde hittas för URL-värdet 'http://electronichealth.se/identifier/personnummer'%

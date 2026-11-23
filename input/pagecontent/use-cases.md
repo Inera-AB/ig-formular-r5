@@ -1,9 +1,52 @@
-*Beskriv varje användningsfall som denna IG stöder. För varje användningsfall, förklara vad som utlöser det, vilka aktörer som deltar och vilket resultat det leder till.*
+Användningsfallen beskriver vad ett vårdsystem gör mot Formulärtjänsten. Aktörerna beskrivs på [Roller och ansvar](roles-and-responsibilities.html) och anropen i detalj på [REST-interaktioner och sökparametrar](rest-interactions.html).
 
-### [Användningsfallets namn]
+### Översikt
 
-*Beskriv användningsfallet. Exempel: "En vårdgivare behöver hämta en patients fasta kontakter för att avgöra vem som ska kontaktas vid en vårdhändelse."*
+<img src="flode.svg" alt="Vårdsystemet skapar eller hittar en mall, skapar ett utskick, invånaren besvarar formuläret i 1177 och vårdsystemet hämtar svaret." style="max-width:100%"/>
 
----
+### Skapa formulärmall
 
-> **Vägledning för författare:** Roller och ansvar för de aktörer som deltar i användningsfallen beskrivs under [Roller och ansvar](roles-and-responsibilities.html).
+Ett vårdsystem med behörighet skapar en mall med `POST Questionnaire`. Formulärtjänsten kontrollerar mallen mot profilen [formular-questionnaire](StructureDefinition-formular-questionnaire.html) och sparar den. En ändring av en publicerad mall görs med `PUT Questionnaire/{id}` och ger en ny mallversion.
+
+Motsvarar `SaveFormTemplate`.
+
+### Hitta och hämta formulärmall
+
+Vårdsystemet söker bland publicerade mallar, till exempel med `GET Questionnaire?status=active&title=hälsodeklaration`, och hämtar den mallversion som ska användas med `GET Questionnaire?url=…&version=…`. Mallens `url` och `version` används sedan i utskicket.
+
+Motsvarar `GetFormTemplates` och `GetFormTemplate`.
+
+### Skicka formulär till invånare
+
+Vårdsystemet skapar ett utskick med `POST ServiceRequest` enligt profilen [formular-request](StructureDefinition-formular-request.html). Utskicket anger mallen och mallversionen, patienten, beställaren och sista svarsdag. Det kan också ange hur länge formuläret ska sparas. Formulärtjänsten skapar formuläret, som invånaren därefter ser och besvarar i 1177.
+
+Vårdsystemet följer utskicket med `GET ServiceRequest/{id}`. När invånaren har skickat in sitt svar har utskicket statusen `completed`.
+
+Motsvarar `CreateFormRequest`.
+
+### Hämta formulärsvar
+
+Vårdsystemet hämtar svaret på ett utskick med `GET QuestionnaireResponse?based-on=ServiceRequest/{id}`. Svaret följer profilen [formular-response](StructureDefinition-formular-response.html) och anger vilken mallversion det gäller.
+
+Motsvarar `GetForms` och `GetForm`.
+
+### Gallra formulärsvar
+
+Vårdsystemet kan gallra ett svar med `DELETE QuestionnaireResponse/{id}`, till exempel när svaret har förts över till journalen. Det är den personuppgiftsansvarige som ansvarar för att formulären gallras.
+
+Hur länge formuläret ska sparas kan anges i utskicket. Anges inget datum sparas formuläret tills vidare.
+
+Tjänstekontraktet har ingen motsvarande interaktion.
+
+### Ingår inte
+
+Följande ingår inte i den här versionen av FHIR-gränssnittet. Motiveringen finns på sidan [Mappning mot forminteraction 2.1](mapping-forminteraction.html), under Interaktioner och i D-08.
+
+- Invånarens ifyllnad i 1177, inklusive sida för sida (`CreateForm`, `SaveForm`, `GetFormQuestionPage`, `SaveFormPage`).
+- Makulering av utskick (`CancelForm`). Ett makulerat utskick får statusen `revoked`, som vårdsystemet ser när det läser utskicket.
+- Borttag av mall (`DeleteFormTemplate`). En arkiverad mall har statusen `retired`.
+- Aviseringar till vårdsystemet när ett formulär har besvarats. Vårdsystemet läser i stället utskickets status.
+- Bild och video i mallen (`media`).
+- Beräkningar i mallen, det vill säga beräkningsformler som Drools-regler och resultaten av dem.
+- Matriser i mallen (`gridConfig`, `gridValue`).
+- Sidval och annat i mallen som bara styr hur formuläret visas och fylls i i 1177.

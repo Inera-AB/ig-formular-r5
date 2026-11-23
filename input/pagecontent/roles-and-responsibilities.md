@@ -1,21 +1,9 @@
-*Lista de system eller mänskliga roller som deltar i användningsfallen (se [Användningsfall](use-cases.html)). Beskriv för varje roll dess verksamhetsansvar i sammanhanget för denna IG — vem som ansvarar för vad, inte hur anropen tekniskt går till.*
 
-| Roll | Ansvar |
-|------|--------|
-| *[Rollens namn]* | *Beskriv rollen och ansvarsområdena för denna aktör.* |
-| *[Rollens namn]* | *Beskriv rollen och ansvarsområdena för denna aktör.* |
+| Aktör | Ansvar | Roll mot FHIR-gränssnittet |
+|---|---|---|
+| **Formulärtjänsten** (Inera) | Förvaltar mallar, skapar formulär från utskick, tar emot invånarens svar och sätter status | FHIR-server, se [krav på servern](CapabilityStatement-formulartjansten-server.html) |
+| **Vårdsystem** | Skapar eller hämtar mallar, skapar utskick, följer status, hämtar och gallrar svar | FHIR-klient, se [krav på klienten](CapabilityStatement-vardsystem-klient.html) |
+| **Invånare** | Besvarar formulär i 1177, själv eller som ombud | Använder inte FHIR-gränssnittet |
+| **Vårdpersonal** | Besvarar ibland ett formulär åt invånaren | Använder inte FHIR-gränssnittet. Anges som författare till svaret |
 
-*Ange för varje roll vad den förväntas kunna göra vid implementering av denna IG, t.ex. med HL7 FHIR:s terminologi för förmågor där det är lämpligt.*
-
-| Roll | Förväntning |
-|------|-------------|
-| *[Rollens namn]* | *Ange förväntningen, t.ex. "SHALL kunna producera en [Resurs] som uppfyller [Profil]."* |
-| *[Rollens namn]* | *Ange förväntningen, t.ex. "SHALL kunna konsumera och bearbeta en [Resurs] som uppfyller [Profil]."* |
-
-Fr.o.m. FHIR R5 kan `CapabilityStatement` uttrycka denna typ av förväntningar formellt via elementet `obligations`. Om denna IG definierar formella CapabilityStatements, se [CapabilityStatement](capabilitystatement.html) under Implementering.
-
-*Referera till eller återge kortfattat det arbetsflöde där dessa roller interagerar — vad som utlöser flödet, i vilken ordning rollerna agerar och vad resultatet blir. Se [Informationsunderlag](information-basis.html) för den fullständiga, auktoritativa beskrivningen.*
-
----
-
-> **Vägledning för författare:** Referera till relevanta nationella föreskrifter eller RIVTA-tjänstekontrakt där det är tillämpligt.
+Vem som har fyllt i ett formulär framgår av `QuestionnaireResponse.author`, se [aktörsmodellen](mappings.html#vem-som-fyllde-i-formuläret).

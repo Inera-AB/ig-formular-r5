@@ -1,21 +1,27 @@
-Denna sida beskriver informationsunderlaget som denna Implementation Guide bygger på. Detaljerade begrepps- och informationsmodeller, samt fullständiga processbeskrivningar, återfinns i den informationsspecifikation som anges nedan — de upprepas inte här för att undvika dubbeldokumentation som kan glida isär över tid.
-
-*Ange vilken informationsspecifikation denna IG baseras på.*
+IG:n bygger på informationsmodellen i tjänstekontraktet för formulärhantering. Informationsmodellen och begreppen beskrivs där och upprepas inte här.
 
 | | |
 |---|---|
-| **Informationsspecifikation** | *[Namn på informationsspecifikationen]([länk till publicerat dokument])* |
-| **Version** | *[Version/datum för den informationsspecifikation som denna IG realiserar]* |
+| **Tjänstekontrakt** | `infrastructure:eservicesupply:forminteraction` |
+| **Version** | 2.1 |
+| **Dokumentation** | Tjänstekontraktsbeskrivning (TKB) och arkitekturell beskrivning (AB) för domänen, som publiceras av Inera |
 
-**Länkar:**
+### Resurser och kopplingar
 
-- *[Länk till publicerad informationsspecifikation]*
-- *[Länk till begreppsmodell]*
-- *[Länk till informationsmodell]*
-- *[Länk till ev. externa mappningsdokument]*
+Formulärtjänstens information uttrycks med tre FHIR-resurser:
 
-Se [Mappning till profiler](mappings.html) för vilka delar av informationsspecifikationen som denna IG realiserar och eventuella avvikelser eller tillägg i FHIR-realiseringen.
+<img src="resurser.svg" alt="Formulärutskick och formulärsvar pekar på formulärmallen med url och version. Formulärsvaret pekar på formulärutskicket med basedOn." style="max-width:100%"/>
 
----
+| Begrepp i tjänstekontraktet | FHIR-resurs | Profil |
+|---|---|---|
+| Formulärmall (`FormTemplateType`) | `Questionnaire` | [formular-questionnaire](StructureDefinition-formular-questionnaire.html) |
+| Begäran om formulär (`FormRequestType`) | `ServiceRequest` | [formular-request](StructureDefinition-formular-request.html) |
+| Formulär med svar (`FormType`) | `QuestionnaireResponse` | [formular-response](StructureDefinition-formular-response.html) |
 
-> **Vägledning för författare:** Håll denna sida kort. Användningsfall samt roller och ansvar beskrivs under [Användningsfall](use-cases.html) och [Roller och ansvar](roles-and-responsibilities.html).
+| Koppling | Element |
+|---|---|
+| Utskick → mall | Extensionen [questionnaire-canonical](StructureDefinition-questionnaire-canonical.html), värde `<url>|<version>` |
+| Svar → mall | `QuestionnaireResponse.questionnaire`, värde `<url>|<version>` |
+| Svar → utskick | `QuestionnaireResponse.basedOn`. Saknas när invånaren själv har startat formuläret i 1177 |
+
+Hur begreppen i övrigt uttrycks i profilerna beskrivs på [Mappning till profiler](mappings.html).

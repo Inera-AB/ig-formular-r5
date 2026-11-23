@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 470" width="760" height="470" font-family="Arial, Helvetica, sans-serif" font-size="13">
+  <title>Flöde från mall till svar</title>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker></defs>
+  <rect width="760" height="470" fill="#fff"/>
+  <g stroke="#333" stroke-width="1.5" fill="#eef4f9">
+    <rect x="30" y="15" width="160" height="40" rx="5"/>
+    <rect x="300" y="15" width="160" height="40" rx="5"/>
+    <rect x="570" y="15" width="160" height="40" rx="5"/>
+  </g>
+  <g text-anchor="middle" font-weight="bold" fill="#111">
+    <text x="110" y="40">Vårdsystem</text><text x="380" y="40">Formulärtjänsten</text><text x="650" y="40">Invånare i 1177</text>
+  </g>
+  <g stroke="#999" stroke-dasharray="4 4"><line x1="110" y1="55" x2="110" y2="455"/><line x1="380" y1="55" x2="380" y2="455"/><line x1="650" y1="55" x2="650" y2="455"/></g>
+  <g stroke="#333" stroke-width="1.5" fill="none" marker-end="url(#a)">
+    <line x1="110" y1="95" x2="376" y2="95"/>
+    <line x1="110" y1="150" x2="376" y2="150"/>
+    <line x1="110" y1="205" x2="376" y2="205"/>
+    <line x1="380" y1="250" x2="646" y2="250"/>
+    <line x1="650" y1="295" x2="384" y2="295"/>
+    <line x1="110" y1="345" x2="376" y2="345"/>
+    <line x1="110" y1="400" x2="376" y2="400"/>
+  </g>
+  <g fill="#111">
+    <text x="120" y="88">1. Skapa mall (frivilligt): POST Questionnaire</text>
+    <text x="120" y="143">2. Hitta mall: GET Questionnaire?…</text>
+    <text x="120" y="198">3. Skapa utskick: POST ServiceRequest</text>
+    <text x="390" y="243">4. Formuläret visas i 1177</text>
+    <text x="390" y="288">5. Invånaren besvarar</text>
+    <text x="390" y="314" font-size="12" fill="#444">QuestionnaireResponse skapas,</text>
+    <text x="390" y="330" font-size="12" fill="#444">ServiceRequest.status = completed</text>
+    <text x="120" y="338">6. Följ status: GET ServiceRequest/{id}</text>
+    <text x="120" y="393">7. Hämta svar: GET QuestionnaireResponse?based-on=…</text>
+    <text x="120" y="440" font-size="12" fill="#444">8. Gallra (frivilligt): DELETE QuestionnaireResponse/{id}</text>
+  </g>
+</svg>

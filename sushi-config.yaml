@@ -1,12 +1,16 @@
-id: inera.core.template
-canonical: https://fhir.inera.se/ig/template
-name: IneraCoreTemplate
-title: "Inera FHIR Implementation Guide Template"
-description: "Mall för Ineras FHIR Implementation Guides."
+id: inera.blankett.formular-r5
+canonical: https://fhir.inera.se/ig/formular-r5
+name: IneraFormular
+title: "1177 formulärhantering (Formulärtjänsten) — FHIR R5 Implementation Guide"
+description: >
+  FHIR R5-profiler för anslutning av vårdsystem till Ineras Formulärtjänst (1177 formulärhantering):
+  formulärmallar (Questionnaire), formulärutskick (ServiceRequest) och formulärsvar (QuestionnaireResponse).
+  Gränssnittet motsvarar för anslutande vårdsystem tjänstekontraktet
+  infrastructure:eservicesupply:forminteraction 2.1.
 status: draft
-version: 2.3.0
-fhirVersion: 4.0.1
-copyrightYear: 2024+
+version: 1.0.0
+fhirVersion: 5.0.0
+copyrightYear: 2026+
 releaseLabel: ci-build
 license: CC0-1.0
 
@@ -20,6 +24,16 @@ parameters:
   show-inherited-invariants: false
   usage-stats-opt-out: true
   i18n-default-lang: sv
+  apply-jurisdiction: false
+  apply-publisher: true
+  # IG:ns version sätts bara på resurser som saknar version (default-version), så att
+  # exempelmallen behåller sin egen version (heltal, som templateVersion). apply-version
+  # måste stå som false, annars lägger mallens onLoad.xslt till apply-version: true.
+  apply-version: false
+  default-version: true
+  apply-contact: false
+  # Svenska visningstexter för SNOMED CT rapporteras som varning, inte fel
+  display-warnings: true
 
 pages:
   index.md:
@@ -34,14 +48,16 @@ pages:
     title: Roller och ansvar
   mappings.md:
     title: Mappning till profiler
+  mapping-forminteraction.md:
+    title: Mappning mot forminteraction 2.1
   rest-interactions.md:
     title: REST-interaktioner och sökparametrar
   expected-responses.md:
     title: Förväntade svar
-  capabilitystatement.md:
-    title: CapabilityStatement
   error-handling.md:
     title: Felhantering
+  capabilitystatement.md:
+    title: CapabilityStatement
   security.md:
     title: Säkerhet och behörighet
   testing.md:

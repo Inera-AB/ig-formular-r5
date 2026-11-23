@@ -4,6 +4,7 @@ temp/
 template/
 input-cache/
 *.tgz
+Requirements-fromNarrative.json
 
 # SUSHI output
 fsh-generated/

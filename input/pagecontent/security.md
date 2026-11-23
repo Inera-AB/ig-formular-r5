@@ -1,1 +1,7 @@
-*Beskriv de säkerhets- och behörighetsförutsättningar som gäller för att ansluta till och använda denna IG:s gränssnitt, t.ex. autentiseringsmetod, behörighetsmodell och eventuella krav på samtycke. Hänvisa till Ineras generella säkerhetskrav på [FHIR på Inera](https://fhir.inera.se/) där tillämpligt.*
+Anslutning till Formulärtjänsten följer Ineras generella krav på säkerhet för FHIR-API:er. Kraven beskrivs på [FHIR på Inera](https://fhir.inera.se/) och upprepas inte här.
+
+### Det som gäller Formulärtjänsten
+
+- Vårdsystemet autentiserar sig som system, med OAuth 2.0 Client Credentials.
+- Behörigheten avgör vilka anrop vårdsystemet får göra. Att skapa och ändra mallar och att gallra svar kräver egen behörighet.
+- Vårdsystemet kan bara läsa utskick och svar som hör till de vårdenheter det är anslutet för.

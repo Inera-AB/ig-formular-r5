@@ -1,13 +1,17 @@
 ### Styrning och förvaltning
 
-FHIR-profiler förvaltas av Inera: [Källkod](https://github.com/inera-ab).
+IG:n förvaltas av Inera. Källkoden finns på [GitHub](https://github.com/inera-ab).
 
-En beskrivning av krav på följsamhet samt vägledning vid implementering av Ineras FHIR-IG:ar finns på [Inera FHIR-landningssidan](https://fhir.inera.se/).
+Krav på följsamhet och stöd för att implementera Ineras FHIR-IG:er finns på [FHIR på Inera](https://fhir.inera.se/).
 
-Landningssidan ger en översikt av krav på system som vill ansluta sig till Ineras tjänster via FHIR.
+### Beroenden
 
-Landningssidan erbjuder även stöd för utvecklare som vill förstå hur de arbetar med Ineras FHIR-standarder, inklusive en guide för att läsa en Implementation Guide och instruktioner för hur man använder FHIR-verktyg som valideringsuppsättning.
+- FHIR R5 (5.0.0).
+- HL7 Swedens basprofiler (`hl7se.fhir.base` 1.1.0) speglas i egna R5-profiler, se [Mappning till profiler](mappings.html#hl7-swedens-basprofiler).
+- Tjänstekontraktet `infrastructure:eservicesupply:forminteraction` 2.1, se [Mappning mot forminteraction 2.1](mapping-forminteraction.html).
 
----
+### Licens
+
+CC0-1.0.
 
 Se även [Nedladdningar](downloads.html) och [Versionshistorik](version-history.html).
