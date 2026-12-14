@@ -1,0 +1,25 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "formular-kontexttyp",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Genererad berättande text: CodeSystem formular-kontexttyp</b></p><a name=\"formular-kontexttyp\"> </a><a name=\"hcformular-kontexttyp\"> </a><p>Detta case-sensitive kodsystem <code>https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kontexttyp</code> definierar följande kod:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Kod</b></td><td><b>Visning</b></td><td><b>Definition</b></td></tr><tr><td style=\"white-space:nowrap\">vardgivare<a name=\"formular-kontexttyp-vardgivare\"> </a></td><td>Vårdgivare</td><td>Vårdgivare som formulärmallen delas med. Värdet är en referens till vårdgivaren.</td></tr></table></div>"
+  },
+  "url" : "https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kontexttyp",
+  "version" : "1.0.0",
+  "name" : "FormularKontexttypCS",
+  "title" : "Typ av användningskontext för formulärmallar",
+  "status" : "draft",
+  "experimental" : false,
+  "date" : "2026-12-14T12:46:51+00:00",
+  "publisher" : "Inera AB",
+  "description" : "Typer av användningskontext som formulärmallar behöver men som saknas i HL7:s kodverk usage-context-type. Används i Questionnaire.useContext.code.",
+  "caseSensitive" : true,
+  "content" : "complete",
+  "count" : 1,
+  "concept" : [{
+    "code" : "vardgivare",
+    "display" : "Vårdgivare",
+    "definition" : "Vårdgivare som formulärmallen delas med. Värdet är en referens till vårdgivaren."
+  }]
+}

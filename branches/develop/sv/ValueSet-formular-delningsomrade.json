@@ -1,0 +1,113 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "formular-delningsomrade",
+  "language" : "sv",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Genererad berättande text: ValueSet formular-delningsomrade</b></p><a name=\"formular-delningsomrade\"> </a><a name=\"hcformular-delningsomrade\"> </a><p>Denna värdemängd inkluderar koder baserat på följande regler:</p><ul><li>Inkludera dessa koder enligt definitionen i <code>urn:iso:std:iso:3166</code><span title=\"Versionen är inte uttryckligen angiven. Ingen matchande Kodsystem hittades\"> version Ej angiven (använd senaste från terminologiserver)</span><table class=\"none\"><tr><td style=\"white-space:nowrap\"><b>Kod</b></td><td><b>Visning</b></td></tr><tr><td>SE</td><td style=\"color: #cccccc\">Sweden</td></tr></table></li><li>Inkludera dessa koder enligt definitionen i <code>urn:iso:std:iso:3166:-2</code><span title=\"Versionen är inte uttryckligen angiven. Ingen matchande Kodsystem hittades\"> version Ej angiven (använd senaste från terminologiserver)</span><table class=\"none\"><tr><td style=\"white-space:nowrap\"><b>Kod</b></td><td><b>Visning</b></td></tr><tr><td>SE-AB</td><td>Stockholms län</td></tr><tr><td>SE-AC</td><td>Västerbottens län</td></tr><tr><td>SE-BD</td><td>Norrbottens län</td></tr><tr><td>SE-C</td><td>Uppsala län</td></tr><tr><td>SE-D</td><td>Södermanlands län</td></tr><tr><td>SE-E</td><td>Östergötlands län</td></tr><tr><td>SE-F</td><td>Jönköpings län</td></tr><tr><td>SE-G</td><td>Kronobergs län</td></tr><tr><td>SE-H</td><td>Kalmar län</td></tr><tr><td>SE-I</td><td>Gotlands län</td></tr><tr><td>SE-K</td><td>Blekinge län</td></tr><tr><td>SE-M</td><td>Skåne län</td></tr><tr><td>SE-N</td><td>Hallands län</td></tr><tr><td>SE-O</td><td>Västra Götalands län</td></tr><tr><td>SE-S</td><td>Värmlands län</td></tr><tr><td>SE-T</td><td>Örebro län</td></tr><tr><td>SE-U</td><td>Västmanlands län</td></tr><tr><td>SE-W</td><td>Dalarnas län</td></tr><tr><td>SE-X</td><td>Gävleborgs län</td></tr><tr><td>SE-Y</td><td>Västernorrlands län</td></tr><tr><td>SE-Z</td><td>Jämtlands län</td></tr></table></li></ul></div>"
+  },
+  "url" : "https://fhir.inera.se/ig/formular-r5/ValueSet/formular-delningsomrade",
+  "version" : "1.0.0",
+  "name" : "FormularDelningsomradeVS",
+  "title" : "Delningsområde för formulärmallar",
+  "status" : "draft",
+  "experimental" : false,
+  "date" : "2026-12-14T12:46:51+00:00",
+  "publisher" : "Inera AB",
+  "description" : "Områden som en formulärmall kan delas inom: hela Sverige (SE enligt ISO 3166) eller ett län (enligt ISO 3166-2). Motsvarar templatePropagate i tjänstekontraktet, som anger länen med koder enligt ISO 3166-2:SE.",
+  "compose" : {
+    "include" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "concept" : [{
+        "code" : "SE"
+      }]
+    },
+    {
+      "system" : "urn:iso:std:iso:3166:-2",
+      "concept" : [{
+        "code" : "SE-AB",
+        "display" : "Stockholms län"
+      },
+      {
+        "code" : "SE-AC",
+        "display" : "Västerbottens län"
+      },
+      {
+        "code" : "SE-BD",
+        "display" : "Norrbottens län"
+      },
+      {
+        "code" : "SE-C",
+        "display" : "Uppsala län"
+      },
+      {
+        "code" : "SE-D",
+        "display" : "Södermanlands län"
+      },
+      {
+        "code" : "SE-E",
+        "display" : "Östergötlands län"
+      },
+      {
+        "code" : "SE-F",
+        "display" : "Jönköpings län"
+      },
+      {
+        "code" : "SE-G",
+        "display" : "Kronobergs län"
+      },
+      {
+        "code" : "SE-H",
+        "display" : "Kalmar län"
+      },
+      {
+        "code" : "SE-I",
+        "display" : "Gotlands län"
+      },
+      {
+        "code" : "SE-K",
+        "display" : "Blekinge län"
+      },
+      {
+        "code" : "SE-M",
+        "display" : "Skåne län"
+      },
+      {
+        "code" : "SE-N",
+        "display" : "Hallands län"
+      },
+      {
+        "code" : "SE-O",
+        "display" : "Västra Götalands län"
+      },
+      {
+        "code" : "SE-S",
+        "display" : "Värmlands län"
+      },
+      {
+        "code" : "SE-T",
+        "display" : "Örebro län"
+      },
+      {
+        "code" : "SE-U",
+        "display" : "Västmanlands län"
+      },
+      {
+        "code" : "SE-W",
+        "display" : "Dalarnas län"
+      },
+      {
+        "code" : "SE-X",
+        "display" : "Gävleborgs län"
+      },
+      {
+        "code" : "SE-Y",
+        "display" : "Västernorrlands län"
+      },
+      {
+        "code" : "SE-Z",
+        "display" : "Jämtlands län"
+      }]
+    }]
+  }
+}

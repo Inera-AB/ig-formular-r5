@@ -1,0 +1,20 @@
+{
+  "url" : "https://fhir.inera.se/ig/formular-r5/ImplementationGuide/inera.blankett.formular-r5",
+  "name" : "IneraFormular",
+  "title" : "1177 formulärhantering (Formulärtjänsten) — FHIR R5 Implementation Guide",
+  "description" : "FHIR R5-profiler för anslutning av vårdsystem till Ineras Formulärtjänst (1177 formulärhantering): formulärmallar (Questionnaire), formulärutskick (ServiceRequest) och formulärsvar (QuestionnaireResponse). Gränssnittet motsvarar för anslutande vårdsystem tjänstekontraktet infrastructure:eservicesupply:forminteraction 2.1.",
+  "status" : "draft",
+  "package-id" : "inera.blankett.formular-r5",
+  "ig-ver" : "1.0.0",
+  "date" : "Mon, 14 Dec, 2026 12:46:51 +0000",
+  "dateISO8601" : "2026-12-14T12:46:51+00:00",
+  "errs" : 0,
+  "warnings" : 0,
+  "hints" : 40,
+  "broken-links" : 0,
+  "suppressed-hints" : 11,
+  "suppressed-warnings" : 53,
+  "version" : "5.0.0",
+  "tool" : "6.0.0-snapshot1 (3)",
+  "maxMemory" : 1039888952
+}

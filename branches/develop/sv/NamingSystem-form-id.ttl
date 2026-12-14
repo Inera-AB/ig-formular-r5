@@ -1,0 +1,34 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://fhir.inera.se/ig/formular-r5/NamingSystem/form-id> a fhir:NamingSystem ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:id [ fhir:v "form-id"] ; # 
+  fhir:language [ fhir:v "sv"] ; # 
+  fhir:text [
+     fhir:status [ fhir:v "generated" ] ;
+     fhir:div [ fhir:v "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Genererad berättande text: NamingSystem form-id</b></p><a name=\"form-id\"> </a><a name=\"hcform-id\"> </a><h3>Sammanfattning</h3><table class=\"grid\"><tr><td>Definierande URL</td><td>https://fhir.inera.se/ig/formular-r5/NamingSystem/form-id</td></tr><tr><td>Version</td><td>1.0.0</td></tr><tr><td>Namn</td><td>FormId</td></tr><tr><td>Titel</td><td>Formulärinstansens id (formId)</td></tr><tr><td>Status</td><td>draft</td></tr><tr><td>Definition</td><td><div><p>Identifierarsystem för det formId som Formulärtjänsten tilldelar varje formulärinstans. Används i ServiceRequest.identifier och QuestionnaireResponse.identifier.</p>\n</div></td></tr><tr><td>Utgivare</td><td>Inera AB</td></tr></table><h3>Identifierare</h3><table class=\"grid\"><tr><td><b>Typ</b></td><td><b>Värde</b></td><td><b>Föredragen</b></td></tr><tr><td>URI</td><td>https://fhir.inera.se/ig/formular-r5/NamingSystem/form-id</td><td>true</td></tr></table></div>"^^rdf:XMLLiteral ]
+  ] ; # 
+  fhir:url [ fhir:v "https://fhir.inera.se/ig/formular-r5/NamingSystem/form-id"^^xsd:anyURI] ; # 
+  fhir:version [ fhir:v "1.0.0"] ; # 
+  fhir:name [ fhir:v "FormId"] ; # 
+  fhir:title [ fhir:v "Formulärinstansens id (formId)"] ; # 
+  fhir:status [ fhir:v "draft"] ; # 
+  fhir:kind [ fhir:v "identifier"] ; # 
+  fhir:date [ fhir:v "2026-11-16"^^xsd:date] ; # 
+  fhir:publisher [ fhir:v "Inera AB"] ; # 
+  fhir:responsible [ fhir:v "Inera AB"] ; # 
+  fhir:description [ fhir:v "Identifierarsystem för det formId som Formulärtjänsten tilldelar varje formulärinstans. Används i ServiceRequest.identifier och QuestionnaireResponse.identifier."] ; # 
+  fhir:uniqueId ( [
+     fhir:type [ fhir:v "uri" ] ;
+     fhir:value [ fhir:v "https://fhir.inera.se/ig/formular-r5/NamingSystem/form-id" ] ;
+     fhir:preferred [ fhir:v true ]
+  ] ) . # 
+
+# -------------------------------------------------------------------------------------
+

@@ -1,0 +1,18 @@
+{
+  "codeSystems" : [{
+    "url" : "https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori",
+    "version" : "1.0.0",
+    "status" : "draft",
+    "name" : "FormularKategoriCS",
+    "title" : "Formulärkategori",
+    "description" : "Exempel på kategorier för formulärmallar, hämtade ur dagens mallbestånd. Kodverket är inte nationellt fastställt. Tjänstekontraktet anger kategori som fri text (category), och det finns i dag inget fastställt kodverk för formulärkategori. Kodverket är därför bundet med styrkan example: vårdgivare får använda egna kategorier."
+  },
+  {
+    "url" : "https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kontexttyp",
+    "version" : "1.0.0",
+    "status" : "draft",
+    "name" : "FormularKontexttypCS",
+    "title" : "Typ av användningskontext för formulärmallar",
+    "description" : "Typer av användningskontext som formulärmallar behöver men som saknas i HL7:s kodverk usage-context-type. Används i Questionnaire.useContext.code."
+  }]
+}

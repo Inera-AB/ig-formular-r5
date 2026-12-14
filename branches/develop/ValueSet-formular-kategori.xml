@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<ValueSet xmlns="http://hl7.org/fhir">
+  <id value="formular-kategori"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Genererad berättande text: ValueSet formular-kategori</b></p><a name="formular-kategori"> </a><a name="hcformular-kategori"> </a><ul><li>Include alla koder som definieras i <a href="CodeSystem-formular-kategori.html"><code>https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori</code></a><span title="Versionen är inte uttryckligen angiven, vilket innebär att den är fast till den version som tillhandahålls i denna specifikation"> version &#x1F4E6;1.0.0</span></li></ul></div>
+  </text>
+  <url value="https://fhir.inera.se/ig/formular-r5/ValueSet/formular-kategori"/>
+  <version value="1.0.0"/>
+  <name value="FormularKategoriVS"/>
+  <title value="Värdemängd för formulärkategori"/>
+  <status value="draft"/>
+  <experimental value="true"/>
+  <date value="2026-12-14T12:46:51+00:00"/>
+  <publisher value="Inera AB"/>
+  <description value="Exempel på formulärkategorier. Bindningen i profilen formular-questionnaire har styrkan example."/>
+  <compose>
+    <include>
+      <system value="https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori"/>
+    </include>
+  </compose>
+</ValueSet>

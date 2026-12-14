@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<ValueSet xmlns="http://hl7.org/fhir">
+  <id value="formular-delningsomrade"/>
+  <language value="sv"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Genererad berättande text: ValueSet formular-delningsomrade</b></p><a name="formular-delningsomrade"> </a><a name="hcformular-delningsomrade"> </a><p>Denna värdemängd inkluderar koder baserat på följande regler:</p><ul><li>Inkludera dessa koder enligt definitionen i <code>urn:iso:std:iso:3166</code><span title="Versionen är inte uttryckligen angiven. Ingen matchande Kodsystem hittades"> version Ej angiven (använd senaste från terminologiserver)</span><table class="none"><tr><td style="white-space:nowrap"><b>Kod</b></td><td><b>Visning</b></td></tr><tr><td>SE</td><td style="color: #cccccc">Sweden</td></tr></table></li><li>Inkludera dessa koder enligt definitionen i <code>urn:iso:std:iso:3166:-2</code><span title="Versionen är inte uttryckligen angiven. Ingen matchande Kodsystem hittades"> version Ej angiven (använd senaste från terminologiserver)</span><table class="none"><tr><td style="white-space:nowrap"><b>Kod</b></td><td><b>Visning</b></td></tr><tr><td>SE-AB</td><td>Stockholms län</td></tr><tr><td>SE-AC</td><td>Västerbottens län</td></tr><tr><td>SE-BD</td><td>Norrbottens län</td></tr><tr><td>SE-C</td><td>Uppsala län</td></tr><tr><td>SE-D</td><td>Södermanlands län</td></tr><tr><td>SE-E</td><td>Östergötlands län</td></tr><tr><td>SE-F</td><td>Jönköpings län</td></tr><tr><td>SE-G</td><td>Kronobergs län</td></tr><tr><td>SE-H</td><td>Kalmar län</td></tr><tr><td>SE-I</td><td>Gotlands län</td></tr><tr><td>SE-K</td><td>Blekinge län</td></tr><tr><td>SE-M</td><td>Skåne län</td></tr><tr><td>SE-N</td><td>Hallands län</td></tr><tr><td>SE-O</td><td>Västra Götalands län</td></tr><tr><td>SE-S</td><td>Värmlands län</td></tr><tr><td>SE-T</td><td>Örebro län</td></tr><tr><td>SE-U</td><td>Västmanlands län</td></tr><tr><td>SE-W</td><td>Dalarnas län</td></tr><tr><td>SE-X</td><td>Gävleborgs län</td></tr><tr><td>SE-Y</td><td>Västernorrlands län</td></tr><tr><td>SE-Z</td><td>Jämtlands län</td></tr></table></li></ul></div>
+  </text>
+  <url value="https://fhir.inera.se/ig/formular-r5/ValueSet/formular-delningsomrade"/>
+  <version value="1.0.0"/>
+  <name value="FormularDelningsomradeVS"/>
+  <title value="Delningsområde för formulärmallar"/>
+  <status value="draft"/>
+  <experimental value="false"/>
+  <date value="2026-12-14T12:46:51+00:00"/>
+  <publisher value="Inera AB"/>
+  <description value="Områden som en formulärmall kan delas inom: hela Sverige (SE enligt ISO 3166) eller ett län (enligt ISO 3166-2). Motsvarar templatePropagate i tjänstekontraktet, som anger länen med koder enligt ISO 3166-2:SE."/>
+  <compose>
+    <include>
+      <system value="urn:iso:std:iso:3166"/>
+      <concept>
+        <code value="SE"/>
+      </concept>
+    </include>
+    <include>
+      <system value="urn:iso:std:iso:3166:-2"/>
+      <concept>
+        <code value="SE-AB"/>
+        <display value="Stockholms län"/>
+      </concept>
+      <concept>
+        <code value="SE-AC"/>
+        <display value="Västerbottens län"/>
+      </concept>
+      <concept>
+        <code value="SE-BD"/>
+        <display value="Norrbottens län"/>
+      </concept>
+      <concept>
+        <code value="SE-C"/>
+        <display value="Uppsala län"/>
+      </concept>
+      <concept>
+        <code value="SE-D"/>
+        <display value="Södermanlands län"/>
+      </concept>
+      <concept>
+        <code value="SE-E"/>
+        <display value="Östergötlands län"/>
+      </concept>
+      <concept>
+        <code value="SE-F"/>
+        <display value="Jönköpings län"/>
+      </concept>
+      <concept>
+        <code value="SE-G"/>
+        <display value="Kronobergs län"/>
+      </concept>
+      <concept>
+        <code value="SE-H"/>
+        <display value="Kalmar län"/>
+      </concept>
+      <concept>
+        <code value="SE-I"/>
+        <display value="Gotlands län"/>
+      </concept>
+      <concept>
+        <code value="SE-K"/>
+        <display value="Blekinge län"/>
+      </concept>
+      <concept>
+        <code value="SE-M"/>
+        <display value="Skåne län"/>
+      </concept>
+      <concept>
+        <code value="SE-N"/>
+        <display value="Hallands län"/>
+      </concept>
+      <concept>
+        <code value="SE-O"/>
+        <display value="Västra Götalands län"/>
+      </concept>
+      <concept>
+        <code value="SE-S"/>
+        <display value="Värmlands län"/>
+      </concept>
+      <concept>
+        <code value="SE-T"/>
+        <display value="Örebro län"/>
+      </concept>
+      <concept>
+        <code value="SE-U"/>
+        <display value="Västmanlands län"/>
+      </concept>
+      <concept>
+        <code value="SE-W"/>
+        <display value="Dalarnas län"/>
+      </concept>
+      <concept>
+        <code value="SE-X"/>
+        <display value="Gävleborgs län"/>
+      </concept>
+      <concept>
+        <code value="SE-Y"/>
+        <display value="Västernorrlands län"/>
+      </concept>
+      <concept>
+        <code value="SE-Z"/>
+        <display value="Jämtlands län"/>
+      </concept>
+    </include>
+  </compose>
+</ValueSet>

@@ -1,0 +1,966 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://fhir.inera.se/ig/formular-r5/ImplementationGuide/inera.blankett.formular-r5> a fhir:ImplementationGuide ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:id [ fhir:v "inera.blankett.formular-r5"] ; # 
+  fhir:language [ fhir:v "sv"] ; # 
+  fhir:text [
+     fhir:status [ fhir:v "generated" ] ;
+     fhir:div [ fhir:v "<div xml:lang=\"sv\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"sv\"><p class=\"res-header-id\"><b>Genererad berättande text: ImplementationGuide inera.blankett.formular-r5</b></p><a name=\"inera.blankett.formular-r5\"> </a><a name=\"hcinera.blankett.formular-r5\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Språk: sv</p></div><h2>IneraFormular</h2><p>Den officiella URL:en för denna implementationsguide är: </p><pre>https://fhir.inera.se/ig/formular-r5/ImplementationGuide/inera.blankett.formular-r5</pre><div><p>FHIR R5-profiler för anslutning av vårdsystem till Ineras Formulärtjänst (1177 formulärhantering): formulärmallar (Questionnaire), formulärutskick (ServiceRequest) och formulärsvar (QuestionnaireResponse). Gränssnittet motsvarar för anslutande vårdsystem tjänstekontraktet infrastructure:eservicesupply:forminteraction 2.1.</p>\n</div></div>"^^rdf:XMLLiteral ]
+  ] ; # 
+  fhir:url [ fhir:v "https://fhir.inera.se/ig/formular-r5/ImplementationGuide/inera.blankett.formular-r5"^^xsd:anyURI] ; # 
+  fhir:version [ fhir:v "1.0.0"] ; # 
+  fhir:name [ fhir:v "IneraFormular"] ; # 
+  fhir:title [ fhir:v "1177 formulärhantering (Formulärtjänsten) — FHIR R5 Implementation Guide"] ; # 
+  fhir:status [ fhir:v "draft"] ; # 
+  fhir:date [ fhir:v "2026-12-14T12:46:51+00:00"^^xsd:dateTime] ; # 
+  fhir:publisher [ fhir:v "Inera AB"] ; # 
+  fhir:contact ( [
+     fhir:name [ fhir:v "Inera AB" ] ;
+     fhir:telecom ( [
+       fhir:system [ fhir:v "url" ] ;
+       fhir:value [ fhir:v "https://www.inera.se" ]
+     ] )
+  ] ) ; # 
+  fhir:description [ fhir:v "FHIR R5-profiler för anslutning av vårdsystem till Ineras Formulärtjänst (1177 formulärhantering): formulärmallar (Questionnaire), formulärutskick (ServiceRequest) och formulärsvar (QuestionnaireResponse). Gränssnittet motsvarar för anslutande vårdsystem tjänstekontraktet infrastructure:eservicesupply:forminteraction 2.1.\n"] ; # 
+  fhir:jurisdiction ( [
+     fhir:coding ( [
+       fhir:system [ fhir:v "urn:iso:std:iso:3166"^^xsd:anyURI ] ;
+       fhir:code [ fhir:v "SE" ] ;
+       fhir:display [ fhir:v "Sweden" ]
+     ] )
+  ] ) ; # 
+  fhir:packageId [ fhir:v "inera.blankett.formular-r5"] ; # 
+  fhir:fhirVersion ( [ fhir:v "5.0.0"] ) ; # 
+  fhir:dependsOn ( [
+     fhir:id [ fhir:v "hl7tx" ] ;
+     fhir:extension ( [
+       fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/implementationguide-dependency-comment"^^xsd:anyURI ] ;
+       fhir:value [
+         a fhir:markdown ;
+         fhir:v "Automatically added as a dependency - all IGs depend on HL7 Terminology"
+       ]
+     ] ) ;
+     fhir:uri [
+       fhir:v "http://terminology.hl7.org/ImplementationGuide/hl7.terminology"^^xsd:anyURI ;
+       fhir:link <http://terminology.hl7.org/ImplementationGuide/hl7.terminology>
+     ] ;
+     fhir:packageId [ fhir:v "hl7.terminology.r5" ] ;
+     fhir:version [ fhir:v "7.5.0" ]
+  ] [
+     fhir:id [ fhir:v "hl7ext" ] ;
+     fhir:extension ( [
+       fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/implementationguide-dependency-comment"^^xsd:anyURI ] ;
+       fhir:value [
+         a fhir:markdown ;
+         fhir:v "Automatically added as a dependency - all IGs depend on the HL7 Extension Pack"
+       ]
+     ] ) ;
+     fhir:uri [
+       fhir:v "http://hl7.org/fhir/extensions/ImplementationGuide/hl7.fhir.uv.extensions"^^xsd:anyURI ;
+       fhir:link <http://hl7.org/fhir/extensions/ImplementationGuide/hl7.fhir.uv.extensions>
+     ] ;
+     fhir:packageId [ fhir:v "hl7.fhir.uv.extensions.r5" ] ;
+     fhir:version [ fhir:v "5.4.1" ]
+  ] ) ; # 
+  fhir:definition [
+     fhir:extension ( [
+       fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/ig-internal-dependency"^^xsd:anyURI ] ;
+       fhir:value [
+         a fhir:code ;
+         fhir:v "hl7.fhir.uv.tools.r5#1.3.0"
+       ]
+     ] ) ;
+     fhir:resource ( [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "StructureDefinition:extension"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://fhir.inera.se/ig/formular-r5/StructureDefinition/anonymous-form> ;
+         fhir:reference [ fhir:v "StructureDefinition/anonymous-form" ]
+       ] ;
+       fhir:name [ fhir:v "Anonymt formulär" ] ;
+       fhir:description [ fhir:v "Anger om formulärmallen är avsedd för anonym ifyllnad. När värdet är true SKA formulärsvarets QuestionnaireResponse.subject utelämnas; när värdet är false eller extensionen saknas SKA subject anges. Motsvarar anonymousForm." ] ;
+       fhir:isExample [ fhir:v false ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "ValueSet"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://fhir.inera.se/ig/formular-r5/ValueSet/formular-delningsomrade> ;
+         fhir:reference [ fhir:v "ValueSet/formular-delningsomrade" ]
+       ] ;
+       fhir:name [ fhir:v "Delningsområde för formulärmallar" ] ;
+       fhir:description [ fhir:v "Områden som en formulärmall kan delas inom: hela Sverige (SE enligt ISO 3166) eller ett län (enligt ISO 3166-2). Motsvarar templatePropagate i tjänstekontraktet, som anger länen med koder enligt ISO 3166-2:SE." ] ;
+       fhir:isExample [ fhir:v false ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "NamingSystem"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://fhir.inera.se/ig/formular-r5/NamingSystem/form-id> ;
+         fhir:reference [ fhir:v "NamingSystem/form-id" ]
+       ] ;
+       fhir:name [ fhir:v "Formulärinstansens id (formId)" ] ;
+       fhir:description [ fhir:v "Identifierarsystem för det formId som Formulärtjänsten tilldelar varje formulärinstans. Används i ServiceRequest.identifier och QuestionnaireResponse.identifier." ] ;
+       fhir:isExample [ fhir:v false ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "CodeSystem"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori> ;
+         fhir:reference [ fhir:v "CodeSystem/formular-kategori" ]
+       ] ;
+       fhir:name [ fhir:v "Formulärkategori" ] ;
+       fhir:description [ fhir:v "Exempel på kategorier för formulärmallar, hämtade ur dagens mallbestånd. Kodverket är inte nationellt fastställt. Tjänstekontraktet anger kategori som fri text (category), och det finns i dag inget fastställt kodverk för formulärkategori. Kodverket är därför bundet med styrkan example: vårdgivare får använda egna kategorier." ] ;
+       fhir:isExample [ fhir:v false ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "StructureDefinition:resource"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://fhir.inera.se/ig/formular-r5/StructureDefinition/formular-questionnaire> ;
+         fhir:reference [ fhir:v "StructureDefinition/formular-questionnaire" ]
+       ] ;
+       fhir:name [ fhir:v "Formulärmall" ] ;
+       fhir:description [ fhir:v "Formulärmall i Formulärtjänsten. Motsvarar FormTemplateType och FormTemplateInfoType i tjänstekontraktet infrastructure:eservicesupply:forminteraction 2.1.\n\nMallen identifieras med sin **versionerade kanoniska adress** `url|version`. Formulärutskick och formulärsvar pekar ut mallen med den adressen.\n\nMappningen mot tjänstekontraktet, inklusive vilka element som inte ingår i den här versionen och varför, finns på sidan [Mappning mot forminteraction 2.1](mapping-forminteraction.html)." ] ;
+       fhir:isExample [ fhir:v false ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "StructureDefinition:extension"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://fhir.inera.se/ig/formular-r5/StructureDefinition/questionnaire-canonical> ;
+         fhir:reference [ fhir:v "StructureDefinition/questionnaire-canonical" ]
+       ] ;
+       fhir:name [ fhir:v "Formulärmall för utskicket" ] ;
+       fhir:description [ fhir:v "Pekar ut formulärmallen som ska besvaras i utskicket, som versionerad kanonisk adress `url|version`. ServiceRequest i R5 saknar ett element för en referens till Questionnaire (instantiatesCanonical tillåter bara ActivityDefinition och PlanDefinition). Motsvarar templateId och templateVersion i FormRequestType." ] ;
+       fhir:isExample [ fhir:v false ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Questionnaire"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://fhir.inera.se/ig/formular-r5/Questionnaire/halsodeklaration> ;
+         fhir:reference [ fhir:v "Questionnaire/halsodeklaration" ]
+       ] ;
+       fhir:name [ fhir:v "Formulärmall — Hälsodeklaration" ] ;
+       fhir:description [ fhir:v "Exempel på formulärmall: hälsodeklaration inför besök. Två sidor med frågeblock, frågor med kod (LOINC och SNOMED CT), svarsalternativ med kod (SNOMED CT), svarsalternativ utan kod och en följdfråga som bara visas vid ett visst svar." ] ;
+       fhir:isExample [ fhir:v true ] ;
+       fhir:profile ( [
+         fhir:v "https://fhir.inera.se/ig/formular-r5/StructureDefinition/formular-questionnaire"^^xsd:anyURI ;
+         fhir:link <https://fhir.inera.se/ig/formular-r5/StructureDefinition/formular-questionnaire>
+       ] )
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "StructureDefinition:resource"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://fhir.inera.se/ig/formular-r5/StructureDefinition/formular-response> ;
+         fhir:reference [ fhir:v "StructureDefinition/formular-response" ]
+       ] ;
+       fhir:name [ fhir:v "Formulärsvar" ] ;
+       fhir:description [ fhir:v "Formulärsvar i Formulärtjänsten. Motsvarar FormType med svarsstrukturen PageType → QuestionBlockType → QuestionType → AnswerType i tjänstekontraktet infrastructure:eservicesupply:forminteraction 2.1.\n\nSvaret skapas och uppdateras av Formulärtjänsten när invånaren besvarar formuläret i 1177. Vårdsystemet hämtar svaret och kan gallra det. Statusmodell och aktörsmodell beskrivs på sidan [Mappning till profiler](mappings.html)." ] ;
+       fhir:isExample [ fhir:v false ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "QuestionnaireResponse"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://fhir.inera.se/ig/formular-r5/QuestionnaireResponse/questionnaireresponse-pagaende-exempel> ;
+         fhir:reference [ fhir:v "QuestionnaireResponse/questionnaireresponse-pagaende-exempel" ]
+       ] ;
+       fhir:name [ fhir:v "Formulärsvar — ifyllt men inte inskickat" ] ;
+       fhir:description [ fhir:v "Exempel på ett formulärsvar där invånaren har besvarat alla frågor men ännu inte skickat in svaret (PENDING_COMPLETION i tjänstekontraktet). Statusen är in-progress, samma som för ett svar där ifyllnaden pågår (ONGOING)." ] ;
+       fhir:isExample [ fhir:v true ] ;
+       fhir:profile ( [
+         fhir:v "https://fhir.inera.se/ig/formular-r5/StructureDefinition/formular-response"^^xsd:anyURI ;
+         fhir:link <https://fhir.inera.se/ig/formular-r5/StructureDefinition/formular-response>
+       ] )
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "QuestionnaireResponse"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://fhir.inera.se/ig/formular-r5/QuestionnaireResponse/questionnaireresponse-exempel> ;
+         fhir:reference [ fhir:v "QuestionnaireResponse/questionnaireresponse-exempel" ]
+       ] ;
+       fhir:name [ fhir:v "Formulärsvar — Kalle Grankvists hälsodeklaration" ] ;
+       fhir:description [ fhir:v "Exempel på inskickat formulärsvar på utskicket servicerequest-exempel. Visar svar på en fråga med kodade svarsalternativ, svar på en fråga med svarsalternativ utan kod och en fri textfråga som invånaren inte har besvarat." ] ;
+       fhir:isExample [ fhir:v true ] ;
+       fhir:profile ( [
+         fhir:v "https://fhir.inera.se/ig/formular-r5/StructureDefinition/formular-response"^^xsd:anyURI ;
+         fhir:link <https://fhir.inera.se/ig/formular-r5/StructureDefinition/formular-response>
+       ] )
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "CapabilityStatement"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://fhir.inera.se/ig/formular-r5/CapabilityStatement/formulartjansten-server> ;
+         fhir:reference [ fhir:v "CapabilityStatement/formulartjansten-server" ]
+       ] ;
+       fhir:name [ fhir:v "Formulärtjänsten som FHIR-server (krav)" ] ;
+       fhir:description [ fhir:v "Krav på det FHIR R5-API som Formulärtjänsten ska erbjuda anslutande vårdsystem." ] ;
+       fhir:isExample [ fhir:v false ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "StructureDefinition:resource"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://fhir.inera.se/ig/formular-r5/StructureDefinition/formular-request> ;
+         fhir:reference [ fhir:v "StructureDefinition/formular-request" ]
+       ] ;
+       fhir:name [ fhir:v "Formulärutskick" ] ;
+       fhir:description [ fhir:v "Begäran om att en patient ska besvara en formulärmall (formulärutskick). Ett utskick motsvarar en FormRequestType i CreateFormRequest i tjänstekontraktet infrastructure:eservicesupply:forminteraction 2.1. Flera begäran i samma anrop blir flera ServiceRequest.\n\nUtskickets status sätts av Formulärtjänsten. Vårdsystemet skapar utskicket och kan sedan bara läsa det. Statusmodellen beskrivs på sidan [Mappning till profiler](mappings.html)." ] ;
+       fhir:isExample [ fhir:v false ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "ServiceRequest"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://fhir.inera.se/ig/formular-r5/ServiceRequest/servicerequest-exempel> ;
+         fhir:reference [ fhir:v "ServiceRequest/servicerequest-exempel" ]
+       ] ;
+       fhir:name [ fhir:v "Formulärutskick — hälsodeklaration till Kalle Grankvist" ] ;
+       fhir:description [ fhir:v "Exempel på formulärutskick: Doris Doktor på Testvårdcentralen ber Kalle Grankvist att besvara hälsodeklarationen (version 1) senast 2026-12-15." ] ;
+       fhir:isExample [ fhir:v true ] ;
+       fhir:profile ( [
+         fhir:v "https://fhir.inera.se/ig/formular-r5/StructureDefinition/formular-request"^^xsd:anyURI ;
+         fhir:link <https://fhir.inera.se/ig/formular-r5/StructureDefinition/formular-request>
+       ] )
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "StructureDefinition:extension"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://fhir.inera.se/ig/formular-r5/StructureDefinition/clinical-process-interest-id> ;
+         fhir:reference [ fhir:v "StructureDefinition/clinical-process-interest-id" ]
+       ] ;
+       fhir:name [ fhir:v "Hälsoärendeidentitet" ] ;
+       fhir:description [ fhir:v "Identifierare som kopplar formulärutskicket (och i förlängningen formulärsvaret) till ett hälsoärende hos framställaren. Motsvarar clinicalProcessInterestIdType i tjänstekontraktet: framställarens HSA-id i kombination med en för framställaren unik identifierare. Identifier.value bär den sammansatta identiteten; Identifier.assigner kan peka ut den framställande organisationen." ] ;
+       fhir:isExample [ fhir:v false ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "PractitionerRole"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://fhir.inera.se/ig/formular-r5/PractitionerRole/practitioner-role-exempel> ;
+         fhir:reference [ fhir:v "PractitionerRole/practitioner-role-exempel" ]
+       ] ;
+       fhir:name [ fhir:v "Medarbetaruppdrag — Doris Doktors medarbetaruppdrag" ] ;
+       fhir:description [ fhir:v "Exempel på medarbetaruppdrag som kopplar Doris Doktor till Testvårdcentralen. Används som requester i formulärutskick." ] ;
+       fhir:isExample [ fhir:v true ] ;
+       fhir:profile ( [
+         fhir:v "https://fhir.inera.se/ig/formular-r5/StructureDefinition/formular-practitioner-role"^^xsd:anyURI ;
+         fhir:link <https://fhir.inera.se/ig/formular-r5/StructureDefinition/formular-practitioner-role>
+       ] )
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "StructureDefinition:extension"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://fhir.inera.se/ig/formular-r5/StructureDefinition/form-mandatory> ;
+         fhir:reference [ fhir:v "StructureDefinition/form-mandatory" ]
+       ] ;
+       fhir:name [ fhir:v "Obligatoriskt formulär" ] ;
+       fhir:description [ fhir:v "Anger om formuläret är obligatoriskt att besvara. Motsvarar mandatory." ] ;
+       fhir:isExample [ fhir:v false ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "StructureDefinition:extension"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://fhir.inera.se/ig/formular-r5/StructureDefinition/se-address-person-type> ;
+         fhir:reference [ fhir:v "StructureDefinition/se-address-person-type" ]
+       ] ;
+       fhir:name [ fhir:v "Officiell adresstyp (spegling av SEBaseAddressPersonExtension)" ] ;
+       fhir:description [ fhir:v "R5-spegling av HL7 Swedens SEBaseAddressPersonExtension (hl7se.fhir.base 1.1.0, FHIR R4). Anger adressens officiella typ — folkbokföringsadress, särskild postadress m.m. — enligt SEBaseAddressPersonVS. Speglingen har egen kanonisk adress eftersom en R4-extension inte kan användas i en R5-IG." ] ;
+       fhir:isExample [ fhir:v false ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "StructureDefinition:resource"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://fhir.inera.se/ig/formular-r5/StructureDefinition/formular-organization> ;
+         fhir:reference [ fhir:v "StructureDefinition/formular-organization" ]
+       ] ;
+       fhir:name [ fhir:v "Organization (spegling av SEBaseOrganization)" ] ;
+       fhir:description [ fhir:v "R5-spegling av HL7 Swedens basprofil SEBaseOrganization (hl7se.fhir.base 1.1.0, FHIR R4). Speglar identifier-slicing (HSA-id och organisationsnummer) samt type-bindningen till HSA-verksamhetskoder. Används för vårdgivare och vårdenheter i formulärflödet (beställande enhet, mallägande enhet). Profilen byter förälder till HL7 Swedens R5-profil när en sådan finns, se sidan Mappning till profiler." ] ;
+       fhir:isExample [ fhir:v false ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "StructureDefinition:resource"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://fhir.inera.se/ig/formular-r5/StructureDefinition/formular-patient> ;
+         fhir:reference [ fhir:v "StructureDefinition/formular-patient" ]
+       ] ;
+       fhir:name [ fhir:v "Patient (spegling av SEBasePatient)" ] ;
+       fhir:description [ fhir:v "R5-spegling av HL7 Swedens basprofil SEBasePatient (hl7se.fhir.base 1.1.0, FHIR R4). Begränsningarna (identifier-slicing för personnummer/samordningsnummer/nationellt reservnummer, name-kardinalitet, bindningar) är kopierade från originalet, eftersom en R5-profil inte kan bygga på en R4-profil. Profilen byter förälder till HL7 Swedens R5-profil när en sådan finns, se sidan Mappning till profiler." ] ;
+       fhir:isExample [ fhir:v false ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Patient"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://fhir.inera.se/ig/formular-r5/Patient/patient-exempel> ;
+         fhir:reference [ fhir:v "Patient/patient-exempel" ]
+       ] ;
+       fhir:name [ fhir:v "Patient — Kalle Grankvist" ] ;
+       fhir:description [ fhir:v "Exempelpatient med personnummer (testnummer) enligt profilen formular-patient." ] ;
+       fhir:isExample [ fhir:v true ] ;
+       fhir:profile ( [
+         fhir:v "https://fhir.inera.se/ig/formular-r5/StructureDefinition/formular-patient"^^xsd:anyURI ;
+         fhir:link <https://fhir.inera.se/ig/formular-r5/StructureDefinition/formular-patient>
+       ] )
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "StructureDefinition:resource"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://fhir.inera.se/ig/formular-r5/StructureDefinition/formular-practitioner> ;
+         fhir:reference [ fhir:v "StructureDefinition/formular-practitioner" ]
+       ] ;
+       fhir:name [ fhir:v "Practitioner (spegling av SEBasePractitioner)" ] ;
+       fhir:description [ fhir:v "R5-spegling av HL7 Swedens basprofil SEBasePractitioner (hl7se.fhir.base 1.1.0, FHIR R4). Speglar identifier-slicing (HSA-id), name-kardinalitet samt qualification-slicing (förskrivarkod, legitimationskod, HOSP/SOSNYK/SKR-yrkeskoder och HSA-befattning). Profilen byter förälder till HL7 Swedens R5-profil när en sådan finns, se sidan Mappning till profiler." ] ;
+       fhir:isExample [ fhir:v false ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "StructureDefinition:resource"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://fhir.inera.se/ig/formular-r5/StructureDefinition/formular-practitioner-role> ;
+         fhir:reference [ fhir:v "StructureDefinition/formular-practitioner-role" ]
+       ] ;
+       fhir:name [ fhir:v "PractitionerRole (spegling av SEBasePractitionerRole)" ] ;
+       fhir:description [ fhir:v "R5-spegling av HL7 Swedens basprofil SEBasePractitionerRole (hl7se.fhir.base 1.1.0, FHIR R4). Speglar identifier-slicing (medarbetaruppdragets HSA-id) samt code/specialty-slicing (SOSNYK, SKR-yrke, HSA-befattning respektive SOSNYK/SKR-specialitet). Profilen byter förälder till HL7 Swedens R5-profil när en sådan finns, se sidan Mappning till profiler." ] ;
+       fhir:isExample [ fhir:v false ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "StructureDefinition:extension"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://fhir.inera.se/ig/formular-r5/StructureDefinition/keep-until> ;
+         fhir:reference [ fhir:v "StructureDefinition/keep-until" ]
+       ] ;
+       fhir:name [ fhir:v "Sparas till" ] ;
+       fhir:description [ fhir:v "Datum för hur länge formuläret ska sparas i Formulärtjänsten innan det gallras eller arkiveras. Saknas extensionen sparas formuläret tills vidare. Det är den personuppgiftsansvarige som ansvarar för att formulär gallras. Motsvarar keepUntil i FormRequestType, där ett tomt värde betyder tills vidare. Varken ServiceRequest eller QuestionnaireResponse har ett element för hur länge information sparas." ] ;
+       fhir:isExample [ fhir:v false ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "CodeSystem"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kontexttyp> ;
+         fhir:reference [ fhir:v "CodeSystem/formular-kontexttyp" ]
+       ] ;
+       fhir:name [ fhir:v "Typ av användningskontext för formulärmallar" ] ;
+       fhir:description [ fhir:v "Typer av användningskontext som formulärmallar behöver men som saknas i HL7:s kodverk usage-context-type. Används i Questionnaire.useContext.code." ] ;
+       fhir:isExample [ fhir:v false ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "ValueSet"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://fhir.inera.se/ig/formular-r5/ValueSet/formular-kategori> ;
+         fhir:reference [ fhir:v "ValueSet/formular-kategori" ]
+       ] ;
+       fhir:name [ fhir:v "Värdemängd för formulärkategori" ] ;
+       fhir:description [ fhir:v "Exempel på formulärkategorier. Bindningen i profilen formular-questionnaire har styrkan example." ] ;
+       fhir:isExample [ fhir:v false ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "StructureDefinition:extension"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://fhir.inera.se/ig/formular-r5/StructureDefinition/healthcare-facility> ;
+         fhir:reference [ fhir:v "StructureDefinition/healthcare-facility" ]
+       ] ;
+       fhir:name [ fhir:v "Vårdenhet" ] ;
+       fhir:description [ fhir:v "Den vårdenhet som äger/tillhandahåller formulärmallen. Motsvarar healthCareFacilityUnit. Referensen får vara logisk: eftersom det saknas ett nationellt FHIR-register över organisationer tillåts antingen en direkt referens (reference) eller en logisk referens via identifier (HSA-id) — minst en av dem SKA finnas (invariant formular-1)." ] ;
+       fhir:isExample [ fhir:v false ]
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Organization"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://fhir.inera.se/ig/formular-r5/Organization/organization-vardenhet-exempel> ;
+         fhir:reference [ fhir:v "Organization/organization-vardenhet-exempel" ]
+       ] ;
+       fhir:name [ fhir:v "Vårdenhet — Testvårdcentralen" ] ;
+       fhir:description [ fhir:v "Exempel på vårdenhet med HSA-id (testvärde). Mallägande och beställande enhet i exemplen." ] ;
+       fhir:isExample [ fhir:v true ] ;
+       fhir:profile ( [
+         fhir:v "https://fhir.inera.se/ig/formular-r5/StructureDefinition/formular-organization"^^xsd:anyURI ;
+         fhir:link <https://fhir.inera.se/ig/formular-r5/StructureDefinition/formular-organization>
+       ] )
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "Practitioner"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://fhir.inera.se/ig/formular-r5/Practitioner/practitioner-exempel> ;
+         fhir:reference [ fhir:v "Practitioner/practitioner-exempel" ]
+       ] ;
+       fhir:name [ fhir:v "Vårdpersonal — Doris Doktor" ] ;
+       fhir:description [ fhir:v "Exempel på vårdpersonal med HSA-id (testvärde) enligt profilen formular-practitioner." ] ;
+       fhir:isExample [ fhir:v true ] ;
+       fhir:profile ( [
+         fhir:v "https://fhir.inera.se/ig/formular-r5/StructureDefinition/formular-practitioner"^^xsd:anyURI ;
+         fhir:link <https://fhir.inera.se/ig/formular-r5/StructureDefinition/formular-practitioner>
+       ] )
+     ] [
+       fhir:extension ( [
+         fhir:url [ fhir:v "http://hl7.org/fhir/tools/StructureDefinition/resource-information"^^xsd:anyURI ] ;
+         fhir:value [
+           a fhir:string ;
+           fhir:v "CapabilityStatement"
+         ]
+       ] ) ;
+       fhir:reference [
+         fhir:link <https://fhir.inera.se/ig/formular-r5/CapabilityStatement/vardsystem-klient> ;
+         fhir:reference [ fhir:v "CapabilityStatement/vardsystem-klient" ]
+       ] ;
+       fhir:name [ fhir:v "Vårdsystem som FHIR-klient (krav)" ] ;
+       fhir:description [ fhir:v "Det ett anslutande vårdsystem minst ska klara som FHIR R5-klient mot Formulärtjänsten." ] ;
+       fhir:isExample [ fhir:v false ]
+     ] ) ;
+     fhir:page [
+       fhir:source [
+         a fhir:url ;
+         fhir:v "toc.html"^^xsd:anyURI
+       ] ;
+       fhir:name [ fhir:v "toc.html"^^xsd:anyURI ] ;
+       fhir:title [ fhir:v "Table of Contents" ] ;
+       fhir:generation [ fhir:v "html" ] ;
+       fhir:page ( [
+         fhir:source [
+           a fhir:url ;
+           fhir:v "index.html"^^xsd:anyURI
+         ] ;
+         fhir:name [ fhir:v "index.html"^^xsd:anyURI ] ;
+         fhir:title [ fhir:v "Hem" ] ;
+         fhir:generation [ fhir:v "markdown" ]
+       ] [
+         fhir:source [
+           a fhir:url ;
+           fhir:v "introduction.html"^^xsd:anyURI
+         ] ;
+         fhir:name [ fhir:v "introduction.html"^^xsd:anyURI ] ;
+         fhir:title [ fhir:v "Inledning" ] ;
+         fhir:generation [ fhir:v "markdown" ]
+       ] [
+         fhir:source [
+           a fhir:url ;
+           fhir:v "information-basis.html"^^xsd:anyURI
+         ] ;
+         fhir:name [ fhir:v "information-basis.html"^^xsd:anyURI ] ;
+         fhir:title [ fhir:v "Informationsunderlag" ] ;
+         fhir:generation [ fhir:v "markdown" ]
+       ] [
+         fhir:source [
+           a fhir:url ;
+           fhir:v "use-cases.html"^^xsd:anyURI
+         ] ;
+         fhir:name [ fhir:v "use-cases.html"^^xsd:anyURI ] ;
+         fhir:title [ fhir:v "Användningsfall" ] ;
+         fhir:generation [ fhir:v "markdown" ]
+       ] [
+         fhir:source [
+           a fhir:url ;
+           fhir:v "roles-and-responsibilities.html"^^xsd:anyURI
+         ] ;
+         fhir:name [ fhir:v "roles-and-responsibilities.html"^^xsd:anyURI ] ;
+         fhir:title [ fhir:v "Roller och ansvar" ] ;
+         fhir:generation [ fhir:v "markdown" ]
+       ] [
+         fhir:source [
+           a fhir:url ;
+           fhir:v "mappings.html"^^xsd:anyURI
+         ] ;
+         fhir:name [ fhir:v "mappings.html"^^xsd:anyURI ] ;
+         fhir:title [ fhir:v "Mappning till profiler" ] ;
+         fhir:generation [ fhir:v "markdown" ]
+       ] [
+         fhir:source [
+           a fhir:url ;
+           fhir:v "mapping-forminteraction.html"^^xsd:anyURI
+         ] ;
+         fhir:name [ fhir:v "mapping-forminteraction.html"^^xsd:anyURI ] ;
+         fhir:title [ fhir:v "Mappning mot forminteraction 2.1" ] ;
+         fhir:generation [ fhir:v "markdown" ]
+       ] [
+         fhir:source [
+           a fhir:url ;
+           fhir:v "rest-interactions.html"^^xsd:anyURI
+         ] ;
+         fhir:name [ fhir:v "rest-interactions.html"^^xsd:anyURI ] ;
+         fhir:title [ fhir:v "REST-interaktioner och sökparametrar" ] ;
+         fhir:generation [ fhir:v "markdown" ]
+       ] [
+         fhir:source [
+           a fhir:url ;
+           fhir:v "expected-responses.html"^^xsd:anyURI
+         ] ;
+         fhir:name [ fhir:v "expected-responses.html"^^xsd:anyURI ] ;
+         fhir:title [ fhir:v "Förväntade svar" ] ;
+         fhir:generation [ fhir:v "markdown" ]
+       ] [
+         fhir:source [
+           a fhir:url ;
+           fhir:v "error-handling.html"^^xsd:anyURI
+         ] ;
+         fhir:name [ fhir:v "error-handling.html"^^xsd:anyURI ] ;
+         fhir:title [ fhir:v "Felhantering" ] ;
+         fhir:generation [ fhir:v "markdown" ]
+       ] [
+         fhir:source [
+           a fhir:url ;
+           fhir:v "capabilitystatement.html"^^xsd:anyURI
+         ] ;
+         fhir:name [ fhir:v "capabilitystatement.html"^^xsd:anyURI ] ;
+         fhir:title [ fhir:v "CapabilityStatement" ] ;
+         fhir:generation [ fhir:v "markdown" ]
+       ] [
+         fhir:source [
+           a fhir:url ;
+           fhir:v "security.html"^^xsd:anyURI
+         ] ;
+         fhir:name [ fhir:v "security.html"^^xsd:anyURI ] ;
+         fhir:title [ fhir:v "Säkerhet och behörighet" ] ;
+         fhir:generation [ fhir:v "markdown" ]
+       ] [
+         fhir:source [
+           a fhir:url ;
+           fhir:v "testing.html"^^xsd:anyURI
+         ] ;
+         fhir:name [ fhir:v "testing.html"^^xsd:anyURI ] ;
+         fhir:title [ fhir:v "Testning och validering" ] ;
+         fhir:generation [ fhir:v "markdown" ]
+       ] [
+         fhir:source [
+           a fhir:url ;
+           fhir:v "about.html"^^xsd:anyURI
+         ] ;
+         fhir:name [ fhir:v "about.html"^^xsd:anyURI ] ;
+         fhir:title [ fhir:v "Om" ] ;
+         fhir:generation [ fhir:v "markdown" ]
+       ] [
+         fhir:source [
+           a fhir:url ;
+           fhir:v "downloads.html"^^xsd:anyURI
+         ] ;
+         fhir:name [ fhir:v "downloads.html"^^xsd:anyURI ] ;
+         fhir:title [ fhir:v "Nedladdningar" ] ;
+         fhir:generation [ fhir:v "markdown" ]
+       ] [
+         fhir:source [
+           a fhir:url ;
+           fhir:v "version-history.html"^^xsd:anyURI
+         ] ;
+         fhir:name [ fhir:v "version-history.html"^^xsd:anyURI ] ;
+         fhir:title [ fhir:v "Versionshistorik" ] ;
+         fhir:generation [ fhir:v "markdown" ]
+       ] )
+     ] ;
+     fhir:parameter ( [
+       fhir:code [
+         fhir:system [ fhir:v "http://hl7.org/fhir/tools/CodeSystem/ig-parameters"^^xsd:anyURI ] ;
+         fhir:code [ fhir:v "copyrightyear" ]
+       ] ;
+       fhir:value [ fhir:v "2026+" ]
+     ] [
+       fhir:code [
+         fhir:system [ fhir:v "http://hl7.org/fhir/tools/CodeSystem/ig-parameters"^^xsd:anyURI ] ;
+         fhir:code [ fhir:v "releaselabel" ]
+       ] ;
+       fhir:value [ fhir:v "ci-build" ]
+     ] [
+       fhir:code [
+         fhir:system [ fhir:v "http://hl7.org/fhir/tools/CodeSystem/ig-parameters"^^xsd:anyURI ] ;
+         fhir:code [ fhir:v "show-inherited-invariants" ]
+       ] ;
+       fhir:value [ fhir:v "false" ]
+     ] [
+       fhir:code [
+         fhir:system [ fhir:v "http://hl7.org/fhir/tools/CodeSystem/ig-parameters"^^xsd:anyURI ] ;
+         fhir:code [ fhir:v "usage-stats-opt-out" ]
+       ] ;
+       fhir:value [ fhir:v "true" ]
+     ] [
+       fhir:code [
+         fhir:system [ fhir:v "http://hl7.org/fhir/tools/CodeSystem/ig-parameters"^^xsd:anyURI ] ;
+         fhir:code [ fhir:v "i18n-default-lang" ]
+       ] ;
+       fhir:value [ fhir:v "sv" ]
+     ] [
+       fhir:code [
+         fhir:system [ fhir:v "http://hl7.org/fhir/tools/CodeSystem/ig-parameters"^^xsd:anyURI ] ;
+         fhir:code [ fhir:v "apply-jurisdiction" ]
+       ] ;
+       fhir:value [ fhir:v "false" ]
+     ] [
+       fhir:code [
+         fhir:system [ fhir:v "http://hl7.org/fhir/tools/CodeSystem/ig-parameters"^^xsd:anyURI ] ;
+         fhir:code [ fhir:v "apply-publisher" ]
+       ] ;
+       fhir:value [ fhir:v "true" ]
+     ] [
+       fhir:code [
+         fhir:system [ fhir:v "http://hl7.org/fhir/tools/CodeSystem/ig-parameters"^^xsd:anyURI ] ;
+         fhir:code [ fhir:v "apply-version" ]
+       ] ;
+       fhir:value [ fhir:v "false" ]
+     ] [
+       fhir:code [
+         fhir:system [ fhir:v "http://hl7.org/fhir/tools/CodeSystem/ig-parameters"^^xsd:anyURI ] ;
+         fhir:code [ fhir:v "default-version" ]
+       ] ;
+       fhir:value [ fhir:v "true" ]
+     ] [
+       fhir:code [
+         fhir:system [ fhir:v "http://hl7.org/fhir/tools/CodeSystem/ig-parameters"^^xsd:anyURI ] ;
+         fhir:code [ fhir:v "apply-contact" ]
+       ] ;
+       fhir:value [ fhir:v "false" ]
+     ] [
+       fhir:code [
+         fhir:system [ fhir:v "http://hl7.org/fhir/tools/CodeSystem/ig-parameters"^^xsd:anyURI ] ;
+         fhir:code [ fhir:v "display-warnings" ]
+       ] ;
+       fhir:value [ fhir:v "true" ]
+     ] [
+       fhir:code [
+         fhir:system [ fhir:v "http://hl7.org/fhir/tools/CodeSystem/ig-parameters"^^xsd:anyURI ] ;
+         fhir:code [ fhir:v "autoload-resources" ]
+       ] ;
+       fhir:value [ fhir:v "true" ]
+     ] [
+       fhir:code [
+         fhir:system [ fhir:v "http://hl7.org/fhir/guide-parameter-code"^^xsd:anyURI ] ;
+         fhir:code [ fhir:v "path-resource" ]
+       ] ;
+       fhir:value [ fhir:v "input/capabilities" ]
+     ] [
+       fhir:code [
+         fhir:system [ fhir:v "http://hl7.org/fhir/guide-parameter-code"^^xsd:anyURI ] ;
+         fhir:code [ fhir:v "path-resource" ]
+       ] ;
+       fhir:value [ fhir:v "input/examples" ]
+     ] [
+       fhir:code [
+         fhir:system [ fhir:v "http://hl7.org/fhir/guide-parameter-code"^^xsd:anyURI ] ;
+         fhir:code [ fhir:v "path-resource" ]
+       ] ;
+       fhir:value [ fhir:v "input/extensions" ]
+     ] [
+       fhir:code [
+         fhir:system [ fhir:v "http://hl7.org/fhir/guide-parameter-code"^^xsd:anyURI ] ;
+         fhir:code [ fhir:v "path-resource" ]
+       ] ;
+       fhir:value [ fhir:v "input/models" ]
+     ] [
+       fhir:code [
+         fhir:system [ fhir:v "http://hl7.org/fhir/guide-parameter-code"^^xsd:anyURI ] ;
+         fhir:code [ fhir:v "path-resource" ]
+       ] ;
+       fhir:value [ fhir:v "input/operations" ]
+     ] [
+       fhir:code [
+         fhir:system [ fhir:v "http://hl7.org/fhir/guide-parameter-code"^^xsd:anyURI ] ;
+         fhir:code [ fhir:v "path-resource" ]
+       ] ;
+       fhir:value [ fhir:v "input/profiles" ]
+     ] [
+       fhir:code [
+         fhir:system [ fhir:v "http://hl7.org/fhir/guide-parameter-code"^^xsd:anyURI ] ;
+         fhir:code [ fhir:v "path-resource" ]
+       ] ;
+       fhir:value [ fhir:v "input/resources" ]
+     ] [
+       fhir:code [
+         fhir:system [ fhir:v "http://hl7.org/fhir/guide-parameter-code"^^xsd:anyURI ] ;
+         fhir:code [ fhir:v "path-resource" ]
+       ] ;
+       fhir:value [ fhir:v "input/vocabulary" ]
+     ] [
+       fhir:code [
+         fhir:system [ fhir:v "http://hl7.org/fhir/guide-parameter-code"^^xsd:anyURI ] ;
+         fhir:code [ fhir:v "path-resource" ]
+       ] ;
+       fhir:value [ fhir:v "input/maps" ]
+     ] [
+       fhir:code [
+         fhir:system [ fhir:v "http://hl7.org/fhir/guide-parameter-code"^^xsd:anyURI ] ;
+         fhir:code [ fhir:v "path-resource" ]
+       ] ;
+       fhir:value [ fhir:v "input/testing" ]
+     ] [
+       fhir:code [
+         fhir:system [ fhir:v "http://hl7.org/fhir/guide-parameter-code"^^xsd:anyURI ] ;
+         fhir:code [ fhir:v "path-resource" ]
+       ] ;
+       fhir:value [ fhir:v "input/history" ]
+     ] [
+       fhir:code [
+         fhir:system [ fhir:v "http://hl7.org/fhir/guide-parameter-code"^^xsd:anyURI ] ;
+         fhir:code [ fhir:v "path-resource" ]
+       ] ;
+       fhir:value [ fhir:v "fsh-generated/resources" ]
+     ] [
+       fhir:code [
+         fhir:system [ fhir:v "http://hl7.org/fhir/guide-parameter-code"^^xsd:anyURI ] ;
+         fhir:code [ fhir:v "path-pages" ]
+       ] ;
+       fhir:value [ fhir:v "template/config" ]
+     ] [
+       fhir:code [
+         fhir:system [ fhir:v "http://hl7.org/fhir/guide-parameter-code"^^xsd:anyURI ] ;
+         fhir:code [ fhir:v "path-pages" ]
+       ] ;
+       fhir:value [ fhir:v "input/assets" ]
+     ] [
+       fhir:code [
+         fhir:system [ fhir:v "http://hl7.org/fhir/guide-parameter-code"^^xsd:anyURI ] ;
+         fhir:code [ fhir:v "path-pages" ]
+       ] ;
+       fhir:value [ fhir:v "input/images" ]
+     ] [
+       fhir:code [
+         fhir:system [ fhir:v "http://hl7.org/fhir/tools/CodeSystem/ig-parameters"^^xsd:anyURI ] ;
+         fhir:code [ fhir:v "path-liquid-template" ]
+       ] ;
+       fhir:value [ fhir:v "template/liquid" ]
+     ] [
+       fhir:code [
+         fhir:system [ fhir:v "http://hl7.org/fhir/tools/CodeSystem/ig-parameters"^^xsd:anyURI ] ;
+         fhir:code [ fhir:v "path-liquid-template" ]
+       ] ;
+       fhir:value [ fhir:v "input/liquid" ]
+     ] [
+       fhir:code [
+         fhir:system [ fhir:v "http://hl7.org/fhir/tools/CodeSystem/ig-parameters"^^xsd:anyURI ] ;
+         fhir:code [ fhir:v "path-qa" ]
+       ] ;
+       fhir:value [ fhir:v "temp/qa" ]
+     ] [
+       fhir:code [
+         fhir:system [ fhir:v "http://hl7.org/fhir/tools/CodeSystem/ig-parameters"^^xsd:anyURI ] ;
+         fhir:code [ fhir:v "path-temp" ]
+       ] ;
+       fhir:value [ fhir:v "temp/pages" ]
+     ] [
+       fhir:code [
+         fhir:system [ fhir:v "http://hl7.org/fhir/tools/CodeSystem/ig-parameters"^^xsd:anyURI ] ;
+         fhir:code [ fhir:v "path-output" ]
+       ] ;
+       fhir:value [ fhir:v "output" ]
+     ] [
+       fhir:code [
+         fhir:system [ fhir:v "http://hl7.org/fhir/guide-parameter-code"^^xsd:anyURI ] ;
+         fhir:code [ fhir:v "path-tx-cache" ]
+       ] ;
+       fhir:value [ fhir:v "input-cache/txcache" ]
+     ] [
+       fhir:code [
+         fhir:system [ fhir:v "http://hl7.org/fhir/tools/CodeSystem/ig-parameters"^^xsd:anyURI ] ;
+         fhir:code [ fhir:v "path-suppressed-warnings" ]
+       ] ;
+       fhir:value [ fhir:v "input/ignoreWarnings.txt" ]
+     ] [
+       fhir:code [
+         fhir:system [ fhir:v "http://hl7.org/fhir/tools/CodeSystem/ig-parameters"^^xsd:anyURI ] ;
+         fhir:code [ fhir:v "path-history" ]
+       ] ;
+       fhir:value [ fhir:v "https://fhir.inera.se/ig/formular-r5/history.html" ]
+     ] [
+       fhir:code [
+         fhir:system [ fhir:v "http://hl7.org/fhir/tools/CodeSystem/ig-parameters"^^xsd:anyURI ] ;
+         fhir:code [ fhir:v "template-html" ]
+       ] ;
+       fhir:value [ fhir:v "template-page.html" ]
+     ] [
+       fhir:code [
+         fhir:system [ fhir:v "http://hl7.org/fhir/tools/CodeSystem/ig-parameters"^^xsd:anyURI ] ;
+         fhir:code [ fhir:v "template-md" ]
+       ] ;
+       fhir:value [ fhir:v "template-page-md.html" ]
+     ] [
+       fhir:code [
+         fhir:system [ fhir:v "http://hl7.org/fhir/tools/CodeSystem/ig-parameters"^^xsd:anyURI ] ;
+         fhir:code [ fhir:v "apply-context" ]
+       ] ;
+       fhir:value [ fhir:v "true" ]
+     ] [
+       fhir:code [
+         fhir:system [ fhir:v "http://hl7.org/fhir/tools/CodeSystem/ig-parameters"^^xsd:anyURI ] ;
+         fhir:code [ fhir:v "apply-copyright" ]
+       ] ;
+       fhir:value [ fhir:v "true" ]
+     ] [
+       fhir:code [
+         fhir:system [ fhir:v "http://hl7.org/fhir/tools/CodeSystem/ig-parameters"^^xsd:anyURI ] ;
+         fhir:code [ fhir:v "apply-license" ]
+       ] ;
+       fhir:value [ fhir:v "true" ]
+     ] [
+       fhir:code [
+         fhir:system [ fhir:v "http://hl7.org/fhir/tools/CodeSystem/ig-parameters"^^xsd:anyURI ] ;
+         fhir:code [ fhir:v "apply-wg" ]
+       ] ;
+       fhir:value [ fhir:v "true" ]
+     ] [
+       fhir:code [
+         fhir:system [ fhir:v "http://hl7.org/fhir/tools/CodeSystem/ig-parameters"^^xsd:anyURI ] ;
+         fhir:code [ fhir:v "active-tables" ]
+       ] ;
+       fhir:value [ fhir:v "true" ]
+     ] [
+       fhir:code [
+         fhir:system [ fhir:v "http://hl7.org/fhir/tools/CodeSystem/ig-parameters"^^xsd:anyURI ] ;
+         fhir:code [ fhir:v "fmm-definition" ]
+       ] ;
+       fhir:value [ fhir:v "http://hl7.org/fhir/versions.html#maturity" ]
+     ] [
+       fhir:code [
+         fhir:system [ fhir:v "http://hl7.org/fhir/tools/CodeSystem/ig-parameters"^^xsd:anyURI ] ;
+         fhir:code [ fhir:v "propagate-status" ]
+       ] ;
+       fhir:value [ fhir:v "true" ]
+     ] [
+       fhir:code [
+         fhir:system [ fhir:v "http://hl7.org/fhir/tools/CodeSystem/ig-parameters"^^xsd:anyURI ] ;
+         fhir:code [ fhir:v "excludelogbinaryformat" ]
+       ] ;
+       fhir:value [ fhir:v "true" ]
+     ] [
+       fhir:code [
+         fhir:system [ fhir:v "http://hl7.org/fhir/tools/CodeSystem/ig-parameters"^^xsd:anyURI ] ;
+         fhir:code [ fhir:v "tabbed-snapshots" ]
+       ] ;
+       fhir:value [ fhir:v "true" ]
+     ] )
+  ] . # 
+
+# -------------------------------------------------------------------------------------
+

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="formular-kategori"/>
+  <language value="sv"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Genererad berättande text: CodeSystem formular-kategori</b></p><a name="formular-kategori"> </a><a name="hcformular-kategori"> </a><p>Detta case-sensitive kodsystem <code>https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori</code> definierar följande koder:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Kod</b></td><td><b>Visning</b></td><td><b>Definition</b></td></tr><tr><td style="white-space:nowrap">halsodeklaration<a name="formular-kategori-halsodeklaration"> </a></td><td>Hälsodeklaration</td><td>Hälsodeklaration inför besök eller behandling.</td></tr><tr><td style="white-space:nowrap">symtomskattning<a name="formular-kategori-symtomskattning"> </a></td><td>Symtomskattning</td><td>Skattningsformulär för symtom, till exempel EQ-5D eller AUDIT-C.</td></tr><tr><td style="white-space:nowrap">screening<a name="formular-kategori-screening"> </a></td><td>Screening</td><td>Formulär inom ett screeningprogram.</td></tr><tr><td style="white-space:nowrap">anamnes<a name="formular-kategori-anamnes"> </a></td><td>Anamnes</td><td>Uppgifter om sjukhistoria inför en vårdkontakt.</td></tr><tr><td style="white-space:nowrap">uppfoljning<a name="formular-kategori-uppfoljning"> </a></td><td>Uppföljning</td><td>Uppföljning efter besök, behandling eller åtgärd.</td></tr><tr><td style="white-space:nowrap">ansokan<a name="formular-kategori-ansokan"> </a></td><td>Ansökan</td><td>Ansökan eller begäran till vården.</td></tr><tr><td style="white-space:nowrap">ovrigt<a name="formular-kategori-ovrigt"> </a></td><td>Övrigt</td><td>Formulär som inte passar i någon annan kategori.</td></tr></table></div>
+  </text>
+  <url value="https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori"/>
+  <version value="1.0.0"/>
+  <name value="FormularKategoriCS"/>
+  <title value="Formulärkategori"/>
+  <status value="draft"/>
+  <experimental value="true"/>
+  <date value="2026-12-14T12:46:51+00:00"/>
+  <publisher value="Inera AB"/>
+  <description value="Exempel på kategorier för formulärmallar, hämtade ur dagens mallbestånd. Kodverket är inte nationellt fastställt. Tjänstekontraktet anger kategori som fri text (category), och det finns i dag inget fastställt kodverk för formulärkategori. Kodverket är därför bundet med styrkan example: vårdgivare får använda egna kategorier."/>
+  <caseSensitive value="true"/>
+  <content value="complete"/>
+  <count value="7"/>
+  <concept>
+    <code value="halsodeklaration"/>
+    <display value="Hälsodeklaration"/>
+    <definition value="Hälsodeklaration inför besök eller behandling."/>
+  </concept>
+  <concept>
+    <code value="symtomskattning"/>
+    <display value="Symtomskattning"/>
+    <definition value="Skattningsformulär för symtom, till exempel EQ-5D eller AUDIT-C."/>
+  </concept>
+  <concept>
+    <code value="screening"/>
+    <display value="Screening"/>
+    <definition value="Formulär inom ett screeningprogram."/>
+  </concept>
+  <concept>
+    <code value="anamnes"/>
+    <display value="Anamnes"/>
+    <definition value="Uppgifter om sjukhistoria inför en vårdkontakt."/>
+  </concept>
+  <concept>
+    <code value="uppfoljning"/>
+    <display value="Uppföljning"/>
+    <definition value="Uppföljning efter besök, behandling eller åtgärd."/>
+  </concept>
+  <concept>
+    <code value="ansokan"/>
+    <display value="Ansökan"/>
+    <definition value="Ansökan eller begäran till vården."/>
+  </concept>
+  <concept>
+    <code value="ovrigt"/>
+    <display value="Övrigt"/>
+    <definition value="Formulär som inte passar i någon annan kategori."/>
+  </concept>
+</CodeSystem>
