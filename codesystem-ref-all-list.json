@@ -1,0 +1,341 @@
+{
+  "codeSystems" : [{
+    "url" : "http://hl7.org/fhir/address-type",
+    "version" : "5.0.0",
+    "status" : "active",
+    "name" : "AddressType",
+    "title" : "AddressType",
+    "description" : "The type of an address (physical / postal).",
+    "oids" : ["2.16.840.1.113883.4.642.1.70"],
+    "uses" : {
+    },
+    "http://hl7.org/fhir/R5/valueset-address-type.html" : "AddressType"
+  },
+  {
+    "url" : "http://hl7.org/fhir/address-use",
+    "version" : "5.0.0",
+    "status" : "active",
+    "name" : "AddressUse",
+    "title" : "AddressUse",
+    "description" : "The use of an address.",
+    "oids" : ["2.16.840.1.113883.4.642.1.68"],
+    "uses" : {
+    },
+    "http://hl7.org/fhir/R5/valueset-address-use.html" : "AddressUse"
+  },
+  {
+    "url" : "http://hl7.org/fhir/administrative-gender",
+    "version" : "5.0.0",
+    "status" : "active",
+    "name" : "AdministrativeGender",
+    "title" : "AdministrativeGender",
+    "description" : "The gender of a person used for administrative purposes.",
+    "oids" : ["2.16.840.1.113883.4.642.4.2"],
+    "uses" : {
+    },
+    "http://hl7.org/fhir/R5/valueset-administrative-gender.html" : "AdministrativeGender"
+  },
+  {
+    "url" : "http://hl7.org/fhir/fhir-types",
+    "version" : "5.0.0",
+    "status" : "active",
+    "name" : "FHIRTypes",
+    "title" : "All FHIR Types",
+    "description" : "One of the types defined as part of this version of FHIR.",
+    "oids" : ["2.16.840.1.113883.4.642.4.1802"],
+    "uses" : {
+    },
+    "http://hl7.org/fhir/R5/valueset-resource-types.html" : "Resource Types"
+  },
+  {
+    "url" : "http://hl7.org/fhir/identifier-use",
+    "version" : "5.0.0",
+    "status" : "active",
+    "name" : "IdentifierUse",
+    "title" : "IdentifierUse",
+    "description" : "Identifies the purpose for this identifier, if known .",
+    "oids" : ["2.16.840.1.113883.4.642.1.58"],
+    "uses" : {
+    },
+    "http://hl7.org/fhir/R5/valueset-identifier-use.html" : "IdentifierUse"
+  },
+  {
+    "url" : "http://hl7.org/fhir/item-type",
+    "version" : "5.0.0",
+    "status" : "active",
+    "name" : "QuestionnaireItemType",
+    "title" : "Questionnaire Item Type",
+    "description" : "Distinguishes groups from questions and display text and indicates data type for questions.",
+    "oids" : ["2.16.840.1.113883.4.642.1.438",
+    "2.16.840.1.113883.4.642.4.445"],
+    "uses" : {
+    },
+    "http://hl7.org/fhir/R5/valueset-item-type.html" : "Questionnaire Item Type"
+  },
+  {
+    "url" : "http://hl7.org/fhir/link-type",
+    "version" : "5.0.0",
+    "status" : "active",
+    "name" : "LinkType",
+    "title" : "Link Type",
+    "description" : "The type of link between this Patient resource and other Patient/RelatedPerson resource(s).",
+    "oids" : ["2.16.840.1.113883.4.642.1.413",
+    "2.16.840.1.113883.4.642.2.234",
+    "2.16.840.1.113883.4.642.4.424"],
+    "uses" : {
+    },
+    "http://hl7.org/fhir/R5/valueset-link-type.html" : "Link Type"
+  },
+  {
+    "url" : "http://hl7.org/fhir/publication-status",
+    "version" : "5.0.0",
+    "status" : "active",
+    "name" : "PublicationStatus",
+    "title" : "PublicationStatus",
+    "description" : "The lifecycle status of an artifact.",
+    "oids" : ["2.16.840.1.113883.4.642.4.4"],
+    "uses" : {
+    },
+    "http://hl7.org/fhir/R5/valueset-publication-status.html" : "PublicationStatus"
+  },
+  {
+    "url" : "http://hl7.org/fhir/questionnaire-answer-constraint",
+    "version" : "5.0.0",
+    "status" : "active",
+    "name" : "QuestionnaireAnswerConstraint",
+    "title" : "Questionnaire answer constraint codes",
+    "description" : "Codes that describe the types of constraints possible on a question item that has a list of permitted answers",
+    "oids" : ["2.16.840.1.113883.4.642.4.2019"],
+    "uses" : {
+    },
+    "http://hl7.org/fhir/R5/valueset-questionnaire-answer-constraint.html" : "Questionnaire answer constraints value set"
+  },
+  {
+    "url" : "http://hl7.org/fhir/questionnaire-answers-status",
+    "version" : "5.0.0",
+    "status" : "active",
+    "name" : "QuestionnaireResponseStatus",
+    "title" : "Questionnaire Response Status",
+    "description" : "Lifecycle status of the questionnaire response.",
+    "oids" : ["2.16.840.1.113883.4.642.2.258",
+    "2.16.840.1.113883.4.642.1.441",
+    "2.16.840.1.113883.4.642.4.448"],
+    "uses" : {
+    },
+    "http://hl7.org/fhir/R5/valueset-questionnaire-answers-status.html" : "Questionnaire Response Status"
+  },
+  {
+    "url" : "http://hl7.org/fhir/questionnaire-disabled-display",
+    "version" : "5.0.0",
+    "status" : "active",
+    "name" : "QuestionnaireItemDisabledDisplay",
+    "title" : "Questionnaire Item Disabled Display",
+    "description" : "QuestionnaireItemDisabledDisplay",
+    "oids" : ["2.16.840.1.113883.4.642.4.2016"],
+    "uses" : {
+    },
+    "http://hl7.org/fhir/R5/valueset-questionnaire-disabled-display.html" : "Questionnaire Item Disabled Display"
+  },
+  {
+    "url" : "http://hl7.org/fhir/questionnaire-enable-behavior",
+    "version" : "5.0.0",
+    "status" : "active",
+    "name" : "EnableWhenBehavior",
+    "title" : "Enable When Behavior",
+    "description" : "Controls how multiple enableWhen values are interpreted -  whether all or any must be true.",
+    "oids" : ["2.16.840.1.113883.4.642.4.1008"],
+    "uses" : {
+    },
+    "http://hl7.org/fhir/R5/valueset-questionnaire-enable-behavior.html" : "Enable When Behavior"
+  },
+  {
+    "url" : "http://hl7.org/fhir/questionnaire-enable-operator",
+    "version" : "5.0.0",
+    "status" : "active",
+    "name" : "QuestionnaireItemOperator",
+    "title" : "Questionnaire Item Operator",
+    "description" : "The criteria by which a question is enabled.",
+    "oids" : ["2.16.840.1.113883.4.642.4.1006"],
+    "uses" : {
+    },
+    "http://hl7.org/fhir/R5/valueset-questionnaire-enable-operator.html" : "Questionnaire Item Operator"
+  },
+  {
+    "url" : "http://hl7.org/fhir/request-intent",
+    "version" : "5.0.0",
+    "status" : "draft",
+    "name" : "RequestIntent",
+    "title" : "RequestIntent",
+    "description" : "Codes indicating the degree of authority/intentionality associated with a request.",
+    "oids" : ["2.16.840.1.113883.4.642.4.114"],
+    "uses" : {
+    },
+    "http://hl7.org/fhir/R5/valueset-request-intent.html" : "RequestIntent"
+  },
+  {
+    "url" : "http://hl7.org/fhir/request-priority",
+    "version" : "5.0.0",
+    "status" : "draft",
+    "name" : "RequestPriority",
+    "title" : "RequestPriority",
+    "description" : "Identifies the level of importance to be assigned to actioning the request.",
+    "oids" : ["2.16.840.1.113883.4.642.4.116"],
+    "uses" : {
+    },
+    "http://hl7.org/fhir/R5/valueset-request-priority.html" : "RequestPriority"
+  },
+  {
+    "url" : "http://hl7.org/fhir/request-status",
+    "version" : "5.0.0",
+    "status" : "draft",
+    "name" : "RequestStatus",
+    "title" : "RequestStatus",
+    "description" : "Codes identifying the lifecycle stage of a request.",
+    "oids" : ["2.16.840.1.113883.4.642.4.112"],
+    "uses" : {
+    },
+    "http://hl7.org/fhir/R5/valueset-request-status.html" : "RequestStatus"
+  },
+  {
+    "url" : "http://hl7.org/fhir/service-mode",
+    "version" : "5.0.0",
+    "status" : "active",
+    "name" : "ServiceMode",
+    "title" : "Service Mode",
+    "description" : "An example set of Service Modes that could be applicable to use to characterize HealthcareServices or PractitionerRoles while searching",
+    "oids" : ["2.16.840.1.113883.4.642.4.2116"],
+    "uses" : {
+    },
+    "http://hl7.org/fhir/R5/valueset-service-mode.html" : "Service Mode"
+  },
+  {
+    "url" : "http://hl7.org/fhir/servicerequest-orderdetail-parameter-code",
+    "version" : "5.0.0",
+    "status" : "active",
+    "name" : "ServiceRequestOrderDetailParameterCode",
+    "title" : "Service Request Order Detail Parameter Code",
+    "description" : "Codes providing the parameter codes for service request details.",
+    "uses" : {
+    },
+    "http://hl7.org/fhir/R5/valueset-servicerequest-orderdetail-parameter-code.html" : "Servicerequest OrderDetail Parameter Code"
+  },
+  {
+    "url" : "http://hl7.org/fhir/version-algorithm",
+    "version" : "5.0.0",
+    "status" : "active",
+    "name" : "VersionAlgorithm",
+    "title" : "Version Algorithm",
+    "description" : "Indicates the mechanism used to compare versions to determine which is more current.",
+    "oids" : ["2.16.840.1.113883.4.642.4.1989"],
+    "uses" : {
+    },
+    "http://hl7.org/fhir/R5/valueset-version-algorithm.html" : "Version Algorithm"
+  },
+  {
+    "url" : "http://terminology.hl7.org/CodeSystem/common-tags",
+    "version" : "1.0.1",
+    "status" : "active",
+    "name" : "CommonTags",
+    "title" : "Common Tags",
+    "description" : "Common Tag Codes defined by FHIR project",
+    "oids" : ["2.16.840.1.113883.4.642.1.1067"],
+    "uses" : {
+    },
+    "http://hl7.org/fhir/R5/valueset-common-tags.html" : "Common Tags"
+  },
+  {
+    "url" : "http://terminology.hl7.org/CodeSystem/practitioner-role",
+    "version" : "1.0.1",
+    "status" : "active",
+    "name" : "PractitionerRole",
+    "title" : "Practitioner role",
+    "description" : "This example value set defines a set of codes that can be used to indicate the role of a Practitioner.",
+    "oids" : ["2.16.840.1.113883.4.642.1.1132"],
+    "uses" : {
+    },
+    "http://hl7.org/fhir/R5/valueset-practitioner-role.html" : "Practitioner Role"
+  },
+  {
+    "url" : "http://terminology.hl7.org/CodeSystem/usage-context-type",
+    "version" : "2.0.1",
+    "status" : "active",
+    "name" : "UsageContextType",
+    "title" : "UsageContextType",
+    "description" : "A code that specifies a type of context being specified by a usage context.",
+    "oids" : ["2.16.840.1.113883.4.642.1.1068"],
+    "uses" : {
+    },
+    "http://terminology.hl7.org/7.5.0/ValueSet-usage-context-type.html" : "UsageContextType"
+  },
+  {
+    "url" : "http://terminology.hl7.org/CodeSystem/v2-0131",
+    "version" : "3.0.0",
+    "status" : "active",
+    "name" : "ContactRole2",
+    "title" : "contactRole2",
+    "description" : "Code system of concepts which specify a relationship role that the next of kin/associated parties plays with regard to the patient. Also used in referrals, for example, it may be necessary to identify the contact representative at the clinic that sent a referral. Used in HL7 Version 2 messaging in the NK1 and CTD segments after 2.5, when it replace 2.16.840.1.113883.18.57.",
+    "oids" : ["2.16.840.1.113883.18.58"],
+    "uses" : {
+    },
+    "http://hl7.org/fhir/R5/valueset-patient-contactrelationship.html" : "Patient Contact Relationship "
+  },
+  {
+    "url" : "http://terminology.hl7.org/CodeSystem/v2-0203",
+    "version" : "5.0.0",
+    "status" : "active",
+    "name" : "IdentifierType",
+    "title" : "identifierType",
+    "description" : "HL7-defined code system of concepts specifying type of identifier. Used in HL7 Version 2.x messaging data types CX, PLN, PPN, XCN and XON.",
+    "oids" : ["2.16.840.1.113883.18.108"],
+    "uses" : {
+    },
+    "http://hl7.org/fhir/R5/valueset-identifier-type.html" : "Identifier Type Codes"
+  },
+  {
+    "url" : "http://terminology.hl7.org/CodeSystem/v2-0360",
+    "version" : "3.0.0",
+    "status" : "active",
+    "name" : "DegreeLicenseCertificate",
+    "title" : "degreeLicenseCertificate",
+    "description" : "Code system of concepts specifying an educational degree (e.g., MD).  Used in the CNN datatype (names and identifiers of clinicians) in Version 2 messaging.  Used in HL7 Version 2.x messaging in the CNN segment; note that in releases of HL7 prior to 2.3.1, was also used in person names (XPN), but this use was deprecated, then withdrawn in 2.7.",
+    "oids" : ["2.16.840.1.113883.18.220"],
+    "uses" : {
+    },
+    "http://terminology.hl7.org/7.5.0/ValueSet-v2-0360.html" : "hl7VS-degreeLicenseCertificate"
+  },
+  {
+    "url" : "http://terminology.hl7.org/CodeSystem/v3-ObservationValue",
+    "version" : "6.0.0",
+    "status" : "active",
+    "name" : "ObservationValue",
+    "title" : "ObservationValue",
+    "description" : "This code system covers all concepts of HL7-defined values for the Observation value element, when it has a coded datatype.",
+    "oids" : ["2.16.840.1.113883.5.1063"],
+    "uses" : {
+    },
+    "http://hl7.org/fhir/R5/valueset-common-tags.html" : "Common Tags"
+  },
+  {
+    "url" : "http://terminology.hl7.org/CodeSystem/v3-RoleCode",
+    "version" : "4.0.0",
+    "status" : "active",
+    "name" : "RoleCode",
+    "title" : "RoleCode",
+    "description" : "A set of codes further specifying the kind of Role; specific classification codes for further qualifying RoleClass codes.",
+    "oids" : ["2.16.840.1.113883.5.111"],
+    "uses" : {
+    },
+    "http://terminology.hl7.org/7.5.0/ValueSet-v3-ServiceDeliveryLocationRoleType.html" : "ServiceDeliveryLocationRoleType"
+  },
+  {
+    "url" : "https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori",
+    "version" : "1.0.0",
+    "status" : "draft",
+    "name" : "FormularKategoriCS",
+    "title" : "Formulärkategori",
+    "description" : "Exempel på kategorier för formulärmallar, hämtade ur dagens mallbestånd. Kodverket är inte nationellt fastställt. Tjänstekontraktet anger kategori som fri text (category), och det finns i dag inget fastställt kodverk för formulärkategori. Kodverket är därför bundet med styrkan example: vårdgivare får använda egna kategorier.",
+    "uses" : {
+    },
+    "ValueSet-formular-kategori.html" : "Värdemängd för formulärkategori"
+  }]
+}

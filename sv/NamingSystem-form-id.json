@@ -1,0 +1,24 @@
+{
+  "resourceType" : "NamingSystem",
+  "id" : "form-id",
+  "language" : "sv",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Genererad berättande text: NamingSystem form-id</b></p><a name=\"form-id\"> </a><a name=\"hcform-id\"> </a><h3>Sammanfattning</h3><table class=\"grid\"><tr><td>Definierande URL</td><td>https://fhir.inera.se/ig/formular-r5/NamingSystem/form-id</td></tr><tr><td>Version</td><td>1.0.0</td></tr><tr><td>Namn</td><td>FormId</td></tr><tr><td>Titel</td><td>Formulärinstansens id (formId)</td></tr><tr><td>Status</td><td>draft</td></tr><tr><td>Definition</td><td><div><p>Identifierarsystem för det formId som Formulärtjänsten tilldelar varje formulärinstans. Används i ServiceRequest.identifier och QuestionnaireResponse.identifier.</p>\n</div></td></tr><tr><td>Utgivare</td><td>Inera AB</td></tr></table><h3>Identifierare</h3><table class=\"grid\"><tr><td><b>Typ</b></td><td><b>Värde</b></td><td><b>Föredragen</b></td></tr><tr><td>URI</td><td>https://fhir.inera.se/ig/formular-r5/NamingSystem/form-id</td><td>true</td></tr></table></div>"
+  },
+  "url" : "https://fhir.inera.se/ig/formular-r5/NamingSystem/form-id",
+  "version" : "1.0.0",
+  "name" : "FormId",
+  "title" : "Formulärinstansens id (formId)",
+  "status" : "draft",
+  "kind" : "identifier",
+  "date" : "2026-11-16",
+  "publisher" : "Inera AB",
+  "responsible" : "Inera AB",
+  "description" : "Identifierarsystem för det formId som Formulärtjänsten tilldelar varje formulärinstans. Används i ServiceRequest.identifier och QuestionnaireResponse.identifier.",
+  "uniqueId" : [{
+    "type" : "uri",
+    "value" : "https://fhir.inera.se/ig/formular-r5/NamingSystem/form-id",
+    "preferred" : true
+  }]
+}

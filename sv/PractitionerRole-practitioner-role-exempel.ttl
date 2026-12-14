@@ -1,0 +1,39 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://fhir.inera.se/ig/formular-r5/PractitionerRole/practitioner-role-exempel> a fhir:PractitionerRole ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:id [ fhir:v "practitioner-role-exempel"] ; # 
+  fhir:meta [
+     fhir:profile ( [
+       fhir:v "https://fhir.inera.se/ig/formular-r5/StructureDefinition/formular-practitioner-role"^^xsd:anyURI ;
+       fhir:link <https://fhir.inera.se/ig/formular-r5/StructureDefinition/formular-practitioner-role>
+     ] )
+  ] ; # 
+  fhir:language [ fhir:v "sv"] ; # 
+  fhir:text [
+     fhir:status [ fhir:v "generated" ] ;
+     fhir:div [ fhir:v "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Genererad berättande text: PractitionerRole practitioner-role-exempel</b></p><a name=\"practitioner-role-exempel\"> </a><a name=\"hcpractitioner-role-exempel\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profil: <a href=\"StructureDefinition-formular-practitioner-role.html\">PractitionerRole (spegling av SEBasePractitionerRole)</a></p></div><p style=\"border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;\">Dr Doris Doktor at Testvårdcentralen (urn:oid:1.2.752.29.4.19#TSTNMT2321000156-MU01)</p><hr/><table class=\"grid\"><tr><td style=\"background-color: #f3f5da\" title=\"The practitioner who is able to provide the services in this role\">Practitioner:</td><td colspan=\"3\"><a href=\"Practitioner-practitioner-exempel.html\">Dr Doris Doktor</a></td></tr><tr><td style=\"background-color: #f3f5da\" title=\"The organization where the practitioner performs the roles\">Organization:</td><td colspan=\"3\"><a href=\"Organization-organization-vardenhet-exempel.html\">Testvårdcentralen</a></td></tr></table></div>"^^rdf:XMLLiteral ]
+  ] ; # 
+  fhir:identifier ( [
+     fhir:system [ fhir:v "urn:oid:1.2.752.29.4.19"^^xsd:anyURI ] ;
+     fhir:value [ fhir:v "TSTNMT2321000156-MU01" ]
+  ] ) ; # 
+  fhir:practitioner [
+     fhir:link <https://fhir.inera.se/ig/formular-r5/Practitioner/practitioner-exempel> ;
+     fhir:reference [ fhir:v "Practitioner/practitioner-exempel" ] ;
+     fhir:display [ fhir:v "Dr Doris Doktor" ]
+  ] ; # 
+  fhir:organization [
+     fhir:link <https://fhir.inera.se/ig/formular-r5/Organization/organization-vardenhet-exempel> ;
+     fhir:reference [ fhir:v "Organization/organization-vardenhet-exempel" ] ;
+     fhir:display [ fhir:v "Testvårdcentralen" ]
+  ] . # 
+
+# -------------------------------------------------------------------------------------
+

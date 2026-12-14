@@ -1,0 +1,51 @@
+{
+  "resourceType" : "ServiceRequest",
+  "id" : "servicerequest-exempel",
+  "meta" : {
+    "profile" : ["https://fhir.inera.se/ig/formular-r5/StructureDefinition/formular-request"]
+  },
+  "text" : {
+    "status" : "extensions",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Genererad berättande text: ServiceRequest servicerequest-exempel</b></p><a name=\"servicerequest-exempel\"> </a><a name=\"hcservicerequest-exempel\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profil: <a href=\"StructureDefinition-formular-request.html\">Formulärutskick</a></p></div><p><b>Formulärmall för utskicket</b>: <a href=\"Questionnaire-halsodeklaration.html\">Hälsodeklaration</a> version: 1</p><p><b>Hälsoärendeidentitet</b>: TSTNMT2321000156-ALFA#HD-2026-0042</p><p><b>Sparas till</b>: 2027-11-16</p><p><b>identifier</b>: <a href=\"NamingSystem-form-id.html\" title=\"Identifierarsystem för det formId som Formulärtjänsten tilldelar varje formulärinstans. Används i ServiceRequest.identifier och QuestionnaireResponse.identifier.\">Formulärinstansens id (formId)</a>/F-2026-000123</p><p><b>status</b>: Completed</p><p><b>intent</b>: Order</p><p><b>subject</b>: <a href=\"Patient-patient-exempel.html\">Kalle Grankvist</a></p><p><b>occurrence</b>: 2026-11-16 --&gt; 2026-12-15</p><p><b>authoredOn</b>: 2026-11-16</p><p><b>requester</b>: <a href=\"PractitionerRole-practitioner-role-exempel.html\">Doris Doktor, Testvårdcentralen</a></p><h3>PatientInstructions</h3><table class=\"grid\"><tr><td style=\"display: none\">-</td><td><b>Instruction[x]</b></td></tr><tr><td style=\"display: none\">*</td><td><div><p>Besvara hälsodeklarationen före ditt besök på Testvårdcentralen.</p>\n</div></td></tr></table></div>"
+  },
+  "extension" : [{
+    "url" : "https://fhir.inera.se/ig/formular-r5/StructureDefinition/questionnaire-canonical",
+    "valueCanonical" : "https://fhir.inera.se/ig/formular-r5/Questionnaire/halsodeklaration|1"
+  },
+  {
+    "url" : "https://fhir.inera.se/ig/formular-r5/StructureDefinition/clinical-process-interest-id",
+    "valueIdentifier" : {
+      "value" : "TSTNMT2321000156-ALFA#HD-2026-0042",
+      "assigner" : {
+        "reference" : "Organization/organization-vardenhet-exempel",
+        "display" : "Testvårdcentralen"
+      }
+    }
+  },
+  {
+    "url" : "https://fhir.inera.se/ig/formular-r5/StructureDefinition/keep-until",
+    "valueDate" : "2027-11-16"
+  }],
+  "identifier" : [{
+    "system" : "https://fhir.inera.se/ig/formular-r5/NamingSystem/form-id",
+    "value" : "F-2026-000123"
+  }],
+  "status" : "completed",
+  "intent" : "order",
+  "subject" : {
+    "reference" : "Patient/patient-exempel",
+    "display" : "Kalle Grankvist"
+  },
+  "occurrencePeriod" : {
+    "start" : "2026-11-16",
+    "end" : "2026-12-15"
+  },
+  "authoredOn" : "2026-11-16",
+  "requester" : {
+    "reference" : "PractitionerRole/practitioner-role-exempel",
+    "display" : "Doris Doktor, Testvårdcentralen"
+  },
+  "patientInstruction" : [{
+    "instructionMarkdown" : "Besvara hälsodeklarationen före ditt besök på Testvårdcentralen."
+  }]
+}

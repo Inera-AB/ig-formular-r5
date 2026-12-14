@@ -1,0 +1,806 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<ImplementationGuide xmlns="http://hl7.org/fhir">
+  <id value="inera.blankett.formular-r5"/>
+  <language value="sv"/>
+  <text>
+    <status value="generated"/><div xml:lang="sv" xmlns="http://www.w3.org/1999/xhtml" lang="sv"><p class="res-header-id"><b>Genererad berättande text: ImplementationGuide inera.blankett.formular-r5</b></p><a name="inera.blankett.formular-r5"> </a><a name="hcinera.blankett.formular-r5"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Språk: sv</p></div><h2>IneraFormular</h2><p>Den officiella URL:en för denna implementationsguide är: </p><pre>https://fhir.inera.se/ig/formular-r5/ImplementationGuide/inera.blankett.formular-r5</pre><div><p>FHIR R5-profiler för anslutning av vårdsystem till Ineras Formulärtjänst (1177 formulärhantering): formulärmallar (Questionnaire), formulärutskick (ServiceRequest) och formulärsvar (QuestionnaireResponse). Gränssnittet motsvarar för anslutande vårdsystem tjänstekontraktet infrastructure:eservicesupply:forminteraction 2.1.</p>
+</div></div>
+  </text>
+  <url value="https://fhir.inera.se/ig/formular-r5/ImplementationGuide/inera.blankett.formular-r5"/>
+  <version value="1.0.0"/>
+  <name value="IneraFormular"/>
+  <title value="1177 formulärhantering (Formulärtjänsten) — FHIR R5 Implementation Guide"/>
+  <status value="draft"/>
+  <date value="2026-12-14T12:44:20+00:00"/>
+  <publisher value="Inera AB"/>
+  <contact>
+    <name value="Inera AB"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://www.inera.se"/>
+    </telecom>
+  </contact>
+  <description value="FHIR R5-profiler för anslutning av vårdsystem till Ineras Formulärtjänst (1177 formulärhantering): formulärmallar (Questionnaire), formulärutskick (ServiceRequest) och formulärsvar (QuestionnaireResponse). Gränssnittet motsvarar för anslutande vårdsystem tjänstekontraktet infrastructure:eservicesupply:forminteraction 2.1.&#xA;"/>
+  <jurisdiction>
+    <coding>
+      <system value="urn:iso:std:iso:3166"/>
+      <code value="SE"/>
+      <display value="Sweden"/>
+    </coding>
+  </jurisdiction>
+  <packageId value="inera.blankett.formular-r5"/>
+  <fhirVersion value="5.0.0"/>
+  <dependsOn id="hl7tx">
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/implementationguide-dependency-comment">
+      <valueMarkdown value="Automatically added as a dependency - all IGs depend on HL7 Terminology"/>
+    </extension>
+    <uri value="http://terminology.hl7.org/ImplementationGuide/hl7.terminology"/>
+    <packageId value="hl7.terminology.r5"/>
+    <version value="7.5.0"/>
+  </dependsOn>
+  <dependsOn id="hl7ext">
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/implementationguide-dependency-comment">
+      <valueMarkdown value="Automatically added as a dependency - all IGs depend on the HL7 Extension Pack"/>
+    </extension>
+    <uri value="http://hl7.org/fhir/extensions/ImplementationGuide/hl7.fhir.uv.extensions"/>
+    <packageId value="hl7.fhir.uv.extensions.r5"/>
+    <version value="5.4.1"/>
+  </dependsOn>
+  <definition>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-internal-dependency">
+      <valueCode value="hl7.fhir.uv.tools.r5#1.3.0"/>
+    </extension>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/anonymous-form"/>
+      </reference>
+      <name value="Anonymt formulär"/>
+      <description value="Anger om formulärmallen är avsedd för anonym ifyllnad. När värdet är true SKA formulärsvarets QuestionnaireResponse.subject utelämnas; när värdet är false eller extensionen saknas SKA subject anges. Motsvarar anonymousForm."/>
+      <isExample value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/formular-delningsomrade"/>
+      </reference>
+      <name value="Delningsområde för formulärmallar"/>
+      <description value="Områden som en formulärmall kan delas inom: hela Sverige (SE enligt ISO 3166) eller ett län (enligt ISO 3166-2). Motsvarar templatePropagate i tjänstekontraktet, som anger länen med koder enligt ISO 3166-2:SE."/>
+      <isExample value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="NamingSystem"/>
+      </extension>
+      <reference>
+        <reference value="NamingSystem/form-id"/>
+      </reference>
+      <name value="Formulärinstansens id (formId)"/>
+      <description value="Identifierarsystem för det formId som Formulärtjänsten tilldelar varje formulärinstans. Används i ServiceRequest.identifier och QuestionnaireResponse.identifier."/>
+      <isExample value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/formular-kategori"/>
+      </reference>
+      <name value="Formulärkategori"/>
+      <description value="Exempel på kategorier för formulärmallar, hämtade ur dagens mallbestånd. Kodverket är inte nationellt fastställt. Tjänstekontraktet anger kategori som fri text (category), och det finns i dag inget fastställt kodverk för formulärkategori. Kodverket är därför bundet med styrkan example: vårdgivare får använda egna kategorier."/>
+      <isExample value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/formular-questionnaire"/>
+      </reference>
+      <name value="Formulärmall"/>
+      <description value="Formulärmall i Formulärtjänsten. Motsvarar FormTemplateType och FormTemplateInfoType i tjänstekontraktet infrastructure:eservicesupply:forminteraction 2.1.&#xA;&#xA;Mallen identifieras med sin **versionerade kanoniska adress** `url|version`. Formulärutskick och formulärsvar pekar ut mallen med den adressen.&#xA;&#xA;Mappningen mot tjänstekontraktet, inklusive vilka element som inte ingår i den här versionen och varför, finns på sidan [Mappning mot forminteraction 2.1](mapping-forminteraction.html)."/>
+      <isExample value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/questionnaire-canonical"/>
+      </reference>
+      <name value="Formulärmall för utskicket"/>
+      <description value="Pekar ut formulärmallen som ska besvaras i utskicket, som versionerad kanonisk adress `url|version`. ServiceRequest i R5 saknar ett element för en referens till Questionnaire (instantiatesCanonical tillåter bara ActivityDefinition och PlanDefinition). Motsvarar templateId och templateVersion i FormRequestType."/>
+      <isExample value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Questionnaire"/>
+      </extension>
+      <reference>
+        <reference value="Questionnaire/halsodeklaration"/>
+      </reference>
+      <name value="Formulärmall — Hälsodeklaration"/>
+      <description value="Exempel på formulärmall: hälsodeklaration inför besök. Två sidor med frågeblock, frågor med kod (LOINC och SNOMED CT), svarsalternativ med kod (SNOMED CT), svarsalternativ utan kod och en följdfråga som bara visas vid ett visst svar."/>
+      <isExample value="true"/>
+      <profile value="https://fhir.inera.se/ig/formular-r5/StructureDefinition/formular-questionnaire"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/formular-response"/>
+      </reference>
+      <name value="Formulärsvar"/>
+      <description value="Formulärsvar i Formulärtjänsten. Motsvarar FormType med svarsstrukturen PageType → QuestionBlockType → QuestionType → AnswerType i tjänstekontraktet infrastructure:eservicesupply:forminteraction 2.1.&#xA;&#xA;Svaret skapas och uppdateras av Formulärtjänsten när invånaren besvarar formuläret i 1177. Vårdsystemet hämtar svaret och kan gallra det. Statusmodell och aktörsmodell beskrivs på sidan [Mappning till profiler](mappings.html)."/>
+      <isExample value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="QuestionnaireResponse"/>
+      </extension>
+      <reference>
+        <reference value="QuestionnaireResponse/questionnaireresponse-pagaende-exempel"/>
+      </reference>
+      <name value="Formulärsvar — ifyllt men inte inskickat"/>
+      <description value="Exempel på ett formulärsvar där invånaren har besvarat alla frågor men ännu inte skickat in svaret (PENDING_COMPLETION i tjänstekontraktet). Statusen är in-progress, samma som för ett svar där ifyllnaden pågår (ONGOING)."/>
+      <isExample value="true"/>
+      <profile value="https://fhir.inera.se/ig/formular-r5/StructureDefinition/formular-response"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="QuestionnaireResponse"/>
+      </extension>
+      <reference>
+        <reference value="QuestionnaireResponse/questionnaireresponse-exempel"/>
+      </reference>
+      <name value="Formulärsvar — Kalle Grankvists hälsodeklaration"/>
+      <description value="Exempel på inskickat formulärsvar på utskicket servicerequest-exempel. Visar svar på en fråga med kodade svarsalternativ, svar på en fråga med svarsalternativ utan kod och en fri textfråga som invånaren inte har besvarat."/>
+      <isExample value="true"/>
+      <profile value="https://fhir.inera.se/ig/formular-r5/StructureDefinition/formular-response"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CapabilityStatement"/>
+      </extension>
+      <reference>
+        <reference value="CapabilityStatement/formulartjansten-server"/>
+      </reference>
+      <name value="Formulärtjänsten som FHIR-server (krav)"/>
+      <description value="Krav på det FHIR R5-API som Formulärtjänsten ska erbjuda anslutande vårdsystem."/>
+      <isExample value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/formular-request"/>
+      </reference>
+      <name value="Formulärutskick"/>
+      <description value="Begäran om att en patient ska besvara en formulärmall (formulärutskick). Ett utskick motsvarar en FormRequestType i CreateFormRequest i tjänstekontraktet infrastructure:eservicesupply:forminteraction 2.1. Flera begäran i samma anrop blir flera ServiceRequest.&#xA;&#xA;Utskickets status sätts av Formulärtjänsten. Vårdsystemet skapar utskicket och kan sedan bara läsa det. Statusmodellen beskrivs på sidan [Mappning till profiler](mappings.html)."/>
+      <isExample value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ServiceRequest"/>
+      </extension>
+      <reference>
+        <reference value="ServiceRequest/servicerequest-exempel"/>
+      </reference>
+      <name value="Formulärutskick — hälsodeklaration till Kalle Grankvist"/>
+      <description value="Exempel på formulärutskick: Doris Doktor på Testvårdcentralen ber Kalle Grankvist att besvara hälsodeklarationen (version 1) senast 2026-12-15."/>
+      <isExample value="true"/>
+      <profile value="https://fhir.inera.se/ig/formular-r5/StructureDefinition/formular-request"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/clinical-process-interest-id"/>
+      </reference>
+      <name value="Hälsoärendeidentitet"/>
+      <description value="Identifierare som kopplar formulärutskicket (och i förlängningen formulärsvaret) till ett hälsoärende hos framställaren. Motsvarar clinicalProcessInterestIdType i tjänstekontraktet: framställarens HSA-id i kombination med en för framställaren unik identifierare. Identifier.value bär den sammansatta identiteten; Identifier.assigner kan peka ut den framställande organisationen."/>
+      <isExample value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="PractitionerRole"/>
+      </extension>
+      <reference>
+        <reference value="PractitionerRole/practitioner-role-exempel"/>
+      </reference>
+      <name value="Medarbetaruppdrag — Doris Doktors medarbetaruppdrag"/>
+      <description value="Exempel på medarbetaruppdrag som kopplar Doris Doktor till Testvårdcentralen. Används som requester i formulärutskick."/>
+      <isExample value="true"/>
+      <profile value="https://fhir.inera.se/ig/formular-r5/StructureDefinition/formular-practitioner-role"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/form-mandatory"/>
+      </reference>
+      <name value="Obligatoriskt formulär"/>
+      <description value="Anger om formuläret är obligatoriskt att besvara. Motsvarar mandatory."/>
+      <isExample value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/se-address-person-type"/>
+      </reference>
+      <name value="Officiell adresstyp (spegling av SEBaseAddressPersonExtension)"/>
+      <description value="R5-spegling av HL7 Swedens SEBaseAddressPersonExtension (hl7se.fhir.base 1.1.0, FHIR R4). Anger adressens officiella typ — folkbokföringsadress, särskild postadress m.m. — enligt SEBaseAddressPersonVS. Speglingen har egen kanonisk adress eftersom en R4-extension inte kan användas i en R5-IG."/>
+      <isExample value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/formular-organization"/>
+      </reference>
+      <name value="Organization (spegling av SEBaseOrganization)"/>
+      <description value="R5-spegling av HL7 Swedens basprofil SEBaseOrganization (hl7se.fhir.base 1.1.0, FHIR R4). Speglar identifier-slicing (HSA-id och organisationsnummer) samt type-bindningen till HSA-verksamhetskoder. Används för vårdgivare och vårdenheter i formulärflödet (beställande enhet, mallägande enhet). Profilen byter förälder till HL7 Swedens R5-profil när en sådan finns, se sidan Mappning till profiler."/>
+      <isExample value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/formular-patient"/>
+      </reference>
+      <name value="Patient (spegling av SEBasePatient)"/>
+      <description value="R5-spegling av HL7 Swedens basprofil SEBasePatient (hl7se.fhir.base 1.1.0, FHIR R4). Begränsningarna (identifier-slicing för personnummer/samordningsnummer/nationellt reservnummer, name-kardinalitet, bindningar) är kopierade från originalet, eftersom en R5-profil inte kan bygga på en R4-profil. Profilen byter förälder till HL7 Swedens R5-profil när en sådan finns, se sidan Mappning till profiler."/>
+      <isExample value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Patient"/>
+      </extension>
+      <reference>
+        <reference value="Patient/patient-exempel"/>
+      </reference>
+      <name value="Patient — Kalle Grankvist"/>
+      <description value="Exempelpatient med personnummer (testnummer) enligt profilen formular-patient."/>
+      <isExample value="true"/>
+      <profile value="https://fhir.inera.se/ig/formular-r5/StructureDefinition/formular-patient"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/formular-practitioner"/>
+      </reference>
+      <name value="Practitioner (spegling av SEBasePractitioner)"/>
+      <description value="R5-spegling av HL7 Swedens basprofil SEBasePractitioner (hl7se.fhir.base 1.1.0, FHIR R4). Speglar identifier-slicing (HSA-id), name-kardinalitet samt qualification-slicing (förskrivarkod, legitimationskod, HOSP/SOSNYK/SKR-yrkeskoder och HSA-befattning). Profilen byter förälder till HL7 Swedens R5-profil när en sådan finns, se sidan Mappning till profiler."/>
+      <isExample value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/formular-practitioner-role"/>
+      </reference>
+      <name value="PractitionerRole (spegling av SEBasePractitionerRole)"/>
+      <description value="R5-spegling av HL7 Swedens basprofil SEBasePractitionerRole (hl7se.fhir.base 1.1.0, FHIR R4). Speglar identifier-slicing (medarbetaruppdragets HSA-id) samt code/specialty-slicing (SOSNYK, SKR-yrke, HSA-befattning respektive SOSNYK/SKR-specialitet). Profilen byter förälder till HL7 Swedens R5-profil när en sådan finns, se sidan Mappning till profiler."/>
+      <isExample value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/keep-until"/>
+      </reference>
+      <name value="Sparas till"/>
+      <description value="Datum för hur länge formuläret ska sparas i Formulärtjänsten innan det gallras eller arkiveras. Saknas extensionen sparas formuläret tills vidare. Det är den personuppgiftsansvarige som ansvarar för att formulär gallras. Motsvarar keepUntil i FormRequestType, där ett tomt värde betyder tills vidare. Varken ServiceRequest eller QuestionnaireResponse har ett element för hur länge information sparas."/>
+      <isExample value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/formular-kontexttyp"/>
+      </reference>
+      <name value="Typ av användningskontext för formulärmallar"/>
+      <description value="Typer av användningskontext som formulärmallar behöver men som saknas i HL7:s kodverk usage-context-type. Används i Questionnaire.useContext.code."/>
+      <isExample value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/formular-kategori"/>
+      </reference>
+      <name value="Värdemängd för formulärkategori"/>
+      <description value="Exempel på formulärkategorier. Bindningen i profilen formular-questionnaire har styrkan example."/>
+      <isExample value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/healthcare-facility"/>
+      </reference>
+      <name value="Vårdenhet"/>
+      <description value="Den vårdenhet som äger/tillhandahåller formulärmallen. Motsvarar healthCareFacilityUnit. Referensen får vara logisk: eftersom det saknas ett nationellt FHIR-register över organisationer tillåts antingen en direkt referens (reference) eller en logisk referens via identifier (HSA-id) — minst en av dem SKA finnas (invariant formular-1)."/>
+      <isExample value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Organization"/>
+      </extension>
+      <reference>
+        <reference value="Organization/organization-vardenhet-exempel"/>
+      </reference>
+      <name value="Vårdenhet — Testvårdcentralen"/>
+      <description value="Exempel på vårdenhet med HSA-id (testvärde). Mallägande och beställande enhet i exemplen."/>
+      <isExample value="true"/>
+      <profile value="https://fhir.inera.se/ig/formular-r5/StructureDefinition/formular-organization"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Practitioner"/>
+      </extension>
+      <reference>
+        <reference value="Practitioner/practitioner-exempel"/>
+      </reference>
+      <name value="Vårdpersonal — Doris Doktor"/>
+      <description value="Exempel på vårdpersonal med HSA-id (testvärde) enligt profilen formular-practitioner."/>
+      <isExample value="true"/>
+      <profile value="https://fhir.inera.se/ig/formular-r5/StructureDefinition/formular-practitioner"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CapabilityStatement"/>
+      </extension>
+      <reference>
+        <reference value="CapabilityStatement/vardsystem-klient"/>
+      </reference>
+      <name value="Vårdsystem som FHIR-klient (krav)"/>
+      <description value="Det ett anslutande vårdsystem minst ska klara som FHIR R5-klient mot Formulärtjänsten."/>
+      <isExample value="false"/>
+    </resource>
+    <page>
+      <sourceUrl value="toc.html"/>
+      <name value="toc.html"/>
+      <title value="Table of Contents"/>
+      <generation value="html"/>
+      <page>
+        <sourceUrl value="index.html"/>
+        <name value="index.html"/>
+        <title value="Hem"/>
+        <generation value="markdown"/>
+      </page>
+      <page>
+        <sourceUrl value="introduction.html"/>
+        <name value="introduction.html"/>
+        <title value="Inledning"/>
+        <generation value="markdown"/>
+      </page>
+      <page>
+        <sourceUrl value="information-basis.html"/>
+        <name value="information-basis.html"/>
+        <title value="Informationsunderlag"/>
+        <generation value="markdown"/>
+      </page>
+      <page>
+        <sourceUrl value="use-cases.html"/>
+        <name value="use-cases.html"/>
+        <title value="Användningsfall"/>
+        <generation value="markdown"/>
+      </page>
+      <page>
+        <sourceUrl value="roles-and-responsibilities.html"/>
+        <name value="roles-and-responsibilities.html"/>
+        <title value="Roller och ansvar"/>
+        <generation value="markdown"/>
+      </page>
+      <page>
+        <sourceUrl value="mappings.html"/>
+        <name value="mappings.html"/>
+        <title value="Mappning till profiler"/>
+        <generation value="markdown"/>
+      </page>
+      <page>
+        <sourceUrl value="mapping-forminteraction.html"/>
+        <name value="mapping-forminteraction.html"/>
+        <title value="Mappning mot forminteraction 2.1"/>
+        <generation value="markdown"/>
+      </page>
+      <page>
+        <sourceUrl value="rest-interactions.html"/>
+        <name value="rest-interactions.html"/>
+        <title value="REST-interaktioner och sökparametrar"/>
+        <generation value="markdown"/>
+      </page>
+      <page>
+        <sourceUrl value="expected-responses.html"/>
+        <name value="expected-responses.html"/>
+        <title value="Förväntade svar"/>
+        <generation value="markdown"/>
+      </page>
+      <page>
+        <sourceUrl value="error-handling.html"/>
+        <name value="error-handling.html"/>
+        <title value="Felhantering"/>
+        <generation value="markdown"/>
+      </page>
+      <page>
+        <sourceUrl value="capabilitystatement.html"/>
+        <name value="capabilitystatement.html"/>
+        <title value="CapabilityStatement"/>
+        <generation value="markdown"/>
+      </page>
+      <page>
+        <sourceUrl value="security.html"/>
+        <name value="security.html"/>
+        <title value="Säkerhet och behörighet"/>
+        <generation value="markdown"/>
+      </page>
+      <page>
+        <sourceUrl value="testing.html"/>
+        <name value="testing.html"/>
+        <title value="Testning och validering"/>
+        <generation value="markdown"/>
+      </page>
+      <page>
+        <sourceUrl value="about.html"/>
+        <name value="about.html"/>
+        <title value="Om"/>
+        <generation value="markdown"/>
+      </page>
+      <page>
+        <sourceUrl value="downloads.html"/>
+        <name value="downloads.html"/>
+        <title value="Nedladdningar"/>
+        <generation value="markdown"/>
+      </page>
+      <page>
+        <sourceUrl value="version-history.html"/>
+        <name value="version-history.html"/>
+        <title value="Versionshistorik"/>
+        <generation value="markdown"/>
+      </page>
+    </page>
+    <parameter>
+      <code>
+        <system value="http://hl7.org/fhir/tools/CodeSystem/ig-parameters"/>
+        <code value="copyrightyear"/>
+      </code>
+      <value value="2026+"/>
+    </parameter>
+    <parameter>
+      <code>
+        <system value="http://hl7.org/fhir/tools/CodeSystem/ig-parameters"/>
+        <code value="releaselabel"/>
+      </code>
+      <value value="ci-build"/>
+    </parameter>
+    <parameter>
+      <code>
+        <system value="http://hl7.org/fhir/tools/CodeSystem/ig-parameters"/>
+        <code value="show-inherited-invariants"/>
+      </code>
+      <value value="false"/>
+    </parameter>
+    <parameter>
+      <code>
+        <system value="http://hl7.org/fhir/tools/CodeSystem/ig-parameters"/>
+        <code value="usage-stats-opt-out"/>
+      </code>
+      <value value="true"/>
+    </parameter>
+    <parameter>
+      <code>
+        <system value="http://hl7.org/fhir/tools/CodeSystem/ig-parameters"/>
+        <code value="i18n-default-lang"/>
+      </code>
+      <value value="sv"/>
+    </parameter>
+    <parameter>
+      <code>
+        <system value="http://hl7.org/fhir/tools/CodeSystem/ig-parameters"/>
+        <code value="apply-jurisdiction"/>
+      </code>
+      <value value="false"/>
+    </parameter>
+    <parameter>
+      <code>
+        <system value="http://hl7.org/fhir/tools/CodeSystem/ig-parameters"/>
+        <code value="apply-publisher"/>
+      </code>
+      <value value="true"/>
+    </parameter>
+    <parameter>
+      <code>
+        <system value="http://hl7.org/fhir/tools/CodeSystem/ig-parameters"/>
+        <code value="apply-version"/>
+      </code>
+      <value value="false"/>
+    </parameter>
+    <parameter>
+      <code>
+        <system value="http://hl7.org/fhir/tools/CodeSystem/ig-parameters"/>
+        <code value="default-version"/>
+      </code>
+      <value value="true"/>
+    </parameter>
+    <parameter>
+      <code>
+        <system value="http://hl7.org/fhir/tools/CodeSystem/ig-parameters"/>
+        <code value="apply-contact"/>
+      </code>
+      <value value="false"/>
+    </parameter>
+    <parameter>
+      <code>
+        <system value="http://hl7.org/fhir/tools/CodeSystem/ig-parameters"/>
+        <code value="display-warnings"/>
+      </code>
+      <value value="true"/>
+    </parameter>
+    <parameter>
+      <code>
+        <system value="http://hl7.org/fhir/tools/CodeSystem/ig-parameters"/>
+        <code value="autoload-resources"/>
+      </code>
+      <value value="true"/>
+    </parameter>
+    <parameter>
+      <code>
+        <system value="http://hl7.org/fhir/guide-parameter-code"/>
+        <code value="path-resource"/>
+      </code>
+      <value value="input/capabilities"/>
+    </parameter>
+    <parameter>
+      <code>
+        <system value="http://hl7.org/fhir/guide-parameter-code"/>
+        <code value="path-resource"/>
+      </code>
+      <value value="input/examples"/>
+    </parameter>
+    <parameter>
+      <code>
+        <system value="http://hl7.org/fhir/guide-parameter-code"/>
+        <code value="path-resource"/>
+      </code>
+      <value value="input/extensions"/>
+    </parameter>
+    <parameter>
+      <code>
+        <system value="http://hl7.org/fhir/guide-parameter-code"/>
+        <code value="path-resource"/>
+      </code>
+      <value value="input/models"/>
+    </parameter>
+    <parameter>
+      <code>
+        <system value="http://hl7.org/fhir/guide-parameter-code"/>
+        <code value="path-resource"/>
+      </code>
+      <value value="input/operations"/>
+    </parameter>
+    <parameter>
+      <code>
+        <system value="http://hl7.org/fhir/guide-parameter-code"/>
+        <code value="path-resource"/>
+      </code>
+      <value value="input/profiles"/>
+    </parameter>
+    <parameter>
+      <code>
+        <system value="http://hl7.org/fhir/guide-parameter-code"/>
+        <code value="path-resource"/>
+      </code>
+      <value value="input/resources"/>
+    </parameter>
+    <parameter>
+      <code>
+        <system value="http://hl7.org/fhir/guide-parameter-code"/>
+        <code value="path-resource"/>
+      </code>
+      <value value="input/vocabulary"/>
+    </parameter>
+    <parameter>
+      <code>
+        <system value="http://hl7.org/fhir/guide-parameter-code"/>
+        <code value="path-resource"/>
+      </code>
+      <value value="input/maps"/>
+    </parameter>
+    <parameter>
+      <code>
+        <system value="http://hl7.org/fhir/guide-parameter-code"/>
+        <code value="path-resource"/>
+      </code>
+      <value value="input/testing"/>
+    </parameter>
+    <parameter>
+      <code>
+        <system value="http://hl7.org/fhir/guide-parameter-code"/>
+        <code value="path-resource"/>
+      </code>
+      <value value="input/history"/>
+    </parameter>
+    <parameter>
+      <code>
+        <system value="http://hl7.org/fhir/guide-parameter-code"/>
+        <code value="path-resource"/>
+      </code>
+      <value value="fsh-generated/resources"/>
+    </parameter>
+    <parameter>
+      <code>
+        <system value="http://hl7.org/fhir/guide-parameter-code"/>
+        <code value="path-pages"/>
+      </code>
+      <value value="template/config"/>
+    </parameter>
+    <parameter>
+      <code>
+        <system value="http://hl7.org/fhir/guide-parameter-code"/>
+        <code value="path-pages"/>
+      </code>
+      <value value="input/assets"/>
+    </parameter>
+    <parameter>
+      <code>
+        <system value="http://hl7.org/fhir/guide-parameter-code"/>
+        <code value="path-pages"/>
+      </code>
+      <value value="input/images"/>
+    </parameter>
+    <parameter>
+      <code>
+        <system value="http://hl7.org/fhir/tools/CodeSystem/ig-parameters"/>
+        <code value="path-liquid-template"/>
+      </code>
+      <value value="template/liquid"/>
+    </parameter>
+    <parameter>
+      <code>
+        <system value="http://hl7.org/fhir/tools/CodeSystem/ig-parameters"/>
+        <code value="path-liquid-template"/>
+      </code>
+      <value value="input/liquid"/>
+    </parameter>
+    <parameter>
+      <code>
+        <system value="http://hl7.org/fhir/tools/CodeSystem/ig-parameters"/>
+        <code value="path-qa"/>
+      </code>
+      <value value="temp/qa"/>
+    </parameter>
+    <parameter>
+      <code>
+        <system value="http://hl7.org/fhir/tools/CodeSystem/ig-parameters"/>
+        <code value="path-temp"/>
+      </code>
+      <value value="temp/pages"/>
+    </parameter>
+    <parameter>
+      <code>
+        <system value="http://hl7.org/fhir/tools/CodeSystem/ig-parameters"/>
+        <code value="path-output"/>
+      </code>
+      <value value="output"/>
+    </parameter>
+    <parameter>
+      <code>
+        <system value="http://hl7.org/fhir/guide-parameter-code"/>
+        <code value="path-tx-cache"/>
+      </code>
+      <value value="input-cache/txcache"/>
+    </parameter>
+    <parameter>
+      <code>
+        <system value="http://hl7.org/fhir/tools/CodeSystem/ig-parameters"/>
+        <code value="path-suppressed-warnings"/>
+      </code>
+      <value value="input/ignoreWarnings.txt"/>
+    </parameter>
+    <parameter>
+      <code>
+        <system value="http://hl7.org/fhir/tools/CodeSystem/ig-parameters"/>
+        <code value="path-history"/>
+      </code>
+      <value value="https://fhir.inera.se/ig/formular-r5/history.html"/>
+    </parameter>
+    <parameter>
+      <code>
+        <system value="http://hl7.org/fhir/tools/CodeSystem/ig-parameters"/>
+        <code value="template-html"/>
+      </code>
+      <value value="template-page.html"/>
+    </parameter>
+    <parameter>
+      <code>
+        <system value="http://hl7.org/fhir/tools/CodeSystem/ig-parameters"/>
+        <code value="template-md"/>
+      </code>
+      <value value="template-page-md.html"/>
+    </parameter>
+    <parameter>
+      <code>
+        <system value="http://hl7.org/fhir/tools/CodeSystem/ig-parameters"/>
+        <code value="apply-context"/>
+      </code>
+      <value value="true"/>
+    </parameter>
+    <parameter>
+      <code>
+        <system value="http://hl7.org/fhir/tools/CodeSystem/ig-parameters"/>
+        <code value="apply-copyright"/>
+      </code>
+      <value value="true"/>
+    </parameter>
+    <parameter>
+      <code>
+        <system value="http://hl7.org/fhir/tools/CodeSystem/ig-parameters"/>
+        <code value="apply-license"/>
+      </code>
+      <value value="true"/>
+    </parameter>
+    <parameter>
+      <code>
+        <system value="http://hl7.org/fhir/tools/CodeSystem/ig-parameters"/>
+        <code value="apply-wg"/>
+      </code>
+      <value value="true"/>
+    </parameter>
+    <parameter>
+      <code>
+        <system value="http://hl7.org/fhir/tools/CodeSystem/ig-parameters"/>
+        <code value="active-tables"/>
+      </code>
+      <value value="true"/>
+    </parameter>
+    <parameter>
+      <code>
+        <system value="http://hl7.org/fhir/tools/CodeSystem/ig-parameters"/>
+        <code value="fmm-definition"/>
+      </code>
+      <value value="http://hl7.org/fhir/versions.html#maturity"/>
+    </parameter>
+    <parameter>
+      <code>
+        <system value="http://hl7.org/fhir/tools/CodeSystem/ig-parameters"/>
+        <code value="propagate-status"/>
+      </code>
+      <value value="true"/>
+    </parameter>
+    <parameter>
+      <code>
+        <system value="http://hl7.org/fhir/tools/CodeSystem/ig-parameters"/>
+        <code value="excludelogbinaryformat"/>
+      </code>
+      <value value="true"/>
+    </parameter>
+    <parameter>
+      <code>
+        <system value="http://hl7.org/fhir/tools/CodeSystem/ig-parameters"/>
+        <code value="tabbed-snapshots"/>
+      </code>
+      <value value="true"/>
+    </parameter>
+  </definition>
+</ImplementationGuide>

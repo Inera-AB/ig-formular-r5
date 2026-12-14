@@ -1,0 +1,55 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "formular-kategori",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Genererad berättande text: CodeSystem formular-kategori</b></p><a name=\"formular-kategori\"> </a><a name=\"hcformular-kategori\"> </a><p>Detta case-sensitive kodsystem <code>https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori</code> definierar följande koder:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Kod</b></td><td><b>Visning</b></td><td><b>Definition</b></td></tr><tr><td style=\"white-space:nowrap\">halsodeklaration<a name=\"formular-kategori-halsodeklaration\"> </a></td><td>Hälsodeklaration</td><td>Hälsodeklaration inför besök eller behandling.</td></tr><tr><td style=\"white-space:nowrap\">symtomskattning<a name=\"formular-kategori-symtomskattning\"> </a></td><td>Symtomskattning</td><td>Skattningsformulär för symtom, till exempel EQ-5D eller AUDIT-C.</td></tr><tr><td style=\"white-space:nowrap\">screening<a name=\"formular-kategori-screening\"> </a></td><td>Screening</td><td>Formulär inom ett screeningprogram.</td></tr><tr><td style=\"white-space:nowrap\">anamnes<a name=\"formular-kategori-anamnes\"> </a></td><td>Anamnes</td><td>Uppgifter om sjukhistoria inför en vårdkontakt.</td></tr><tr><td style=\"white-space:nowrap\">uppfoljning<a name=\"formular-kategori-uppfoljning\"> </a></td><td>Uppföljning</td><td>Uppföljning efter besök, behandling eller åtgärd.</td></tr><tr><td style=\"white-space:nowrap\">ansokan<a name=\"formular-kategori-ansokan\"> </a></td><td>Ansökan</td><td>Ansökan eller begäran till vården.</td></tr><tr><td style=\"white-space:nowrap\">ovrigt<a name=\"formular-kategori-ovrigt\"> </a></td><td>Övrigt</td><td>Formulär som inte passar i någon annan kategori.</td></tr></table></div>"
+  },
+  "url" : "https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori",
+  "version" : "1.0.0",
+  "name" : "FormularKategoriCS",
+  "title" : "Formulärkategori",
+  "status" : "draft",
+  "experimental" : true,
+  "date" : "2026-12-14T12:44:20+00:00",
+  "publisher" : "Inera AB",
+  "description" : "Exempel på kategorier för formulärmallar, hämtade ur dagens mallbestånd. Kodverket är inte nationellt fastställt. Tjänstekontraktet anger kategori som fri text (category), och det finns i dag inget fastställt kodverk för formulärkategori. Kodverket är därför bundet med styrkan example: vårdgivare får använda egna kategorier.",
+  "caseSensitive" : true,
+  "content" : "complete",
+  "count" : 7,
+  "concept" : [{
+    "code" : "halsodeklaration",
+    "display" : "Hälsodeklaration",
+    "definition" : "Hälsodeklaration inför besök eller behandling."
+  },
+  {
+    "code" : "symtomskattning",
+    "display" : "Symtomskattning",
+    "definition" : "Skattningsformulär för symtom, till exempel EQ-5D eller AUDIT-C."
+  },
+  {
+    "code" : "screening",
+    "display" : "Screening",
+    "definition" : "Formulär inom ett screeningprogram."
+  },
+  {
+    "code" : "anamnes",
+    "display" : "Anamnes",
+    "definition" : "Uppgifter om sjukhistoria inför en vårdkontakt."
+  },
+  {
+    "code" : "uppfoljning",
+    "display" : "Uppföljning",
+    "definition" : "Uppföljning efter besök, behandling eller åtgärd."
+  },
+  {
+    "code" : "ansokan",
+    "display" : "Ansökan",
+    "definition" : "Ansökan eller begäran till vården."
+  },
+  {
+    "code" : "ovrigt",
+    "display" : "Övrigt",
+    "definition" : "Formulär som inte passar i någon annan kategori."
+  }]
+}

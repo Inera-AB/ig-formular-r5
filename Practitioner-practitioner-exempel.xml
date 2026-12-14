@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Practitioner xmlns="http://hl7.org/fhir">
+  <id value="practitioner-exempel"/>
+  <meta>
+    <profile value="https://fhir.inera.se/ig/formular-r5/StructureDefinition/formular-practitioner"/>
+  </meta>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Genererad berättande text: Practitioner practitioner-exempel</b></p><a name="practitioner-exempel"> </a><a name="hcpractitioner-exempel"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profil: <a href="StructureDefinition-formular-practitioner.html">Practitioner (spegling av SEBasePractitioner)</a></p></div><p style="border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;">Doris Doktor (urn:oid:1.2.752.29.4.19#TSTNMT2321000156-1079)</p><hr/></div>
+  </text>
+  <identifier>
+    <system value="urn:oid:1.2.752.29.4.19"/>
+    <value value="TSTNMT2321000156-1079"/>
+  </identifier>
+  <name>
+    <family value="Doktor"/>
+    <given value="Doris"/>
+    <prefix value="Dr"/>
+  </name>
+</Practitioner>

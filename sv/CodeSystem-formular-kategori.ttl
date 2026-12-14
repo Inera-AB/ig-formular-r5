@@ -1,0 +1,60 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori> a fhir:CodeSystem ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:id [ fhir:v "formular-kategori"] ; # 
+  fhir:language [ fhir:v "sv"] ; # 
+  fhir:text [
+     fhir:status [ fhir:v "generated" ] ;
+     fhir:div [ fhir:v "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Genererad berättande text: CodeSystem formular-kategori</b></p><a name=\"formular-kategori\"> </a><a name=\"hcformular-kategori\"> </a><p>Detta case-sensitive kodsystem <code>https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori</code> definierar följande koder:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Kod</b></td><td><b>Visning</b></td><td><b>Definition</b></td></tr><tr><td style=\"white-space:nowrap\">halsodeklaration<a name=\"formular-kategori-halsodeklaration\"> </a></td><td>Hälsodeklaration</td><td>Hälsodeklaration inför besök eller behandling.</td></tr><tr><td style=\"white-space:nowrap\">symtomskattning<a name=\"formular-kategori-symtomskattning\"> </a></td><td>Symtomskattning</td><td>Skattningsformulär för symtom, till exempel EQ-5D eller AUDIT-C.</td></tr><tr><td style=\"white-space:nowrap\">screening<a name=\"formular-kategori-screening\"> </a></td><td>Screening</td><td>Formulär inom ett screeningprogram.</td></tr><tr><td style=\"white-space:nowrap\">anamnes<a name=\"formular-kategori-anamnes\"> </a></td><td>Anamnes</td><td>Uppgifter om sjukhistoria inför en vårdkontakt.</td></tr><tr><td style=\"white-space:nowrap\">uppfoljning<a name=\"formular-kategori-uppfoljning\"> </a></td><td>Uppföljning</td><td>Uppföljning efter besök, behandling eller åtgärd.</td></tr><tr><td style=\"white-space:nowrap\">ansokan<a name=\"formular-kategori-ansokan\"> </a></td><td>Ansökan</td><td>Ansökan eller begäran till vården.</td></tr><tr><td style=\"white-space:nowrap\">ovrigt<a name=\"formular-kategori-ovrigt\"> </a></td><td>Övrigt</td><td>Formulär som inte passar i någon annan kategori.</td></tr></table></div>"^^rdf:XMLLiteral ]
+  ] ; # 
+  fhir:url [ fhir:v "https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori"^^xsd:anyURI] ; # 
+  fhir:version [ fhir:v "1.0.0"] ; # 
+  fhir:name [ fhir:v "FormularKategoriCS"] ; # 
+  fhir:title [ fhir:v "Formulärkategori"] ; # 
+  fhir:status [ fhir:v "draft"] ; # 
+  fhir:experimental [ fhir:v true] ; # 
+  fhir:date [ fhir:v "2026-12-14T12:44:20+00:00"^^xsd:dateTime] ; # 
+  fhir:publisher [ fhir:v "Inera AB"] ; # 
+  fhir:description [ fhir:v "Exempel på kategorier för formulärmallar, hämtade ur dagens mallbestånd. Kodverket är inte nationellt fastställt. Tjänstekontraktet anger kategori som fri text (category), och det finns i dag inget fastställt kodverk för formulärkategori. Kodverket är därför bundet med styrkan example: vårdgivare får använda egna kategorier."] ; # 
+  fhir:caseSensitive [ fhir:v true] ; # 
+  fhir:content [ fhir:v "complete"] ; # 
+  fhir:count [ fhir:v "7"^^xsd:nonNegativeInteger] ; # 
+  fhir:concept ( [
+     fhir:code [ fhir:v "halsodeklaration" ] ;
+     fhir:display [ fhir:v "Hälsodeklaration" ] ;
+     fhir:definition [ fhir:v "Hälsodeklaration inför besök eller behandling." ]
+  ] [
+     fhir:code [ fhir:v "symtomskattning" ] ;
+     fhir:display [ fhir:v "Symtomskattning" ] ;
+     fhir:definition [ fhir:v "Skattningsformulär för symtom, till exempel EQ-5D eller AUDIT-C." ]
+  ] [
+     fhir:code [ fhir:v "screening" ] ;
+     fhir:display [ fhir:v "Screening" ] ;
+     fhir:definition [ fhir:v "Formulär inom ett screeningprogram." ]
+  ] [
+     fhir:code [ fhir:v "anamnes" ] ;
+     fhir:display [ fhir:v "Anamnes" ] ;
+     fhir:definition [ fhir:v "Uppgifter om sjukhistoria inför en vårdkontakt." ]
+  ] [
+     fhir:code [ fhir:v "uppfoljning" ] ;
+     fhir:display [ fhir:v "Uppföljning" ] ;
+     fhir:definition [ fhir:v "Uppföljning efter besök, behandling eller åtgärd." ]
+  ] [
+     fhir:code [ fhir:v "ansokan" ] ;
+     fhir:display [ fhir:v "Ansökan" ] ;
+     fhir:definition [ fhir:v "Ansökan eller begäran till vården." ]
+  ] [
+     fhir:code [ fhir:v "ovrigt" ] ;
+     fhir:display [ fhir:v "Övrigt" ] ;
+     fhir:definition [ fhir:v "Formulär som inte passar i någon annan kategori." ]
+  ] ) . # 
+
+# -------------------------------------------------------------------------------------
+

@@ -1,0 +1,20 @@
+{
+  "codeSystems" : [{
+    "url" : "https://fhir.inera.se/ig/formular-r5/ValueSet/formular-delningsomrade",
+    "version" : "1.0.0",
+    "status" : "draft",
+    "name" : "FormularDelningsomradeVS",
+    "title" : "Delningsområde för formulärmallar",
+    "description" : "Områden som en formulärmall kan delas inom: hela Sverige (SE enligt ISO 3166) eller ett län (enligt ISO 3166-2). Motsvarar templatePropagate i tjänstekontraktet, som anger länen med koder enligt ISO 3166-2:SE.",
+    "systems" : ["urn:iso:std:iso:3166", "urn:iso:std:iso:3166:-2"]
+  },
+  {
+    "url" : "https://fhir.inera.se/ig/formular-r5/ValueSet/formular-kategori",
+    "version" : "1.0.0",
+    "status" : "draft",
+    "name" : "FormularKategoriVS",
+    "title" : "Värdemängd för formulärkategori",
+    "description" : "Exempel på formulärkategorier. Bindningen i profilen formular-questionnaire har styrkan example.",
+    "systems" : ["https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori"]
+  }]
+}

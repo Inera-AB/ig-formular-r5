@@ -1,0 +1,464 @@
+{
+  "resourceType" : "Bundle",
+  "id" : "e42ff755-d020-4380-ad9c-c39b542be6d6",
+  "meta" : {
+    "lastUpdated" : "2026-12-14T12:44:20.525+00:00"
+  },
+  "type" : "collection",
+  "entry" : [{
+    "fullUrl" : "https://fhir.inera.se/ig/formular-r5/ValueSet/formular-delningsomrade",
+    "resource" : {
+      "resourceType" : "ValueSet",
+      "text" : {
+        "status" : "generated",
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" data-fhir=\"generated\"><p class=\"res-header-id\"/><div style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\"><p>Expansion från tx.fhir.org baserad på:</p><ul><li>codesystem okänd version 2018<span class=\"copy-text-inline\"><button data-clipboard-text=\"urn:iso:std:iso:3166|2018\" title=\"Klicka för att kopiera URL\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></li><li>codesystem okänd version 2021<span class=\"copy-text-inline\"><button data-clipboard-text=\"urn:iso:std:iso:3166:-2|2021\" title=\"Klicka för att kopiera URL\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></li></ul></div><p>Denna värdemängd innehåller 22 begrepp</p><table class=\"codes\" data-fhir=\"generated\"><tr><td><b>System</b></td><td style=\"white-space:nowrap\"><b>Kod</b></td><td><b>Visning (sv)</b></td><td><b>JSON</b></td><td><b>XML</b></td></tr><tr><td><a name=\"x-urn:iso:std:iso:3166-SE\"> </a><code>urn:iso:std:iso:3166</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0SE</td><td>Sweden</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;urn:iso:std:iso:3166&quot;, &quot;version&quot;: &quot;2018&quot;, &quot;code&quot;: &quot;SE&quot;, &quot;display&quot;: &quot;Sweden&quot;}\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;urn:iso:std:iso:3166&quot;/&gt;&lt;version value=&quot;2018&quot;/&gt;&lt;code value=&quot;SE&quot;/&gt;&lt;display value=&quot;Sweden&quot;/&gt;&lt;/coding&gt;\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-urn:iso:std:iso:3166:-2-SE-AB\"> </a><code>urn:iso:std:iso:3166:-2</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0SE-AB</td><td>Stockholms län</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;urn:iso:std:iso:3166:-2&quot;, &quot;version&quot;: &quot;2021&quot;, &quot;code&quot;: &quot;SE-AB&quot;, &quot;display&quot;: &quot;Stockholms län&quot;}\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;urn:iso:std:iso:3166:-2&quot;/&gt;&lt;version value=&quot;2021&quot;/&gt;&lt;code value=&quot;SE-AB&quot;/&gt;&lt;display value=&quot;Stockholms län&quot;/&gt;&lt;/coding&gt;\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-urn:iso:std:iso:3166:-2-SE-AC\"> </a><code>urn:iso:std:iso:3166:-2</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0SE-AC</td><td>Västerbottens län</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;urn:iso:std:iso:3166:-2&quot;, &quot;version&quot;: &quot;2021&quot;, &quot;code&quot;: &quot;SE-AC&quot;, &quot;display&quot;: &quot;Västerbottens län&quot;}\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;urn:iso:std:iso:3166:-2&quot;/&gt;&lt;version value=&quot;2021&quot;/&gt;&lt;code value=&quot;SE-AC&quot;/&gt;&lt;display value=&quot;Västerbottens län&quot;/&gt;&lt;/coding&gt;\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-urn:iso:std:iso:3166:-2-SE-BD\"> </a><code>urn:iso:std:iso:3166:-2</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0SE-BD</td><td>Norrbottens län</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;urn:iso:std:iso:3166:-2&quot;, &quot;version&quot;: &quot;2021&quot;, &quot;code&quot;: &quot;SE-BD&quot;, &quot;display&quot;: &quot;Norrbottens län&quot;}\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;urn:iso:std:iso:3166:-2&quot;/&gt;&lt;version value=&quot;2021&quot;/&gt;&lt;code value=&quot;SE-BD&quot;/&gt;&lt;display value=&quot;Norrbottens län&quot;/&gt;&lt;/coding&gt;\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-urn:iso:std:iso:3166:-2-SE-C\"> </a><code>urn:iso:std:iso:3166:-2</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0SE-C</td><td>Uppsala län</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;urn:iso:std:iso:3166:-2&quot;, &quot;version&quot;: &quot;2021&quot;, &quot;code&quot;: &quot;SE-C&quot;, &quot;display&quot;: &quot;Uppsala län&quot;}\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;urn:iso:std:iso:3166:-2&quot;/&gt;&lt;version value=&quot;2021&quot;/&gt;&lt;code value=&quot;SE-C&quot;/&gt;&lt;display value=&quot;Uppsala län&quot;/&gt;&lt;/coding&gt;\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-urn:iso:std:iso:3166:-2-SE-D\"> </a><code>urn:iso:std:iso:3166:-2</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0SE-D</td><td>Södermanlands län</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;urn:iso:std:iso:3166:-2&quot;, &quot;version&quot;: &quot;2021&quot;, &quot;code&quot;: &quot;SE-D&quot;, &quot;display&quot;: &quot;Södermanlands län&quot;}\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;urn:iso:std:iso:3166:-2&quot;/&gt;&lt;version value=&quot;2021&quot;/&gt;&lt;code value=&quot;SE-D&quot;/&gt;&lt;display value=&quot;Södermanlands län&quot;/&gt;&lt;/coding&gt;\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-urn:iso:std:iso:3166:-2-SE-E\"> </a><code>urn:iso:std:iso:3166:-2</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0SE-E</td><td>Östergötlands län</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;urn:iso:std:iso:3166:-2&quot;, &quot;version&quot;: &quot;2021&quot;, &quot;code&quot;: &quot;SE-E&quot;, &quot;display&quot;: &quot;Östergötlands län&quot;}\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;urn:iso:std:iso:3166:-2&quot;/&gt;&lt;version value=&quot;2021&quot;/&gt;&lt;code value=&quot;SE-E&quot;/&gt;&lt;display value=&quot;Östergötlands län&quot;/&gt;&lt;/coding&gt;\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-urn:iso:std:iso:3166:-2-SE-F\"> </a><code>urn:iso:std:iso:3166:-2</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0SE-F</td><td>Jönköpings län</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;urn:iso:std:iso:3166:-2&quot;, &quot;version&quot;: &quot;2021&quot;, &quot;code&quot;: &quot;SE-F&quot;, &quot;display&quot;: &quot;Jönköpings län&quot;}\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;urn:iso:std:iso:3166:-2&quot;/&gt;&lt;version value=&quot;2021&quot;/&gt;&lt;code value=&quot;SE-F&quot;/&gt;&lt;display value=&quot;Jönköpings län&quot;/&gt;&lt;/coding&gt;\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-urn:iso:std:iso:3166:-2-SE-G\"> </a><code>urn:iso:std:iso:3166:-2</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0SE-G</td><td>Kronobergs län</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;urn:iso:std:iso:3166:-2&quot;, &quot;version&quot;: &quot;2021&quot;, &quot;code&quot;: &quot;SE-G&quot;, &quot;display&quot;: &quot;Kronobergs län&quot;}\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;urn:iso:std:iso:3166:-2&quot;/&gt;&lt;version value=&quot;2021&quot;/&gt;&lt;code value=&quot;SE-G&quot;/&gt;&lt;display value=&quot;Kronobergs län&quot;/&gt;&lt;/coding&gt;\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-urn:iso:std:iso:3166:-2-SE-H\"> </a><code>urn:iso:std:iso:3166:-2</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0SE-H</td><td>Kalmar län</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;urn:iso:std:iso:3166:-2&quot;, &quot;version&quot;: &quot;2021&quot;, &quot;code&quot;: &quot;SE-H&quot;, &quot;display&quot;: &quot;Kalmar län&quot;}\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;urn:iso:std:iso:3166:-2&quot;/&gt;&lt;version value=&quot;2021&quot;/&gt;&lt;code value=&quot;SE-H&quot;/&gt;&lt;display value=&quot;Kalmar län&quot;/&gt;&lt;/coding&gt;\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-urn:iso:std:iso:3166:-2-SE-I\"> </a><code>urn:iso:std:iso:3166:-2</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0SE-I</td><td>Gotlands län</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;urn:iso:std:iso:3166:-2&quot;, &quot;version&quot;: &quot;2021&quot;, &quot;code&quot;: &quot;SE-I&quot;, &quot;display&quot;: &quot;Gotlands län&quot;}\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;urn:iso:std:iso:3166:-2&quot;/&gt;&lt;version value=&quot;2021&quot;/&gt;&lt;code value=&quot;SE-I&quot;/&gt;&lt;display value=&quot;Gotlands län&quot;/&gt;&lt;/coding&gt;\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-urn:iso:std:iso:3166:-2-SE-K\"> </a><code>urn:iso:std:iso:3166:-2</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0SE-K</td><td>Blekinge län</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;urn:iso:std:iso:3166:-2&quot;, &quot;version&quot;: &quot;2021&quot;, &quot;code&quot;: &quot;SE-K&quot;, &quot;display&quot;: &quot;Blekinge län&quot;}\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;urn:iso:std:iso:3166:-2&quot;/&gt;&lt;version value=&quot;2021&quot;/&gt;&lt;code value=&quot;SE-K&quot;/&gt;&lt;display value=&quot;Blekinge län&quot;/&gt;&lt;/coding&gt;\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-urn:iso:std:iso:3166:-2-SE-M\"> </a><code>urn:iso:std:iso:3166:-2</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0SE-M</td><td>Skåne län</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;urn:iso:std:iso:3166:-2&quot;, &quot;version&quot;: &quot;2021&quot;, &quot;code&quot;: &quot;SE-M&quot;, &quot;display&quot;: &quot;Skåne län&quot;}\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;urn:iso:std:iso:3166:-2&quot;/&gt;&lt;version value=&quot;2021&quot;/&gt;&lt;code value=&quot;SE-M&quot;/&gt;&lt;display value=&quot;Skåne län&quot;/&gt;&lt;/coding&gt;\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-urn:iso:std:iso:3166:-2-SE-N\"> </a><code>urn:iso:std:iso:3166:-2</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0SE-N</td><td>Hallands län</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;urn:iso:std:iso:3166:-2&quot;, &quot;version&quot;: &quot;2021&quot;, &quot;code&quot;: &quot;SE-N&quot;, &quot;display&quot;: &quot;Hallands län&quot;}\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;urn:iso:std:iso:3166:-2&quot;/&gt;&lt;version value=&quot;2021&quot;/&gt;&lt;code value=&quot;SE-N&quot;/&gt;&lt;display value=&quot;Hallands län&quot;/&gt;&lt;/coding&gt;\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-urn:iso:std:iso:3166:-2-SE-O\"> </a><code>urn:iso:std:iso:3166:-2</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0SE-O</td><td>Västra Götalands län</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;urn:iso:std:iso:3166:-2&quot;, &quot;version&quot;: &quot;2021&quot;, &quot;code&quot;: &quot;SE-O&quot;, &quot;display&quot;: &quot;Västra Götalands län&quot;}\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;urn:iso:std:iso:3166:-2&quot;/&gt;&lt;version value=&quot;2021&quot;/&gt;&lt;code value=&quot;SE-O&quot;/&gt;&lt;display value=&quot;Västra Götalands län&quot;/&gt;&lt;/coding&gt;\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-urn:iso:std:iso:3166:-2-SE-S\"> </a><code>urn:iso:std:iso:3166:-2</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0SE-S</td><td>Värmlands län</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;urn:iso:std:iso:3166:-2&quot;, &quot;version&quot;: &quot;2021&quot;, &quot;code&quot;: &quot;SE-S&quot;, &quot;display&quot;: &quot;Värmlands län&quot;}\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;urn:iso:std:iso:3166:-2&quot;/&gt;&lt;version value=&quot;2021&quot;/&gt;&lt;code value=&quot;SE-S&quot;/&gt;&lt;display value=&quot;Värmlands län&quot;/&gt;&lt;/coding&gt;\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-urn:iso:std:iso:3166:-2-SE-T\"> </a><code>urn:iso:std:iso:3166:-2</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0SE-T</td><td>Örebro län</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;urn:iso:std:iso:3166:-2&quot;, &quot;version&quot;: &quot;2021&quot;, &quot;code&quot;: &quot;SE-T&quot;, &quot;display&quot;: &quot;Örebro län&quot;}\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;urn:iso:std:iso:3166:-2&quot;/&gt;&lt;version value=&quot;2021&quot;/&gt;&lt;code value=&quot;SE-T&quot;/&gt;&lt;display value=&quot;Örebro län&quot;/&gt;&lt;/coding&gt;\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-urn:iso:std:iso:3166:-2-SE-U\"> </a><code>urn:iso:std:iso:3166:-2</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0SE-U</td><td>Västmanlands län</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;urn:iso:std:iso:3166:-2&quot;, &quot;version&quot;: &quot;2021&quot;, &quot;code&quot;: &quot;SE-U&quot;, &quot;display&quot;: &quot;Västmanlands län&quot;}\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;urn:iso:std:iso:3166:-2&quot;/&gt;&lt;version value=&quot;2021&quot;/&gt;&lt;code value=&quot;SE-U&quot;/&gt;&lt;display value=&quot;Västmanlands län&quot;/&gt;&lt;/coding&gt;\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-urn:iso:std:iso:3166:-2-SE-W\"> </a><code>urn:iso:std:iso:3166:-2</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0SE-W</td><td>Dalarnas län</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;urn:iso:std:iso:3166:-2&quot;, &quot;version&quot;: &quot;2021&quot;, &quot;code&quot;: &quot;SE-W&quot;, &quot;display&quot;: &quot;Dalarnas län&quot;}\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;urn:iso:std:iso:3166:-2&quot;/&gt;&lt;version value=&quot;2021&quot;/&gt;&lt;code value=&quot;SE-W&quot;/&gt;&lt;display value=&quot;Dalarnas län&quot;/&gt;&lt;/coding&gt;\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-urn:iso:std:iso:3166:-2-SE-X\"> </a><code>urn:iso:std:iso:3166:-2</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0SE-X</td><td>Gävleborgs län</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;urn:iso:std:iso:3166:-2&quot;, &quot;version&quot;: &quot;2021&quot;, &quot;code&quot;: &quot;SE-X&quot;, &quot;display&quot;: &quot;Gävleborgs län&quot;}\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;urn:iso:std:iso:3166:-2&quot;/&gt;&lt;version value=&quot;2021&quot;/&gt;&lt;code value=&quot;SE-X&quot;/&gt;&lt;display value=&quot;Gävleborgs län&quot;/&gt;&lt;/coding&gt;\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-urn:iso:std:iso:3166:-2-SE-Y\"> </a><code>urn:iso:std:iso:3166:-2</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0SE-Y</td><td>Västernorrlands län</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;urn:iso:std:iso:3166:-2&quot;, &quot;version&quot;: &quot;2021&quot;, &quot;code&quot;: &quot;SE-Y&quot;, &quot;display&quot;: &quot;Västernorrlands län&quot;}\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;urn:iso:std:iso:3166:-2&quot;/&gt;&lt;version value=&quot;2021&quot;/&gt;&lt;code value=&quot;SE-Y&quot;/&gt;&lt;display value=&quot;Västernorrlands län&quot;/&gt;&lt;/coding&gt;\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-urn:iso:std:iso:3166:-2-SE-Z\"> </a><code>urn:iso:std:iso:3166:-2</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0SE-Z</td><td>Jämtlands län</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;urn:iso:std:iso:3166:-2&quot;, &quot;version&quot;: &quot;2021&quot;, &quot;code&quot;: &quot;SE-Z&quot;, &quot;display&quot;: &quot;Jämtlands län&quot;}\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;urn:iso:std:iso:3166:-2&quot;/&gt;&lt;version value=&quot;2021&quot;/&gt;&lt;code value=&quot;SE-Z&quot;/&gt;&lt;display value=&quot;Jämtlands län&quot;/&gt;&lt;/coding&gt;\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr></table></div>"
+      },
+      "url" : "https://fhir.inera.se/ig/formular-r5/ValueSet/formular-delningsomrade",
+      "version" : "1.0.0",
+      "name" : "FormularDelningsomradeVS",
+      "title" : "Delningsområde för formulärmallar",
+      "status" : "draft",
+      "experimental" : false,
+      "date" : "2026-12-14T12:44:20+00:00",
+      "expansion" : {
+        "identifier" : "urn:uuid:d7c9485b-077c-4858-a081-a830b028ff83",
+        "timestamp" : "2026-12-14T12:45:08.591Z",
+        "total" : 22,
+        "offset" : 0,
+        "parameter" : [{
+          "name" : "displayLanguage",
+          "valueCode" : "sv"
+        },
+        {
+          "name" : "excludeNested",
+          "valueBoolean" : false
+        },
+        {
+          "name" : "offset",
+          "valueInteger" : 0
+        },
+        {
+          "name" : "count",
+          "valueInteger" : 1000
+        },
+        {
+          "name" : "used-codesystem",
+          "valueUri" : "urn:iso:std:iso:3166|2018"
+        },
+        {
+          "name" : "used-codesystem",
+          "valueUri" : "urn:iso:std:iso:3166:-2|2021"
+        }],
+        "contains" : [{
+          "system" : "urn:iso:std:iso:3166",
+          "code" : "SE",
+          "display" : "Sweden"
+        },
+        {
+          "system" : "urn:iso:std:iso:3166:-2",
+          "code" : "SE-AB",
+          "display" : "Stockholms län"
+        },
+        {
+          "system" : "urn:iso:std:iso:3166:-2",
+          "code" : "SE-AC",
+          "display" : "Västerbottens län"
+        },
+        {
+          "system" : "urn:iso:std:iso:3166:-2",
+          "code" : "SE-BD",
+          "display" : "Norrbottens län"
+        },
+        {
+          "system" : "urn:iso:std:iso:3166:-2",
+          "code" : "SE-C",
+          "display" : "Uppsala län"
+        },
+        {
+          "system" : "urn:iso:std:iso:3166:-2",
+          "code" : "SE-D",
+          "display" : "Södermanlands län"
+        },
+        {
+          "system" : "urn:iso:std:iso:3166:-2",
+          "code" : "SE-E",
+          "display" : "Östergötlands län"
+        },
+        {
+          "system" : "urn:iso:std:iso:3166:-2",
+          "code" : "SE-F",
+          "display" : "Jönköpings län"
+        },
+        {
+          "system" : "urn:iso:std:iso:3166:-2",
+          "code" : "SE-G",
+          "display" : "Kronobergs län"
+        },
+        {
+          "system" : "urn:iso:std:iso:3166:-2",
+          "code" : "SE-H",
+          "display" : "Kalmar län"
+        },
+        {
+          "system" : "urn:iso:std:iso:3166:-2",
+          "code" : "SE-I",
+          "display" : "Gotlands län"
+        },
+        {
+          "system" : "urn:iso:std:iso:3166:-2",
+          "code" : "SE-K",
+          "display" : "Blekinge län"
+        },
+        {
+          "system" : "urn:iso:std:iso:3166:-2",
+          "code" : "SE-M",
+          "display" : "Skåne län"
+        },
+        {
+          "system" : "urn:iso:std:iso:3166:-2",
+          "code" : "SE-N",
+          "display" : "Hallands län"
+        },
+        {
+          "system" : "urn:iso:std:iso:3166:-2",
+          "code" : "SE-O",
+          "display" : "Västra Götalands län"
+        },
+        {
+          "system" : "urn:iso:std:iso:3166:-2",
+          "code" : "SE-S",
+          "display" : "Värmlands län"
+        },
+        {
+          "system" : "urn:iso:std:iso:3166:-2",
+          "code" : "SE-T",
+          "display" : "Örebro län"
+        },
+        {
+          "system" : "urn:iso:std:iso:3166:-2",
+          "code" : "SE-U",
+          "display" : "Västmanlands län"
+        },
+        {
+          "system" : "urn:iso:std:iso:3166:-2",
+          "code" : "SE-W",
+          "display" : "Dalarnas län"
+        },
+        {
+          "system" : "urn:iso:std:iso:3166:-2",
+          "code" : "SE-X",
+          "display" : "Gävleborgs län"
+        },
+        {
+          "system" : "urn:iso:std:iso:3166:-2",
+          "code" : "SE-Y",
+          "display" : "Västernorrlands län"
+        },
+        {
+          "system" : "urn:iso:std:iso:3166:-2",
+          "code" : "SE-Z",
+          "display" : "Jämtlands län"
+        }]
+      }
+    }
+  },
+  {
+    "fullUrl" : "https://fhir.inera.se/ig/formular-r5/ValueSet/formular-delningsomrade",
+    "resource" : {
+      "resourceType" : "ValueSet",
+      "text" : {
+        "status" : "generated",
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" data-fhir=\"generated\"><p class=\"res-header-id\"/><div style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\"><p>Expansion från tx.fhir.org baserad på:</p><ul><li>codesystem okänd version 2018<span class=\"copy-text-inline\"><button data-clipboard-text=\"urn:iso:std:iso:3166|2018\" title=\"Klicka för att kopiera URL\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></li><li>codesystem okänd version 2021<span class=\"copy-text-inline\"><button data-clipboard-text=\"urn:iso:std:iso:3166:-2|2021\" title=\"Klicka för att kopiera URL\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></li></ul></div><p>Denna värdemängd innehåller 22 begrepp</p><table class=\"codes\" data-fhir=\"generated\"><tr><td><b>System</b></td><td style=\"white-space:nowrap\"><b>Kod</b></td><td><b>Visning (sv)</b></td><td><b>JSON</b></td><td><b>XML</b></td></tr><tr><td><a name=\"x-urn:iso:std:iso:3166-SE\"> </a><code>urn:iso:std:iso:3166</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0SE</td><td>Sweden</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;urn:iso:std:iso:3166&quot;, &quot;version&quot;: &quot;2018&quot;, &quot;code&quot;: &quot;SE&quot;, &quot;display&quot;: &quot;Sweden&quot;}\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;urn:iso:std:iso:3166&quot;/&gt;&lt;version value=&quot;2018&quot;/&gt;&lt;code value=&quot;SE&quot;/&gt;&lt;display value=&quot;Sweden&quot;/&gt;&lt;/coding&gt;\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-urn:iso:std:iso:3166:-2-SE-AB\"> </a><code>urn:iso:std:iso:3166:-2</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0SE-AB</td><td>Stockholms län</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;urn:iso:std:iso:3166:-2&quot;, &quot;version&quot;: &quot;2021&quot;, &quot;code&quot;: &quot;SE-AB&quot;, &quot;display&quot;: &quot;Stockholms län&quot;}\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;urn:iso:std:iso:3166:-2&quot;/&gt;&lt;version value=&quot;2021&quot;/&gt;&lt;code value=&quot;SE-AB&quot;/&gt;&lt;display value=&quot;Stockholms län&quot;/&gt;&lt;/coding&gt;\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-urn:iso:std:iso:3166:-2-SE-AC\"> </a><code>urn:iso:std:iso:3166:-2</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0SE-AC</td><td>Västerbottens län</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;urn:iso:std:iso:3166:-2&quot;, &quot;version&quot;: &quot;2021&quot;, &quot;code&quot;: &quot;SE-AC&quot;, &quot;display&quot;: &quot;Västerbottens län&quot;}\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;urn:iso:std:iso:3166:-2&quot;/&gt;&lt;version value=&quot;2021&quot;/&gt;&lt;code value=&quot;SE-AC&quot;/&gt;&lt;display value=&quot;Västerbottens län&quot;/&gt;&lt;/coding&gt;\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-urn:iso:std:iso:3166:-2-SE-BD\"> </a><code>urn:iso:std:iso:3166:-2</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0SE-BD</td><td>Norrbottens län</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;urn:iso:std:iso:3166:-2&quot;, &quot;version&quot;: &quot;2021&quot;, &quot;code&quot;: &quot;SE-BD&quot;, &quot;display&quot;: &quot;Norrbottens län&quot;}\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;urn:iso:std:iso:3166:-2&quot;/&gt;&lt;version value=&quot;2021&quot;/&gt;&lt;code value=&quot;SE-BD&quot;/&gt;&lt;display value=&quot;Norrbottens län&quot;/&gt;&lt;/coding&gt;\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-urn:iso:std:iso:3166:-2-SE-C\"> </a><code>urn:iso:std:iso:3166:-2</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0SE-C</td><td>Uppsala län</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;urn:iso:std:iso:3166:-2&quot;, &quot;version&quot;: &quot;2021&quot;, &quot;code&quot;: &quot;SE-C&quot;, &quot;display&quot;: &quot;Uppsala län&quot;}\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;urn:iso:std:iso:3166:-2&quot;/&gt;&lt;version value=&quot;2021&quot;/&gt;&lt;code value=&quot;SE-C&quot;/&gt;&lt;display value=&quot;Uppsala län&quot;/&gt;&lt;/coding&gt;\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-urn:iso:std:iso:3166:-2-SE-D\"> </a><code>urn:iso:std:iso:3166:-2</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0SE-D</td><td>Södermanlands län</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;urn:iso:std:iso:3166:-2&quot;, &quot;version&quot;: &quot;2021&quot;, &quot;code&quot;: &quot;SE-D&quot;, &quot;display&quot;: &quot;Södermanlands län&quot;}\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;urn:iso:std:iso:3166:-2&quot;/&gt;&lt;version value=&quot;2021&quot;/&gt;&lt;code value=&quot;SE-D&quot;/&gt;&lt;display value=&quot;Södermanlands län&quot;/&gt;&lt;/coding&gt;\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-urn:iso:std:iso:3166:-2-SE-E\"> </a><code>urn:iso:std:iso:3166:-2</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0SE-E</td><td>Östergötlands län</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;urn:iso:std:iso:3166:-2&quot;, &quot;version&quot;: &quot;2021&quot;, &quot;code&quot;: &quot;SE-E&quot;, &quot;display&quot;: &quot;Östergötlands län&quot;}\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;urn:iso:std:iso:3166:-2&quot;/&gt;&lt;version value=&quot;2021&quot;/&gt;&lt;code value=&quot;SE-E&quot;/&gt;&lt;display value=&quot;Östergötlands län&quot;/&gt;&lt;/coding&gt;\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-urn:iso:std:iso:3166:-2-SE-F\"> </a><code>urn:iso:std:iso:3166:-2</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0SE-F</td><td>Jönköpings län</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;urn:iso:std:iso:3166:-2&quot;, &quot;version&quot;: &quot;2021&quot;, &quot;code&quot;: &quot;SE-F&quot;, &quot;display&quot;: &quot;Jönköpings län&quot;}\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;urn:iso:std:iso:3166:-2&quot;/&gt;&lt;version value=&quot;2021&quot;/&gt;&lt;code value=&quot;SE-F&quot;/&gt;&lt;display value=&quot;Jönköpings län&quot;/&gt;&lt;/coding&gt;\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-urn:iso:std:iso:3166:-2-SE-G\"> </a><code>urn:iso:std:iso:3166:-2</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0SE-G</td><td>Kronobergs län</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;urn:iso:std:iso:3166:-2&quot;, &quot;version&quot;: &quot;2021&quot;, &quot;code&quot;: &quot;SE-G&quot;, &quot;display&quot;: &quot;Kronobergs län&quot;}\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;urn:iso:std:iso:3166:-2&quot;/&gt;&lt;version value=&quot;2021&quot;/&gt;&lt;code value=&quot;SE-G&quot;/&gt;&lt;display value=&quot;Kronobergs län&quot;/&gt;&lt;/coding&gt;\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-urn:iso:std:iso:3166:-2-SE-H\"> </a><code>urn:iso:std:iso:3166:-2</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0SE-H</td><td>Kalmar län</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;urn:iso:std:iso:3166:-2&quot;, &quot;version&quot;: &quot;2021&quot;, &quot;code&quot;: &quot;SE-H&quot;, &quot;display&quot;: &quot;Kalmar län&quot;}\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;urn:iso:std:iso:3166:-2&quot;/&gt;&lt;version value=&quot;2021&quot;/&gt;&lt;code value=&quot;SE-H&quot;/&gt;&lt;display value=&quot;Kalmar län&quot;/&gt;&lt;/coding&gt;\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-urn:iso:std:iso:3166:-2-SE-I\"> </a><code>urn:iso:std:iso:3166:-2</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0SE-I</td><td>Gotlands län</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;urn:iso:std:iso:3166:-2&quot;, &quot;version&quot;: &quot;2021&quot;, &quot;code&quot;: &quot;SE-I&quot;, &quot;display&quot;: &quot;Gotlands län&quot;}\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;urn:iso:std:iso:3166:-2&quot;/&gt;&lt;version value=&quot;2021&quot;/&gt;&lt;code value=&quot;SE-I&quot;/&gt;&lt;display value=&quot;Gotlands län&quot;/&gt;&lt;/coding&gt;\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-urn:iso:std:iso:3166:-2-SE-K\"> </a><code>urn:iso:std:iso:3166:-2</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0SE-K</td><td>Blekinge län</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;urn:iso:std:iso:3166:-2&quot;, &quot;version&quot;: &quot;2021&quot;, &quot;code&quot;: &quot;SE-K&quot;, &quot;display&quot;: &quot;Blekinge län&quot;}\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;urn:iso:std:iso:3166:-2&quot;/&gt;&lt;version value=&quot;2021&quot;/&gt;&lt;code value=&quot;SE-K&quot;/&gt;&lt;display value=&quot;Blekinge län&quot;/&gt;&lt;/coding&gt;\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-urn:iso:std:iso:3166:-2-SE-M\"> </a><code>urn:iso:std:iso:3166:-2</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0SE-M</td><td>Skåne län</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;urn:iso:std:iso:3166:-2&quot;, &quot;version&quot;: &quot;2021&quot;, &quot;code&quot;: &quot;SE-M&quot;, &quot;display&quot;: &quot;Skåne län&quot;}\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;urn:iso:std:iso:3166:-2&quot;/&gt;&lt;version value=&quot;2021&quot;/&gt;&lt;code value=&quot;SE-M&quot;/&gt;&lt;display value=&quot;Skåne län&quot;/&gt;&lt;/coding&gt;\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-urn:iso:std:iso:3166:-2-SE-N\"> </a><code>urn:iso:std:iso:3166:-2</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0SE-N</td><td>Hallands län</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;urn:iso:std:iso:3166:-2&quot;, &quot;version&quot;: &quot;2021&quot;, &quot;code&quot;: &quot;SE-N&quot;, &quot;display&quot;: &quot;Hallands län&quot;}\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;urn:iso:std:iso:3166:-2&quot;/&gt;&lt;version value=&quot;2021&quot;/&gt;&lt;code value=&quot;SE-N&quot;/&gt;&lt;display value=&quot;Hallands län&quot;/&gt;&lt;/coding&gt;\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-urn:iso:std:iso:3166:-2-SE-O\"> </a><code>urn:iso:std:iso:3166:-2</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0SE-O</td><td>Västra Götalands län</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;urn:iso:std:iso:3166:-2&quot;, &quot;version&quot;: &quot;2021&quot;, &quot;code&quot;: &quot;SE-O&quot;, &quot;display&quot;: &quot;Västra Götalands län&quot;}\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;urn:iso:std:iso:3166:-2&quot;/&gt;&lt;version value=&quot;2021&quot;/&gt;&lt;code value=&quot;SE-O&quot;/&gt;&lt;display value=&quot;Västra Götalands län&quot;/&gt;&lt;/coding&gt;\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-urn:iso:std:iso:3166:-2-SE-S\"> </a><code>urn:iso:std:iso:3166:-2</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0SE-S</td><td>Värmlands län</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;urn:iso:std:iso:3166:-2&quot;, &quot;version&quot;: &quot;2021&quot;, &quot;code&quot;: &quot;SE-S&quot;, &quot;display&quot;: &quot;Värmlands län&quot;}\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;urn:iso:std:iso:3166:-2&quot;/&gt;&lt;version value=&quot;2021&quot;/&gt;&lt;code value=&quot;SE-S&quot;/&gt;&lt;display value=&quot;Värmlands län&quot;/&gt;&lt;/coding&gt;\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-urn:iso:std:iso:3166:-2-SE-T\"> </a><code>urn:iso:std:iso:3166:-2</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0SE-T</td><td>Örebro län</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;urn:iso:std:iso:3166:-2&quot;, &quot;version&quot;: &quot;2021&quot;, &quot;code&quot;: &quot;SE-T&quot;, &quot;display&quot;: &quot;Örebro län&quot;}\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;urn:iso:std:iso:3166:-2&quot;/&gt;&lt;version value=&quot;2021&quot;/&gt;&lt;code value=&quot;SE-T&quot;/&gt;&lt;display value=&quot;Örebro län&quot;/&gt;&lt;/coding&gt;\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-urn:iso:std:iso:3166:-2-SE-U\"> </a><code>urn:iso:std:iso:3166:-2</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0SE-U</td><td>Västmanlands län</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;urn:iso:std:iso:3166:-2&quot;, &quot;version&quot;: &quot;2021&quot;, &quot;code&quot;: &quot;SE-U&quot;, &quot;display&quot;: &quot;Västmanlands län&quot;}\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;urn:iso:std:iso:3166:-2&quot;/&gt;&lt;version value=&quot;2021&quot;/&gt;&lt;code value=&quot;SE-U&quot;/&gt;&lt;display value=&quot;Västmanlands län&quot;/&gt;&lt;/coding&gt;\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-urn:iso:std:iso:3166:-2-SE-W\"> </a><code>urn:iso:std:iso:3166:-2</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0SE-W</td><td>Dalarnas län</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;urn:iso:std:iso:3166:-2&quot;, &quot;version&quot;: &quot;2021&quot;, &quot;code&quot;: &quot;SE-W&quot;, &quot;display&quot;: &quot;Dalarnas län&quot;}\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;urn:iso:std:iso:3166:-2&quot;/&gt;&lt;version value=&quot;2021&quot;/&gt;&lt;code value=&quot;SE-W&quot;/&gt;&lt;display value=&quot;Dalarnas län&quot;/&gt;&lt;/coding&gt;\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-urn:iso:std:iso:3166:-2-SE-X\"> </a><code>urn:iso:std:iso:3166:-2</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0SE-X</td><td>Gävleborgs län</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;urn:iso:std:iso:3166:-2&quot;, &quot;version&quot;: &quot;2021&quot;, &quot;code&quot;: &quot;SE-X&quot;, &quot;display&quot;: &quot;Gävleborgs län&quot;}\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;urn:iso:std:iso:3166:-2&quot;/&gt;&lt;version value=&quot;2021&quot;/&gt;&lt;code value=&quot;SE-X&quot;/&gt;&lt;display value=&quot;Gävleborgs län&quot;/&gt;&lt;/coding&gt;\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-urn:iso:std:iso:3166:-2-SE-Y\"> </a><code>urn:iso:std:iso:3166:-2</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0SE-Y</td><td>Västernorrlands län</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;urn:iso:std:iso:3166:-2&quot;, &quot;version&quot;: &quot;2021&quot;, &quot;code&quot;: &quot;SE-Y&quot;, &quot;display&quot;: &quot;Västernorrlands län&quot;}\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;urn:iso:std:iso:3166:-2&quot;/&gt;&lt;version value=&quot;2021&quot;/&gt;&lt;code value=&quot;SE-Y&quot;/&gt;&lt;display value=&quot;Västernorrlands län&quot;/&gt;&lt;/coding&gt;\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-urn:iso:std:iso:3166:-2-SE-Z\"> </a><code>urn:iso:std:iso:3166:-2</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0SE-Z</td><td>Jämtlands län</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;urn:iso:std:iso:3166:-2&quot;, &quot;version&quot;: &quot;2021&quot;, &quot;code&quot;: &quot;SE-Z&quot;, &quot;display&quot;: &quot;Jämtlands län&quot;}\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;urn:iso:std:iso:3166:-2&quot;/&gt;&lt;version value=&quot;2021&quot;/&gt;&lt;code value=&quot;SE-Z&quot;/&gt;&lt;display value=&quot;Jämtlands län&quot;/&gt;&lt;/coding&gt;\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr></table></div>"
+      },
+      "url" : "https://fhir.inera.se/ig/formular-r5/ValueSet/formular-delningsomrade",
+      "version" : "1.0.0",
+      "name" : "FormularDelningsomradeVS",
+      "title" : "Delningsområde för formulärmallar",
+      "status" : "draft",
+      "experimental" : false,
+      "date" : "2026-12-14T12:44:20+00:00",
+      "expansion" : {
+        "identifier" : "urn:uuid:d7c9485b-077c-4858-a081-a830b028ff83",
+        "timestamp" : "2026-12-14T12:45:08.591Z",
+        "total" : 22,
+        "offset" : 0,
+        "parameter" : [{
+          "name" : "displayLanguage",
+          "valueCode" : "sv"
+        },
+        {
+          "name" : "excludeNested",
+          "valueBoolean" : false
+        },
+        {
+          "name" : "offset",
+          "valueInteger" : 0
+        },
+        {
+          "name" : "count",
+          "valueInteger" : 1000
+        },
+        {
+          "name" : "used-codesystem",
+          "valueUri" : "urn:iso:std:iso:3166|2018"
+        },
+        {
+          "name" : "used-codesystem",
+          "valueUri" : "urn:iso:std:iso:3166:-2|2021"
+        }],
+        "contains" : [{
+          "system" : "urn:iso:std:iso:3166",
+          "code" : "SE",
+          "display" : "Sweden"
+        },
+        {
+          "system" : "urn:iso:std:iso:3166:-2",
+          "code" : "SE-AB",
+          "display" : "Stockholms län"
+        },
+        {
+          "system" : "urn:iso:std:iso:3166:-2",
+          "code" : "SE-AC",
+          "display" : "Västerbottens län"
+        },
+        {
+          "system" : "urn:iso:std:iso:3166:-2",
+          "code" : "SE-BD",
+          "display" : "Norrbottens län"
+        },
+        {
+          "system" : "urn:iso:std:iso:3166:-2",
+          "code" : "SE-C",
+          "display" : "Uppsala län"
+        },
+        {
+          "system" : "urn:iso:std:iso:3166:-2",
+          "code" : "SE-D",
+          "display" : "Södermanlands län"
+        },
+        {
+          "system" : "urn:iso:std:iso:3166:-2",
+          "code" : "SE-E",
+          "display" : "Östergötlands län"
+        },
+        {
+          "system" : "urn:iso:std:iso:3166:-2",
+          "code" : "SE-F",
+          "display" : "Jönköpings län"
+        },
+        {
+          "system" : "urn:iso:std:iso:3166:-2",
+          "code" : "SE-G",
+          "display" : "Kronobergs län"
+        },
+        {
+          "system" : "urn:iso:std:iso:3166:-2",
+          "code" : "SE-H",
+          "display" : "Kalmar län"
+        },
+        {
+          "system" : "urn:iso:std:iso:3166:-2",
+          "code" : "SE-I",
+          "display" : "Gotlands län"
+        },
+        {
+          "system" : "urn:iso:std:iso:3166:-2",
+          "code" : "SE-K",
+          "display" : "Blekinge län"
+        },
+        {
+          "system" : "urn:iso:std:iso:3166:-2",
+          "code" : "SE-M",
+          "display" : "Skåne län"
+        },
+        {
+          "system" : "urn:iso:std:iso:3166:-2",
+          "code" : "SE-N",
+          "display" : "Hallands län"
+        },
+        {
+          "system" : "urn:iso:std:iso:3166:-2",
+          "code" : "SE-O",
+          "display" : "Västra Götalands län"
+        },
+        {
+          "system" : "urn:iso:std:iso:3166:-2",
+          "code" : "SE-S",
+          "display" : "Värmlands län"
+        },
+        {
+          "system" : "urn:iso:std:iso:3166:-2",
+          "code" : "SE-T",
+          "display" : "Örebro län"
+        },
+        {
+          "system" : "urn:iso:std:iso:3166:-2",
+          "code" : "SE-U",
+          "display" : "Västmanlands län"
+        },
+        {
+          "system" : "urn:iso:std:iso:3166:-2",
+          "code" : "SE-W",
+          "display" : "Dalarnas län"
+        },
+        {
+          "system" : "urn:iso:std:iso:3166:-2",
+          "code" : "SE-X",
+          "display" : "Gävleborgs län"
+        },
+        {
+          "system" : "urn:iso:std:iso:3166:-2",
+          "code" : "SE-Y",
+          "display" : "Västernorrlands län"
+        },
+        {
+          "system" : "urn:iso:std:iso:3166:-2",
+          "code" : "SE-Z",
+          "display" : "Jämtlands län"
+        }]
+      }
+    }
+  },
+  {
+    "fullUrl" : "https://fhir.inera.se/ig/formular-r5/ValueSet/formular-kategori",
+    "resource" : {
+      "resourceType" : "ValueSet",
+      "text" : {
+        "status" : "generated",
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" data-fhir=\"generated\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion utförd internt baserad på <a href=\"CodeSystem-formular-kategori.html\">codesystem Formulärkategori v1.0.0 (CodeSystem)</a><span class=\"copy-text-inline\"><button data-clipboard-text=\"https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori|1.0.0\" title=\"Klicka för att kopiera URL\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></p><p>Denna värdemängd innehåller 7 begrepp</p><table class=\"codes\" data-fhir=\"generated\"><tr><td><b>System</b></td><td style=\"white-space:nowrap\"><b>Kod</b></td><td><b>Visning (sv)</b></td><td><b>Definition</b></td><td><b>JSON</b></td><td><b>XML</b></td></tr><tr><td><a name=\"x-https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori-halsodeklaration\"> </a><code>https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-formular-kategori.html#formular-kategori-halsodeklaration\">halsodeklaration</a></td><td/><td>Hälsodeklaration inför besök eller behandling.</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori&quot;, &quot;version&quot;: &quot;1.0.0&quot;, &quot;code&quot;: &quot;halsodeklaration&quot;}\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori&quot;/&gt;&lt;version value=&quot;1.0.0&quot;/&gt;&lt;code value=&quot;halsodeklaration&quot;/&gt;&lt;/coding&gt;\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori-symtomskattning\"> </a><code>https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-formular-kategori.html#formular-kategori-symtomskattning\">symtomskattning</a></td><td/><td>Skattningsformulär för symtom, till exempel EQ-5D eller AUDIT-C.</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori&quot;, &quot;version&quot;: &quot;1.0.0&quot;, &quot;code&quot;: &quot;symtomskattning&quot;}\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori&quot;/&gt;&lt;version value=&quot;1.0.0&quot;/&gt;&lt;code value=&quot;symtomskattning&quot;/&gt;&lt;/coding&gt;\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori-screening\"> </a><code>https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-formular-kategori.html#formular-kategori-screening\">screening</a></td><td/><td>Formulär inom ett screeningprogram.</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori&quot;, &quot;version&quot;: &quot;1.0.0&quot;, &quot;code&quot;: &quot;screening&quot;}\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori&quot;/&gt;&lt;version value=&quot;1.0.0&quot;/&gt;&lt;code value=&quot;screening&quot;/&gt;&lt;/coding&gt;\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori-anamnes\"> </a><code>https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-formular-kategori.html#formular-kategori-anamnes\">anamnes</a></td><td/><td>Uppgifter om sjukhistoria inför en vårdkontakt.</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori&quot;, &quot;version&quot;: &quot;1.0.0&quot;, &quot;code&quot;: &quot;anamnes&quot;}\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori&quot;/&gt;&lt;version value=&quot;1.0.0&quot;/&gt;&lt;code value=&quot;anamnes&quot;/&gt;&lt;/coding&gt;\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori-uppfoljning\"> </a><code>https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-formular-kategori.html#formular-kategori-uppfoljning\">uppfoljning</a></td><td/><td>Uppföljning efter besök, behandling eller åtgärd.</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori&quot;, &quot;version&quot;: &quot;1.0.0&quot;, &quot;code&quot;: &quot;uppfoljning&quot;}\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori&quot;/&gt;&lt;version value=&quot;1.0.0&quot;/&gt;&lt;code value=&quot;uppfoljning&quot;/&gt;&lt;/coding&gt;\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori-ansokan\"> </a><code>https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-formular-kategori.html#formular-kategori-ansokan\">ansokan</a></td><td/><td>Ansökan eller begäran till vården.</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori&quot;, &quot;version&quot;: &quot;1.0.0&quot;, &quot;code&quot;: &quot;ansokan&quot;}\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori&quot;/&gt;&lt;version value=&quot;1.0.0&quot;/&gt;&lt;code value=&quot;ansokan&quot;/&gt;&lt;/coding&gt;\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori-ovrigt\"> </a><code>https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-formular-kategori.html#formular-kategori-ovrigt\">ovrigt</a></td><td/><td>Formulär som inte passar i någon annan kategori.</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori&quot;, &quot;version&quot;: &quot;1.0.0&quot;, &quot;code&quot;: &quot;ovrigt&quot;}\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori&quot;/&gt;&lt;version value=&quot;1.0.0&quot;/&gt;&lt;code value=&quot;ovrigt&quot;/&gt;&lt;/coding&gt;\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr></table></div>"
+      },
+      "url" : "https://fhir.inera.se/ig/formular-r5/ValueSet/formular-kategori",
+      "version" : "1.0.0",
+      "name" : "FormularKategoriVS",
+      "title" : "Värdemängd för formulärkategori",
+      "status" : "draft",
+      "experimental" : true,
+      "date" : "2026-12-14T12:44:20+00:00",
+      "expansion" : {
+        "identifier" : "urn:uuid:ba1866cf-5ffa-4a3a-887c-a7178d865d5b",
+        "timestamp" : "2026-12-14T12:45:08+00:00",
+        "total" : 7,
+        "offset" : 0,
+        "parameter" : [{
+          "name" : "displayLanguage",
+          "valueCode" : "sv"
+        },
+        {
+          "name" : "count",
+          "valueInteger" : 1000
+        },
+        {
+          "name" : "offset",
+          "valueInteger" : 0
+        },
+        {
+          "name" : "excludeNested",
+          "valueBoolean" : false
+        },
+        {
+          "name" : "used-codesystem",
+          "valueUri" : "https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori|1.0.0"
+        }],
+        "contains" : [{
+          "system" : "https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori",
+          "code" : "halsodeklaration"
+        },
+        {
+          "system" : "https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori",
+          "code" : "symtomskattning"
+        },
+        {
+          "system" : "https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori",
+          "code" : "screening"
+        },
+        {
+          "system" : "https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori",
+          "code" : "anamnes"
+        },
+        {
+          "system" : "https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori",
+          "code" : "uppfoljning"
+        },
+        {
+          "system" : "https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori",
+          "code" : "ansokan"
+        },
+        {
+          "system" : "https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori",
+          "code" : "ovrigt"
+        }]
+      }
+    }
+  },
+  {
+    "fullUrl" : "https://fhir.inera.se/ig/formular-r5/ValueSet/formular-kategori",
+    "resource" : {
+      "resourceType" : "ValueSet",
+      "text" : {
+        "status" : "generated",
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" data-fhir=\"generated\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion utförd internt baserad på <a href=\"CodeSystem-formular-kategori.html\">codesystem Formulärkategori v1.0.0 (CodeSystem)</a><span class=\"copy-text-inline\"><button data-clipboard-text=\"https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori|1.0.0\" title=\"Klicka för att kopiera URL\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></p><p>Denna värdemängd innehåller 7 begrepp</p><table class=\"codes\" data-fhir=\"generated\"><tr><td><b>System</b></td><td style=\"white-space:nowrap\"><b>Kod</b></td><td><b>Visning (sv)</b></td><td><b>Definition</b></td><td><b>JSON</b></td><td><b>XML</b></td></tr><tr><td><a name=\"x-https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori-halsodeklaration\"> </a><code>https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-formular-kategori.html#formular-kategori-halsodeklaration\">halsodeklaration</a></td><td/><td>Hälsodeklaration inför besök eller behandling.</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori&quot;, &quot;version&quot;: &quot;1.0.0&quot;, &quot;code&quot;: &quot;halsodeklaration&quot;}\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori&quot;/&gt;&lt;version value=&quot;1.0.0&quot;/&gt;&lt;code value=&quot;halsodeklaration&quot;/&gt;&lt;/coding&gt;\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori-symtomskattning\"> </a><code>https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-formular-kategori.html#formular-kategori-symtomskattning\">symtomskattning</a></td><td/><td>Skattningsformulär för symtom, till exempel EQ-5D eller AUDIT-C.</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori&quot;, &quot;version&quot;: &quot;1.0.0&quot;, &quot;code&quot;: &quot;symtomskattning&quot;}\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori&quot;/&gt;&lt;version value=&quot;1.0.0&quot;/&gt;&lt;code value=&quot;symtomskattning&quot;/&gt;&lt;/coding&gt;\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori-screening\"> </a><code>https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-formular-kategori.html#formular-kategori-screening\">screening</a></td><td/><td>Formulär inom ett screeningprogram.</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori&quot;, &quot;version&quot;: &quot;1.0.0&quot;, &quot;code&quot;: &quot;screening&quot;}\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori&quot;/&gt;&lt;version value=&quot;1.0.0&quot;/&gt;&lt;code value=&quot;screening&quot;/&gt;&lt;/coding&gt;\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori-anamnes\"> </a><code>https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-formular-kategori.html#formular-kategori-anamnes\">anamnes</a></td><td/><td>Uppgifter om sjukhistoria inför en vårdkontakt.</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori&quot;, &quot;version&quot;: &quot;1.0.0&quot;, &quot;code&quot;: &quot;anamnes&quot;}\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori&quot;/&gt;&lt;version value=&quot;1.0.0&quot;/&gt;&lt;code value=&quot;anamnes&quot;/&gt;&lt;/coding&gt;\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori-uppfoljning\"> </a><code>https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-formular-kategori.html#formular-kategori-uppfoljning\">uppfoljning</a></td><td/><td>Uppföljning efter besök, behandling eller åtgärd.</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori&quot;, &quot;version&quot;: &quot;1.0.0&quot;, &quot;code&quot;: &quot;uppfoljning&quot;}\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori&quot;/&gt;&lt;version value=&quot;1.0.0&quot;/&gt;&lt;code value=&quot;uppfoljning&quot;/&gt;&lt;/coding&gt;\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori-ansokan\"> </a><code>https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-formular-kategori.html#formular-kategori-ansokan\">ansokan</a></td><td/><td>Ansökan eller begäran till vården.</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori&quot;, &quot;version&quot;: &quot;1.0.0&quot;, &quot;code&quot;: &quot;ansokan&quot;}\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori&quot;/&gt;&lt;version value=&quot;1.0.0&quot;/&gt;&lt;code value=&quot;ansokan&quot;/&gt;&lt;/coding&gt;\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori-ovrigt\"> </a><code>https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0<a href=\"CodeSystem-formular-kategori.html#formular-kategori-ovrigt\">ovrigt</a></td><td/><td>Formulär som inte passar i någon annan kategori.</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori&quot;, &quot;version&quot;: &quot;1.0.0&quot;, &quot;code&quot;: &quot;ovrigt&quot;}\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori&quot;/&gt;&lt;version value=&quot;1.0.0&quot;/&gt;&lt;code value=&quot;ovrigt&quot;/&gt;&lt;/coding&gt;\" title=\"Klicka för att kopiera som Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr></table></div>"
+      },
+      "url" : "https://fhir.inera.se/ig/formular-r5/ValueSet/formular-kategori",
+      "version" : "1.0.0",
+      "name" : "FormularKategoriVS",
+      "title" : "Värdemängd för formulärkategori",
+      "status" : "draft",
+      "experimental" : true,
+      "date" : "2026-12-14T12:44:20+00:00",
+      "expansion" : {
+        "identifier" : "urn:uuid:ba1866cf-5ffa-4a3a-887c-a7178d865d5b",
+        "timestamp" : "2026-12-14T12:45:08+00:00",
+        "total" : 7,
+        "offset" : 0,
+        "parameter" : [{
+          "name" : "displayLanguage",
+          "valueCode" : "sv"
+        },
+        {
+          "name" : "count",
+          "valueInteger" : 1000
+        },
+        {
+          "name" : "offset",
+          "valueInteger" : 0
+        },
+        {
+          "name" : "excludeNested",
+          "valueBoolean" : false
+        },
+        {
+          "name" : "used-codesystem",
+          "valueUri" : "https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori|1.0.0"
+        }],
+        "contains" : [{
+          "system" : "https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori",
+          "code" : "halsodeklaration"
+        },
+        {
+          "system" : "https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori",
+          "code" : "symtomskattning"
+        },
+        {
+          "system" : "https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori",
+          "code" : "screening"
+        },
+        {
+          "system" : "https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori",
+          "code" : "anamnes"
+        },
+        {
+          "system" : "https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori",
+          "code" : "uppfoljning"
+        },
+        {
+          "system" : "https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori",
+          "code" : "ansokan"
+        },
+        {
+          "system" : "https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori",
+          "code" : "ovrigt"
+        }]
+      }
+    }
+  }]
+}

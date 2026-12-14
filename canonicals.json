@@ -1,0 +1,161 @@
+[{
+  "id" : "formulartjansten-server",
+  "type" : "CapabilityStatement",
+  "url" : "https://fhir.inera.se/ig/formular-r5/CapabilityStatement/formulartjansten-server",
+  "version" : "1.0.0",
+  "name" : "FormulartjanstenServer"
+},
+{
+  "id" : "vardsystem-klient",
+  "type" : "CapabilityStatement",
+  "url" : "https://fhir.inera.se/ig/formular-r5/CapabilityStatement/vardsystem-klient",
+  "version" : "1.0.0",
+  "name" : "VardsystemKlient"
+},
+{
+  "id" : "formular-kategori",
+  "type" : "CodeSystem",
+  "url" : "https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori",
+  "version" : "1.0.0",
+  "name" : "FormularKategoriCS"
+},
+{
+  "id" : "formular-kontexttyp",
+  "type" : "CodeSystem",
+  "url" : "https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kontexttyp",
+  "version" : "1.0.0",
+  "name" : "FormularKontexttypCS"
+},
+{
+  "id" : "inera.blankett.formular-r5",
+  "type" : "ImplementationGuide",
+  "url" : "https://fhir.inera.se/ig/formular-r5/ImplementationGuide/inera.blankett.formular-r5",
+  "version" : "1.0.0",
+  "name" : "IneraFormular"
+},
+{
+  "id" : "form-id",
+  "type" : "NamingSystem",
+  "url" : "https://fhir.inera.se/ig/formular-r5/NamingSystem/form-id",
+  "version" : "1.0.0",
+  "name" : "FormId"
+},
+{
+  "id" : "halsodeklaration",
+  "type" : "Questionnaire",
+  "url" : "https://fhir.inera.se/ig/formular-r5/Questionnaire/halsodeklaration",
+  "version" : "1",
+  "name" : "Halsodeklaration"
+},
+{
+  "id" : "anonymous-form",
+  "type" : "StructureDefinition",
+  "url" : "https://fhir.inera.se/ig/formular-r5/StructureDefinition/anonymous-form",
+  "version" : "1.0.0",
+  "name" : "AnonymousForm"
+},
+{
+  "id" : "clinical-process-interest-id",
+  "type" : "StructureDefinition",
+  "url" : "https://fhir.inera.se/ig/formular-r5/StructureDefinition/clinical-process-interest-id",
+  "version" : "1.0.0",
+  "name" : "ClinicalProcessInterestId"
+},
+{
+  "id" : "form-mandatory",
+  "type" : "StructureDefinition",
+  "url" : "https://fhir.inera.se/ig/formular-r5/StructureDefinition/form-mandatory",
+  "version" : "1.0.0",
+  "name" : "FormMandatory"
+},
+{
+  "id" : "formular-organization",
+  "type" : "StructureDefinition",
+  "url" : "https://fhir.inera.se/ig/formular-r5/StructureDefinition/formular-organization",
+  "version" : "1.0.0",
+  "name" : "IneraFormularOrganization"
+},
+{
+  "id" : "formular-patient",
+  "type" : "StructureDefinition",
+  "url" : "https://fhir.inera.se/ig/formular-r5/StructureDefinition/formular-patient",
+  "version" : "1.0.0",
+  "name" : "IneraFormularPatient"
+},
+{
+  "id" : "formular-practitioner",
+  "type" : "StructureDefinition",
+  "url" : "https://fhir.inera.se/ig/formular-r5/StructureDefinition/formular-practitioner",
+  "version" : "1.0.0",
+  "name" : "IneraFormularPractitioner"
+},
+{
+  "id" : "formular-practitioner-role",
+  "type" : "StructureDefinition",
+  "url" : "https://fhir.inera.se/ig/formular-r5/StructureDefinition/formular-practitioner-role",
+  "version" : "1.0.0",
+  "name" : "IneraFormularPractitionerRole"
+},
+{
+  "id" : "formular-questionnaire",
+  "type" : "StructureDefinition",
+  "url" : "https://fhir.inera.se/ig/formular-r5/StructureDefinition/formular-questionnaire",
+  "version" : "1.0.0",
+  "name" : "IneraFormularQuestionnaire"
+},
+{
+  "id" : "formular-request",
+  "type" : "StructureDefinition",
+  "url" : "https://fhir.inera.se/ig/formular-r5/StructureDefinition/formular-request",
+  "version" : "1.0.0",
+  "name" : "IneraFormularRequest"
+},
+{
+  "id" : "formular-response",
+  "type" : "StructureDefinition",
+  "url" : "https://fhir.inera.se/ig/formular-r5/StructureDefinition/formular-response",
+  "version" : "1.0.0",
+  "name" : "IneraFormularResponse"
+},
+{
+  "id" : "healthcare-facility",
+  "type" : "StructureDefinition",
+  "url" : "https://fhir.inera.se/ig/formular-r5/StructureDefinition/healthcare-facility",
+  "version" : "1.0.0",
+  "name" : "HealthcareFacility"
+},
+{
+  "id" : "keep-until",
+  "type" : "StructureDefinition",
+  "url" : "https://fhir.inera.se/ig/formular-r5/StructureDefinition/keep-until",
+  "version" : "1.0.0",
+  "name" : "KeepUntil"
+},
+{
+  "id" : "questionnaire-canonical",
+  "type" : "StructureDefinition",
+  "url" : "https://fhir.inera.se/ig/formular-r5/StructureDefinition/questionnaire-canonical",
+  "version" : "1.0.0",
+  "name" : "QuestionnaireCanonical"
+},
+{
+  "id" : "se-address-person-type",
+  "type" : "StructureDefinition",
+  "url" : "https://fhir.inera.se/ig/formular-r5/StructureDefinition/se-address-person-type",
+  "version" : "1.0.0",
+  "name" : "SEAddressPersonType"
+},
+{
+  "id" : "formular-delningsomrade",
+  "type" : "ValueSet",
+  "url" : "https://fhir.inera.se/ig/formular-r5/ValueSet/formular-delningsomrade",
+  "version" : "1.0.0",
+  "name" : "FormularDelningsomradeVS"
+},
+{
+  "id" : "formular-kategori",
+  "type" : "ValueSet",
+  "url" : "https://fhir.inera.se/ig/formular-r5/ValueSet/formular-kategori",
+  "version" : "1.0.0",
+  "name" : "FormularKategoriVS"
+}]

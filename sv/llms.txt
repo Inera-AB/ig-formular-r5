@@ -1,0 +1,77 @@
+# inera.blankett.formular-r5#1.0.0: 1177 formulärhantering (Formulärtjänsten) — FHIR R5 Implementation Guide(sv)
+
+## Pages
+
+* [Hem](index.md)
+* [Nedladdningar](downloads.md)
+* [Säkerhet och behörighet](security.md)
+* [CapabilityStatement](capabilitystatement.md)
+* [Inledning](introduction.md)
+* [Förväntade svar](expected-responses.md)
+* [Informationsunderlag](information-basis.md)
+* [Testning och validering](testing.md)
+* [Mappning till profiler](mappings.md)
+* [Användningsfall](use-cases.md)
+* [Felhantering](error-handling.md)
+* [Sammanfattning av artefakter](artifacts.md)
+* [Mappning mot forminteraction 2.1](mapping-forminteraction.md)
+* [Roller och ansvar](roles-and-responsibilities.md)
+* [Versionshistorik](version-history.md)
+* [Om](about.md)
+* [REST-interaktioner och sökparametrar](rest-interactions.md)
+
+## Resources
+
+### CodeSystems
+
+* [Formulärkategori](CodeSystem-formular-kategori.md)
+* [Typ av användningskontext för formulärmallar](CodeSystem-formular-kontexttyp.md)
+
+### ValueSets
+
+* [Delningsområde för formulärmallar](ValueSet-formular-delningsomrade.md)
+* [Värdemängd för formulärkategori](ValueSet-formular-kategori.md)
+
+### Resource Profiles
+
+* [Organization (spegling av SEBaseOrganization)](StructureDefinition-formular-organization.md)
+* [Patient (spegling av SEBasePatient)](StructureDefinition-formular-patient.md)
+* [PractitionerRole (spegling av SEBasePractitionerRole)](StructureDefinition-formular-practitioner-role.md)
+* [Practitioner (spegling av SEBasePractitioner)](StructureDefinition-formular-practitioner.md)
+* [Formulärmall](StructureDefinition-formular-questionnaire.md)
+* [Formulärutskick](StructureDefinition-formular-request.md)
+* [Formulärsvar](StructureDefinition-formular-response.md)
+
+### Extensions
+
+* [Anonymt formulär](StructureDefinition-anonymous-form.md)
+* [Hälsoärendeidentitet](StructureDefinition-clinical-process-interest-id.md)
+* [Obligatoriskt formulär](StructureDefinition-form-mandatory.md)
+* [Vårdenhet](StructureDefinition-healthcare-facility.md)
+* [Sparas till](StructureDefinition-keep-until.md)
+* [Formulärmall för utskicket](StructureDefinition-questionnaire-canonical.md)
+* [Officiell adresstyp (spegling av SEBaseAddressPersonExtension)](StructureDefinition-se-address-person-type.md)
+
+### CapabilityStatements
+
+* [Formulärtjänsten som FHIR-server (krav)](CapabilityStatement-formulartjansten-server.md)
+* [Vårdsystem som FHIR-klient (krav)](CapabilityStatement-vardsystem-klient.md)
+
+### ImplementationGuides
+
+* [1177 formulärhantering (Formulärtjänsten) — FHIR R5 Implementation Guide](ImplementationGuide-inera.blankett.formular-r5.md)
+
+### NamingSystems
+
+* [Formulärinstansens id (formId)](NamingSystem-form-id.md)
+
+### Examples
+
+* [Testvårdcentralen (Organization)](Organization-organization-vardenhet-exempel.md)
+* [patient-exempel (Patient)](Patient-patient-exempel.md)
+* [practitioner-exempel (Practitioner)](Practitioner-practitioner-exempel.md)
+* [practitioner-role-exempel (PractitionerRole)](PractitionerRole-practitioner-role-exempel.md)
+* [Hälsodeklaration (Questionnaire)](Questionnaire-halsodeklaration.md)
+* [questionnaireresponse-exempel (QuestionnaireResponse)](QuestionnaireResponse-questionnaireresponse-exempel.md)
+* [questionnaireresponse-pagaende-exempel (QuestionnaireResponse)](QuestionnaireResponse-questionnaireresponse-pagaende-exempel.md)
+* [servicerequest-exempel (ServiceRequest)](ServiceRequest-servicerequest-exempel.md)

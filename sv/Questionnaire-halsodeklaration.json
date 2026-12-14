@@ -1,0 +1,179 @@
+{
+  "resourceType" : "Questionnaire",
+  "id" : "halsodeklaration",
+  "meta" : {
+    "profile" : ["https://fhir.inera.se/ig/formular-r5/StructureDefinition/formular-questionnaire"]
+  },
+  "language" : "sv",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xml:lang=\"sv\" xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"sv\"><p class=\"res-header-id\"><b>Genererad berättande text: Questionnaire halsodeklaration</b></p><a name=\"halsodeklaration\"> </a><a name=\"hchalsodeklaration\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Språk: sv</p><p style=\"margin-bottom: 0px\">Profil: <a href=\"StructureDefinition-formular-questionnaire.html\">Formulärmall</a></p></div><b>Struktur</b><table border=\"1\" cellpadding=\"0\" cellspacing=\"0\" class=\"xhtTableBorder1\"><tr class=\"xhtRowBorder2\"><th scope=\"col\" style=\"\" class=\"hierarchy xhtCellBorder1\"><a href=\"https://hl7.org/fhir/R5/formats.html#table\" title=\"LinkID för objektet\">LinkID</a></th><th scope=\"col\" style=\"\" class=\"hierarchy xhtCellBorder1\"><a href=\"https://hl7.org/fhir/R5/formats.html#table\" title=\"Text för objektet\">Text</a></th><th scope=\"col\" style=\"\" class=\"hierarchy xhtCellBorder1\"><a href=\"https://hl7.org/fhir/R5/formats.html#table\" title=\"Lägsta och högsta antal gånger objektet kan förekomma i instansen\">Kardinalitet</a></th><th scope=\"col\" style=\"\" class=\"hierarchy xhtCellBorder1\"><a href=\"https://hl7.org/fhir/R5/formats.html#table\" title=\"Typen av objektet\">Typ</a></th><th scope=\"col\" style=\"\" class=\"hierarchy xhtCellBorder1\"><a href=\"https://hl7.org/fhir/R5/formats.html#table\" title=\"Ytterligare information om objektet\">Beskrivning &amp; begränsningar</a><span style=\"float: right\"><a href=\"https://hl7.org/fhir/R5/formats.html#table\" title=\"Legend for this format\"><img src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAABmJLR0QA/wD/AP+gvaeTAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAB3RJTUUH3goXBCwdPqAP0wAAAldJREFUOMuNk0tIlFEYhp9z/vE2jHkhxXA0zJCMitrUQlq4lnSltEqCFhFG2MJFhIvIFpkEWaTQqjaWZRkp0g26URZkTpbaaOJkDqk10szoODP//7XIMUe0elcfnPd9zsfLOYplGrpRwZaqTtw3K7PtGem7Q6FoidbGgqHVy/HRb669R+56zx7eRV1L31JGxYbBtjKK93cxeqfyQHbehkZbUkK20goELEuIzEd+dHS+qz/Y8PTSif0FnGkbiwcAjHaU1+QWOptFiyCLp/LnKptpqIuXHx6rbR26kJcBX3yLgBfnd7CxwJmflpP2wUg0HIAoUUpZBmKzELGWcN8nAr6Gpu7tLU/CkwAaoKTWRSQyt89Q8w6J+oVQkKnBoblH7V0PPvUOvDYXfopE/SJmALsxnVm6LbkotrUtNowMeIrVrBcBpaMmdS0j9df7abpSuy7HWehwJdt1lhVwi/J58U5beXGAF6c3UXLycw1wdFklArBn87xdh0ZsZtArghBdAA3+OEDVubG4UEzP6x1FOWneHh2VDAHBAt80IbdXDcesNoCvs3E5AFyNSU5nbrDPZpcUEQQTFZiEVx+51fxMhhyJEAgvlriadIJZZksRuwBYMOPBbO3hePVVqgEJhFeUuFLhIPkRP6BQLIBrmMenujm/3g4zc398awIe90Zb5A1vREALqneMcYgP/xVQWlG+Ncu5vgwwlaUNx+3799rfe96u9K0JSDXcOzOTJg4B6IgmXfsygc7/Bvg9g9E58/cDVmGIBOP/zT8Bz1zqWqpbXIsd0O9hajXfL6u4BaOS6SeWAAAAAElFTkSuQmCC\" alt=\"doco\" style=\"background-color: inherit\"/></a></span></th></tr><tr class=\"xhtRowBorder1 xhtRowEven\"><td style=\"background-image: url(tbl_bck1.png)\" class=\"hierarchy xhtCellBorder1 xhtCellNoWrap\"><img src=\"tbl_spacer.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon_q_root.gif\" alt=\"\" style=\"background-color: white; background-color: inherit\" title=\"QuestionnaireRoot\" class=\"hierarchy\"/> Halsodeklaration</td><td style=\"\" class=\"hierarchy xhtCellBorder1\">Besvara frågorna innan ditt besök. Svaren används som underlag vid besöket.</td><td style=\"\" class=\"hierarchy xhtCellBorder1\"/><td style=\"\" class=\"hierarchy xhtCellBorder1\">Frågeformulär</td><td style=\"\" class=\"hierarchy xhtCellBorder1\">https://fhir.inera.se/ig/formular-r5/Questionnaire/halsodeklaration#1</td></tr>\r\n<tr class=\"xhtRowBorder1 xhtRowOdd\"><td style=\"background-image: url(tbl_bck11.png)\" id=\"item.1\" class=\"hierarchy xhtCellBorder1 xhtCellNoWrap\"><img src=\"tbl_spacer.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vjoin.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon-q-group.png\" alt=\"\" style=\"background-color: #F7F7F7; background-color: inherit\" title=\"group\" class=\"hierarchy\"/> <span style=\"position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0\" class=\"sr-only\">Halsodeklaration / </span>1</td><td style=\"\" class=\"hierarchy xhtCellBorder1\">Kroppsmått</td><td style=\"\" class=\"hierarchy xhtCellBorder1\">0..1</td><td style=\"\" class=\"hierarchy xhtCellBorder1\"><a href=\"https://hl7.org/fhir/R5/codesystem-item-type.html#item-type-group\">group</a></td><td style=\"\" class=\"hierarchy xhtCellBorder1\"/></tr>\r\n<tr class=\"xhtRowBorder1 xhtRowEven\"><td style=\"background-image: url(tbl_bck101.png)\" id=\"item.1-1\" class=\"hierarchy xhtCellBorder1 xhtCellNoWrap\"><img src=\"tbl_spacer.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vline.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vjoin_end.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon-q-group.png\" alt=\"\" style=\"background-color: white; background-color: inherit\" title=\"group\" class=\"hierarchy\"/> <span style=\"position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0\" class=\"sr-only\">Halsodeklaration / 1 / </span>1-1</td><td style=\"\" class=\"hierarchy xhtCellBorder1\">Längd och vikt</td><td style=\"\" class=\"hierarchy xhtCellBorder1\">0..1</td><td style=\"\" class=\"hierarchy xhtCellBorder1\"><a href=\"https://hl7.org/fhir/R5/codesystem-item-type.html#item-type-group\">group</a></td><td style=\"\" class=\"hierarchy xhtCellBorder1\"/></tr>\r\n<tr class=\"xhtRowBorder1 xhtRowOdd\"><td style=\"background-image: url(tbl_bck1010.png)\" id=\"item.1-1-1\" class=\"hierarchy xhtCellBorder1 xhtCellNoWrap\"><img src=\"tbl_spacer.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vline.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_blank.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vjoin.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon-q-decimal.png\" alt=\"\" style=\"background-color: #F7F7F7; background-color: inherit\" title=\"decimal\" class=\"hierarchy\"/> <span style=\"position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0\" class=\"sr-only\">Halsodeklaration / 1 / 1-1 / </span>1-1-1</td><td style=\"\" class=\"hierarchy xhtCellBorder1\">Hur lång är du (cm)?</td><td style=\"\" class=\"hierarchy xhtCellBorder1\">1..1</td><td style=\"\" class=\"hierarchy xhtCellBorder1\"><a href=\"https://hl7.org/fhir/R5/codesystem-item-type.html#item-type-decimal\">decimal</a></td><td style=\"\" class=\"hierarchy xhtCellBorder1\"/></tr>\r\n<tr class=\"xhtRowBorder1 xhtRowEven\"><td style=\"background-image: url(tbl_bck1000.png)\" id=\"item.1-1-2\" class=\"hierarchy xhtCellBorder1 xhtCellNoWrap\"><img src=\"tbl_spacer.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vline.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_blank.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vjoin_end.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon-q-decimal.png\" alt=\"\" style=\"background-color: white; background-color: inherit\" title=\"decimal\" class=\"hierarchy\"/> <span style=\"position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0\" class=\"sr-only\">Halsodeklaration / 1 / 1-1 / </span>1-1-2</td><td style=\"\" class=\"hierarchy xhtCellBorder1\">Hur mycket väger du (kg)?</td><td style=\"\" class=\"hierarchy xhtCellBorder1\">1..1</td><td style=\"\" class=\"hierarchy xhtCellBorder1\"><a href=\"https://hl7.org/fhir/R5/codesystem-item-type.html#item-type-decimal\">decimal</a></td><td style=\"\" class=\"hierarchy xhtCellBorder1\"/></tr>\r\n<tr class=\"xhtRowBorder1 xhtRowOdd\"><td style=\"background-image: url(tbl_bck01.png)\" id=\"item.2\" class=\"hierarchy xhtCellBorder1 xhtCellNoWrap\"><img src=\"tbl_spacer.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vjoin_end.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon-q-group.png\" alt=\"\" style=\"background-color: #F7F7F7; background-color: inherit\" title=\"group\" class=\"hierarchy\"/> <span style=\"position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0\" class=\"sr-only\">Halsodeklaration / </span>2</td><td style=\"\" class=\"hierarchy xhtCellBorder1\">Levnadsvanor</td><td style=\"\" class=\"hierarchy xhtCellBorder1\">0..1</td><td style=\"\" class=\"hierarchy xhtCellBorder1\"><a href=\"https://hl7.org/fhir/R5/codesystem-item-type.html#item-type-group\">group</a></td><td style=\"\" class=\"hierarchy xhtCellBorder1\"/></tr>\r\n<tr class=\"xhtRowBorder1 xhtRowEven\"><td style=\"background-image: url(tbl_bck011.png)\" id=\"item.2-1\" class=\"hierarchy xhtCellBorder1 xhtCellNoWrap\"><img src=\"tbl_spacer.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_blank.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vjoin.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon-q-group.png\" alt=\"\" style=\"background-color: white; background-color: inherit\" title=\"group\" class=\"hierarchy\"/> <span style=\"position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0\" class=\"sr-only\">Halsodeklaration / 2 / </span>2-1</td><td style=\"\" class=\"hierarchy xhtCellBorder1\">Tobak</td><td style=\"\" class=\"hierarchy xhtCellBorder1\">0..1</td><td style=\"\" class=\"hierarchy xhtCellBorder1\"><a href=\"https://hl7.org/fhir/R5/codesystem-item-type.html#item-type-group\">group</a></td><td style=\"\" class=\"hierarchy xhtCellBorder1\"/></tr>\r\n<tr class=\"xhtRowBorder1 xhtRowOdd\"><td style=\"background-image: url(tbl_bck0110.png)\" id=\"item.2-1-1\" class=\"hierarchy xhtCellBorder1 xhtCellNoWrap\"><img src=\"tbl_spacer.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_blank.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vline.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vjoin.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon-q-coding.png\" alt=\"\" style=\"background-color: #F7F7F7; background-color: inherit\" title=\"coding\" class=\"hierarchy\"/> <span style=\"position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0\" class=\"sr-only\">Halsodeklaration / 2 / 2-1 / </span>2-1-1</td><td style=\"\" class=\"hierarchy xhtCellBorder1\">Röker du?</td><td style=\"\" class=\"hierarchy xhtCellBorder1\">1..1</td><td style=\"\" class=\"hierarchy xhtCellBorder1\"><a href=\"https://hl7.org/fhir/R5/codesystem-item-type.html#item-type-coding\">coding</a></td><td style=\"\" class=\"hierarchy xhtCellBorder1\">Alternativ: <a href=\"#opt-item.2-1-1\">3 options</a></td></tr>\r\n<tr class=\"xhtRowBorder1 xhtRowEven\"><td style=\"background-image: url(tbl_bck0100.png)\" id=\"item.2-1-2\" class=\"hierarchy xhtCellBorder1 xhtCellNoWrap\"><img src=\"tbl_spacer.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_blank.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vline.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vjoin_end.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon-q-integer.png\" alt=\"\" style=\"background-color: white; background-color: inherit\" title=\"integer\" class=\"hierarchy\"/> <span style=\"position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0\" class=\"sr-only\">Halsodeklaration / 2 / 2-1 / </span>2-1-2</td><td style=\"\" class=\"hierarchy xhtCellBorder1\">Hur många cigaretter röker du per dag?</td><td style=\"\" class=\"hierarchy xhtCellBorder1\">0..1</td><td style=\"\" class=\"hierarchy xhtCellBorder1\"><a href=\"https://hl7.org/fhir/R5/codesystem-item-type.html#item-type-integer\">integer</a></td><td style=\"\" class=\"hierarchy xhtCellBorder1\">Aktivera när: <span><a href=\"#item.2-1-1\">2-1-1</a> = Smoker (SNOMED CT#77176002)</span></td></tr>\r\n<tr class=\"xhtRowBorder1 xhtRowOdd\"><td style=\"background-image: url(tbl_bck001.png)\" id=\"item.2-2\" class=\"hierarchy xhtCellBorder1 xhtCellNoWrap\"><img src=\"tbl_spacer.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_blank.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vjoin_end.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon-q-group.png\" alt=\"\" style=\"background-color: #F7F7F7; background-color: inherit\" title=\"group\" class=\"hierarchy\"/> <span style=\"position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0\" class=\"sr-only\">Halsodeklaration / 2 / </span>2-2</td><td style=\"\" class=\"hierarchy xhtCellBorder1\">Övrigt</td><td style=\"\" class=\"hierarchy xhtCellBorder1\">0..1</td><td style=\"\" class=\"hierarchy xhtCellBorder1\"><a href=\"https://hl7.org/fhir/R5/codesystem-item-type.html#item-type-group\">group</a></td><td style=\"\" class=\"hierarchy xhtCellBorder1\"/></tr>\r\n<tr class=\"xhtRowBorder1 xhtRowEven\"><td style=\"background-image: url(tbl_bck0010.png)\" id=\"item.2-2-1\" class=\"hierarchy xhtCellBorder1 xhtCellNoWrap\"><img src=\"tbl_spacer.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_blank.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_blank.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vjoin.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon-q-string.png\" alt=\"\" style=\"background-color: white; background-color: inherit\" title=\"string\" class=\"hierarchy\"/> <span style=\"position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0\" class=\"sr-only\">Halsodeklaration / 2 / 2-2 / </span>2-2-1</td><td style=\"\" class=\"hierarchy xhtCellBorder1\">Hur ofta tar du läkemedel?</td><td style=\"\" class=\"hierarchy xhtCellBorder1\">1..1</td><td style=\"\" class=\"hierarchy xhtCellBorder1\"><a href=\"https://hl7.org/fhir/R5/codesystem-item-type.html#item-type-string\">string</a></td><td style=\"\" class=\"hierarchy xhtCellBorder1\">Alternativ: <a href=\"#opt-item.2-2-1\">3 options</a></td></tr>\r\n<tr class=\"xhtRowBorder1 xhtRowOdd\"><td style=\"background-image: url(tbl_bck0000.png)\" id=\"item.2-2-2\" class=\"hierarchy xhtCellBorder1 xhtCellNoWrap\"><img src=\"tbl_spacer.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_blank.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_blank.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vjoin_end.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon-q-text.png\" alt=\"\" style=\"background-color: #F7F7F7; background-color: inherit\" title=\"text\" class=\"hierarchy\"/> <span style=\"position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0\" class=\"sr-only\">Halsodeklaration / 2 / 2-2 / </span>2-2-2</td><td style=\"\" class=\"hierarchy xhtCellBorder1\">Är det något mer du vill att vi ska veta inför besöket?</td><td style=\"\" class=\"hierarchy xhtCellBorder1\">0..1</td><td style=\"\" class=\"hierarchy xhtCellBorder1\"><a href=\"https://hl7.org/fhir/R5/codesystem-item-type.html#item-type-text\">text</a></td><td style=\"\" class=\"hierarchy xhtCellBorder1\"/></tr>\r\n<tr><td colspan=\"5\" class=\"hierarchy\"><br/><a href=\"https://hl7.org/fhir/R5/formats.html#table\" title=\"Förklaring för detta format\"><img src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAABmJLR0QA/wD/AP+gvaeTAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAB3RJTUUH3goXBCwdPqAP0wAAAldJREFUOMuNk0tIlFEYhp9z/vE2jHkhxXA0zJCMitrUQlq4lnSltEqCFhFG2MJFhIvIFpkEWaTQqjaWZRkp0g26URZkTpbaaOJkDqk10szoODP//7XIMUe0elcfnPd9zsfLOYplGrpRwZaqTtw3K7PtGem7Q6FoidbGgqHVy/HRb669R+56zx7eRV1L31JGxYbBtjKK93cxeqfyQHbehkZbUkK20goELEuIzEd+dHS+qz/Y8PTSif0FnGkbiwcAjHaU1+QWOptFiyCLp/LnKptpqIuXHx6rbR26kJcBX3yLgBfnd7CxwJmflpP2wUg0HIAoUUpZBmKzELGWcN8nAr6Gpu7tLU/CkwAaoKTWRSQyt89Q8w6J+oVQkKnBoblH7V0PPvUOvDYXfopE/SJmALsxnVm6LbkotrUtNowMeIrVrBcBpaMmdS0j9df7abpSuy7HWehwJdt1lhVwi/J58U5beXGAF6c3UXLycw1wdFklArBn87xdh0ZsZtArghBdAA3+OEDVubG4UEzP6x1FOWneHh2VDAHBAt80IbdXDcesNoCvs3E5AFyNSU5nbrDPZpcUEQQTFZiEVx+51fxMhhyJEAgvlriadIJZZksRuwBYMOPBbO3hePVVqgEJhFeUuFLhIPkRP6BQLIBrmMenujm/3g4zc398awIe90Zb5A1vREALqneMcYgP/xVQWlG+Ncu5vgwwlaUNx+3799rfe96u9K0JSDXcOzOTJg4B6IgmXfsygc7/Bvg9g9E58/cDVmGIBOP/zT8Bz1zqWqpbXIsd0O9hajXfL6u4BaOS6SeWAAAAAElFTkSuQmCC\" alt=\"doco\" style=\"background-color: inherit\"/> Dokumentation för detta format</a></td></tr></table><hr/><p><b>Alternativuppsättningar</b></p><a name=\"opt-item.2-1-1\"> </a><p><b>Svarsalternativ för 2-1-1 </b></p><ul><li style=\"font-size: 11px\">http://snomed.info/sct#77176002 (&quot;Smoker&quot;)</li><li style=\"font-size: 11px\">http://snomed.info/sct#8517006 (&quot;Ex-smoker&quot;)</li><li style=\"font-size: 11px\">http://snomed.info/sct#8392000 (&quot;Non-smoker&quot;)</li></ul><a name=\"opt-item.2-2-1\"> </a><p><b>Svarsalternativ för 2-2-1 </b></p><ul><li style=\"font-size: 11px\">Varje dag</li><li style=\"font-size: 11px\">Ibland</li><li style=\"font-size: 11px\">Aldrig</li></ul></div>"
+  },
+  "extension" : [{
+    "url" : "https://fhir.inera.se/ig/formular-r5/StructureDefinition/healthcare-facility",
+    "valueReference" : {
+      "reference" : "Organization/organization-vardenhet-exempel",
+      "display" : "Testvårdcentralen"
+    }
+  },
+  {
+    "url" : "https://fhir.inera.se/ig/formular-r5/StructureDefinition/anonymous-form",
+    "valueBoolean" : false
+  },
+  {
+    "url" : "https://fhir.inera.se/ig/formular-r5/StructureDefinition/form-mandatory",
+    "valueBoolean" : false
+  }],
+  "url" : "https://fhir.inera.se/ig/formular-r5/Questionnaire/halsodeklaration",
+  "version" : "1",
+  "versionAlgorithmString" : "integer",
+  "name" : "Halsodeklaration",
+  "title" : "Hälsodeklaration",
+  "status" : "active",
+  "date" : "2026-11-16",
+  "publisher" : "Inera AB",
+  "description" : "Besvara frågorna innan ditt besök. Svaren används som underlag vid besöket.",
+  "useContext" : [{
+    "code" : {
+      "system" : "http://terminology.hl7.org/CodeSystem/usage-context-type",
+      "code" : "topic"
+    },
+    "valueCodeableConcept" : {
+      "coding" : [{
+        "system" : "https://fhir.inera.se/ig/formular-r5/CodeSystem/formular-kategori",
+        "code" : "halsodeklaration",
+        "display" : "Hälsodeklaration"
+      }]
+    }
+  },
+  {
+    "code" : {
+      "system" : "http://terminology.hl7.org/CodeSystem/usage-context-type",
+      "code" : "jurisdiction"
+    },
+    "valueCodeableConcept" : {
+      "coding" : [{
+        "system" : "urn:iso:std:iso:3166:-2",
+        "code" : "SE-AB",
+        "display" : "Stockholms län"
+      }]
+    }
+  }],
+  "purpose" : "Hälsodeklaration inför nybesök. Svaren läses av vårdpersonal före besöket.",
+  "item" : [{
+    "linkId" : "1",
+    "text" : "Kroppsmått",
+    "type" : "group",
+    "item" : [{
+      "linkId" : "1-1",
+      "text" : "Längd och vikt",
+      "type" : "group",
+      "item" : [{
+        "linkId" : "1-1-1",
+        "code" : [{
+          "system" : "http://loinc.org",
+          "code" : "8302-2",
+          "display" : "Body height"
+        }],
+        "text" : "Hur lång är du (cm)?",
+        "type" : "decimal",
+        "required" : true
+      },
+      {
+        "linkId" : "1-1-2",
+        "code" : [{
+          "system" : "http://loinc.org",
+          "code" : "29463-7",
+          "display" : "Body weight"
+        }],
+        "text" : "Hur mycket väger du (kg)?",
+        "type" : "decimal",
+        "required" : true
+      }]
+    }]
+  },
+  {
+    "linkId" : "2",
+    "text" : "Levnadsvanor",
+    "type" : "group",
+    "item" : [{
+      "linkId" : "2-1",
+      "text" : "Tobak",
+      "type" : "group",
+      "item" : [{
+        "linkId" : "2-1-1",
+        "code" : [{
+          "system" : "http://snomed.info/sct",
+          "code" : "229819007",
+          "display" : "Tobacco use and exposure"
+        }],
+        "text" : "Röker du?",
+        "type" : "coding",
+        "required" : true,
+        "answerConstraint" : "optionsOnly",
+        "answerOption" : [{
+          "valueCoding" : {
+            "system" : "http://snomed.info/sct",
+            "code" : "77176002",
+            "display" : "Smoker"
+          }
+        },
+        {
+          "valueCoding" : {
+            "system" : "http://snomed.info/sct",
+            "code" : "8517006",
+            "display" : "Ex-smoker"
+          }
+        },
+        {
+          "valueCoding" : {
+            "system" : "http://snomed.info/sct",
+            "code" : "8392000",
+            "display" : "Non-smoker"
+          }
+        }]
+      },
+      {
+        "linkId" : "2-1-2",
+        "text" : "Hur många cigaretter röker du per dag?",
+        "type" : "integer",
+        "enableWhen" : [{
+          "question" : "2-1-1",
+          "operator" : "=",
+          "answerCoding" : {
+            "system" : "http://snomed.info/sct",
+            "code" : "77176002",
+            "display" : "Smoker"
+          }
+        }]
+      }]
+    },
+    {
+      "linkId" : "2-2",
+      "text" : "Övrigt",
+      "type" : "group",
+      "item" : [{
+        "linkId" : "2-2-1",
+        "text" : "Hur ofta tar du läkemedel?",
+        "type" : "string",
+        "required" : true,
+        "answerConstraint" : "optionsOnly",
+        "answerOption" : [{
+          "valueString" : "Varje dag"
+        },
+        {
+          "valueString" : "Ibland"
+        },
+        {
+          "valueString" : "Aldrig"
+        }]
+      },
+      {
+        "linkId" : "2-2-2",
+        "text" : "Är det något mer du vill att vi ska veta inför besöket?",
+        "type" : "text",
+        "required" : false
+      }]
+    }]
+  }]
+}

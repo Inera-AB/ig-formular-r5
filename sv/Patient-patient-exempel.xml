@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Patient xmlns="http://hl7.org/fhir">
+  <id value="patient-exempel"/>
+  <meta>
+    <profile value="https://fhir.inera.se/ig/formular-r5/StructureDefinition/formular-patient"/>
+  </meta>
+  <language value="sv"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Genererad berättande text: Patient patient-exempel</b></p><a name="patient-exempel"> </a><a name="hcpatient-exempel"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profil: <a href="StructureDefinition-formular-patient.html">Patient (spegling av SEBasePatient)</a></p></div><p style="border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;">Kalle Grankvist  Male, Födelsedatum: 1912-12-12 ( http://electronichealth.se/identifier/personnummer#191212121212)</p><hr/></div>
+  </text>
+  <identifier>
+    <system value="http://electronichealth.se/identifier/personnummer"/>
+    <value value="191212121212"/>
+  </identifier>
+  <name>
+    <family value="Grankvist"/>
+    <given value="Kalle"/>
+  </name>
+  <gender value="male"/>
+  <birthDate value="1912-12-12"/>
+</Patient>
