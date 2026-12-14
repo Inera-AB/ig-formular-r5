@@ -29,7 +29,7 @@ Description:   "Krav på det FHIR R5-API som Formulärtjänsten ska erbjuda ansl
 
 * rest.resource[0].type = #Questionnaire
 * rest.resource[=].supportedProfile = Canonical(formular-questionnaire)
-* rest.resource[=].documentation = "Formulärmallar. Vårdsystem med behörighet kan skapa och uppdatera mallar. En ändring av en publicerad mall ger en ny mallversion."
+* rest.resource[=].documentation = "Formulärmallar. Vårdsystem med behörighet kan skapa och uppdatera mallar. En ändring av en publicerad mall ger en ny mallversion. En sökning ger bara mallar som den anropande vårdenheten får använda: egna mallar och mallar som delas med vårdenheten nationellt, inom länet eller via vårdgivaren."
 * rest.resource[=].interaction[0].code = #create
 * rest.resource[=].interaction[+].code = #update
 * rest.resource[=].interaction[+].code = #read
@@ -37,7 +37,8 @@ Description:   "Krav på det FHIR R5-API som Formulärtjänsten ska erbjuda ansl
 * insert SearchParam(url, http://hl7.org/fhir/SearchParameter/CanonicalResource-url, uri, Mallens kanoniska adress.)
 * insert SearchParam(version, http://hl7.org/fhir/SearchParameter/CanonicalResource-version, token, Mallversion. Används tillsammans med url.)
 * insert SearchParam(status, http://hl7.org/fhir/SearchParameter/CanonicalResource-status, token, Publiceringsstatus.)
-* insert SearchParam(context, http://hl7.org/fhir/SearchParameter/CanonicalResource-context, token, Formulärkategori.)
+* insert SearchParam(context, http://hl7.org/fhir/SearchParameter/CanonicalResource-context, token, Formulärkategori eller delningsområde.)
+* insert SearchParam(context-type-value, http://hl7.org/fhir/SearchParameter/CanonicalResource-context-type-value, composite, Kategori eller delningsområde tillsammans med typen topic eller jurisdiction.)
 * insert SearchParam(title, http://hl7.org/fhir/SearchParameter/CanonicalResource-title, string, Mallens rubrik.)
 
 * rest.resource[+].type = #ServiceRequest

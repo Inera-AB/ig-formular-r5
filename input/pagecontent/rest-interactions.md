@@ -6,7 +6,7 @@ Alla anrop görs över HTTPS med ett åtkomstintyg, se [Säkerhet och behörighe
 |---|---|
 | `POST Questionnaire` | Skapa en mall |
 | `PUT Questionnaire/{id}` | Ändra en mall. En ändring av en publicerad mall ger en ny version |
-| `GET Questionnaire?status=active&title=…` | Söka bland publicerade mallar. Kan också sökas på `context` (kategori). `_summary=true` ger mallarna utan frågor |
+| `GET Questionnaire?status=active&title=…` | Söka bland publicerade mallar som vårdenheten får använda. Kan också sökas på kategori eller delningsområde med `context`, eller med `context-type-value` tillsammans med typen, till exempel `context-type-value=jurisdiction$urn:iso:std:iso:3166:-2|SE-AB`. `_summary=true` ger mallarna utan frågor |
 | `GET Questionnaire?url=…&version=…` | Hämta en viss mallversion |
 | `GET Questionnaire/{id}` | Läsa en mall |
 

@@ -9,4 +9,6 @@ Alias: $sct = http://snomed.info/sct
 Alias: $loinc = http://loinc.org
 Alias: $ucum = http://unitsofmeasure.org
 Alias: $usage-context-type = http://terminology.hl7.org/CodeSystem/usage-context-type
+Alias: $iso3166 = urn:iso:std:iso:3166
+Alias: $iso3166-2 = urn:iso:std:iso:3166:-2
 Alias: $formid = https://fhir.inera.se/ig/formular-r5/NamingSystem/form-id

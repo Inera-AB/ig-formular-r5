@@ -41,16 +41,30 @@ Mappningen mot tjänstekontraktet, inklusive vilka element som inte ingår i den
 * code ^short = "Kod för hela formuläret (code)"
 * code ^definition = "Kod som klassificerar formuläret som helhet, till exempel en LOINC-kod för ett standardiserat instrument. Motsvarar code (codeValue och codeSystem) på mallnivå."
 
-// ----- Kategori -----
+// ----- Kategori och delning -----
 * useContext ^slicing.discriminator.type = #value
 * useContext ^slicing.discriminator.path = "code"
 * useContext ^slicing.rules = #open
-* useContext contains formularKategori 0..1 MS
+* useContext contains
+    formularKategori 0..1 MS
+    and delningOmrade 0..* MS
+    and delningVardgivare 0..* MS
 * useContext[formularKategori] ^short = "Formulärkategori (category)"
 * useContext[formularKategori] ^definition = "Formulärets kategori. Motsvarar category. Se sidan Mappning till profiler om kodverkets status."
-* useContext[formularKategori].code = $usage-context-type#focus
+* useContext[formularKategori].code = $usage-context-type#topic
 * useContext[formularKategori].value[x] only CodeableConcept
 * useContext[formularKategori].valueCodeableConcept from FormularKategoriVS (example)
+* useContext[delningOmrade] ^short = "Område som mallen delas inom (templatePropagate)"
+* useContext[delningOmrade] ^definition = "Mallen delas inom området. SE betyder att mallen delas nationellt. Ett län anges med sin kod enligt ISO 3166-2, till exempel SE-AB. Motsvarar templatePropagate med propagate = true: utan countycodes blir det SE, och varje länskod i countycodes blir ett län. En mall som delas nationellt avgränsas inte till län (regeln formular-q-3)."
+* useContext[delningOmrade].code = $usage-context-type#jurisdiction
+* useContext[delningOmrade].value[x] only CodeableConcept
+* useContext[delningOmrade].valueCodeableConcept from FormularDelningsomradeVS (required)
+* useContext[delningVardgivare] ^short = "Vårdgivare som mallen delas med (careProviders i Formulärmotorns API)"
+* useContext[delningVardgivare] ^definition = "Vårdgivare som mallen delas med, angiven med HSA-id. Referensen får vara logisk, som i extensionen healthcare-facility. Delning med vårdgivare finns i Formulärmotorns API (careProviders) men inte i tjänstekontraktet."
+* useContext[delningVardgivare].code = FormularKontexttypCS#vardgivare
+* useContext[delningVardgivare].value[x] only Reference(IneraFormularOrganization)
+* useContext[delningVardgivare].valueReference obeys formular-1
+* obeys formular-q-3
 
 // ----- Extensions -----
 * extension contains
@@ -91,6 +105,11 @@ Description: "Mallversionen ska vara ett heltal, eftersom templateVersion är et
 Expression: "matches('^[0-9]+$')"
 Severity: #error
 
+Invariant: formular-q-3
+Description: "En mall som delas nationellt (SE) ska inte också avgränsas till län."
+Expression: "useContext.where(code.code = 'jurisdiction' and value.ofType(CodeableConcept).coding.where(system = 'urn:iso:std:iso:3166' and code = 'SE').exists()).exists() implies useContext.where(code.code = 'jurisdiction' and value.ofType(CodeableConcept).coding.where(system = 'urn:iso:std:iso:3166:-2').exists()).empty()"
+Severity: #error
+
 Invariant: formular-q-1
 Description: "Ett svarsalternativ av typen Coding ska ha system."
 Expression: "value.ofType(Coding).exists() implies value.ofType(Coding).system.exists()"
@@ -111,6 +130,7 @@ Title: "forminteraction 2.1 — FormTemplateType"
 * status -> "publishStatus"
 * code -> "code"
 * useContext[formularKategori] -> "category"
+* useContext[delningOmrade] -> "templatePropagate (propagate, countycodes)"
 * extension[anonymousForm] -> "anonymousForm"
 * extension[formMandatory] -> "mandatory"
 * extension[healthcareFacility] -> "healthCareFacilityUnit"

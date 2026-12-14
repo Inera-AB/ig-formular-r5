@@ -79,7 +79,8 @@ Ett `Coding` ska alltid ha `system`. Kodsystem som anges med OID i tjänstekontr
 | Kodverk | Används i | Status |
 |---|---|---|
 | [Formulärkategori](CodeSystem-formular-kategori.html) | `Questionnaire.useContext`, bindning med styrkan `example` | Exempel. Det finns inget fastställt kodverk för formulärkategori |
-| [Formulärmallens förvaltningsnivå](CodeSystem-formular-malltyp.html) | Binds inte | Förslag för att underlätta delning av mallar mellan vårdgivare |
+| [Delningsområde för formulärmallar](ValueSet-formular-delningsomrade.html) | `Questionnaire.useContext` med typen `jurisdiction`, bindning med styrkan `required` | Sverige enligt ISO 3166 och länen enligt ISO 3166-2 |
+| [Typ av användningskontext för formulärmallar](CodeSystem-formular-kontexttyp.html) | `Questionnaire.useContext.code` | Koden `vardgivare`, för delning med vårdgivare. HL7:s kodverk `usage-context-type` har ingen sådan typ |
 
 Övriga kodverk är internationella eller nationella och används med sina egna adresser: SNOMED CT, LOINC och UCUM för koder på frågor och svar, och HL7:s `questionnaire-item-control` för hur en fråga ska visas.
 

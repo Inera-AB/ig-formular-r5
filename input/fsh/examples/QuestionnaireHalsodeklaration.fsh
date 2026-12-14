@@ -18,8 +18,10 @@ Description: "Exempel på formulärmall: hälsodeklaration inför besök. Två s
 * extension[formMandatory].valueBoolean = false
 * extension[healthcareFacility].valueReference = Reference(organization-vardenhet-exempel)
 * extension[healthcareFacility].valueReference.display = "Testvårdcentralen"
-* useContext[formularKategori].code = $usage-context-type#focus
+* useContext[formularKategori].code = $usage-context-type#topic
 * useContext[formularKategori].valueCodeableConcept = FormularKategoriCS#halsodeklaration "Hälsodeklaration"
+* useContext[delningOmrade].code = $usage-context-type#jurisdiction
+* useContext[delningOmrade].valueCodeableConcept = $iso3166-2#SE-AB "Stockholms län"
 
 // Sida 1
 * item[0].linkId = "1"

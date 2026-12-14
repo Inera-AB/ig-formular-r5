@@ -20,20 +20,39 @@ Description: "Exempel på formulärkategorier. Bindningen i profilen formular-qu
 * ^experimental = true
 * include codes from system FormularKategoriCS
 
-CodeSystem: FormularMalltypCS
-Id: formular-malltyp
-Title: "Formulärmallens förvaltningsnivå"
-Description: "Anger på vilken nivå en formulärmall förvaltas och därmed vilka som kan återanvända den: nationellt, regionalt eller lokalt. Syftet är att underlätta delning av mallar mellan vårdgivare. Kodverket är inte nationellt fastställt och binds inte av någon profil i den här versionen."
+CodeSystem: FormularKontexttypCS
+Id: formular-kontexttyp
+Title: "Typ av användningskontext för formulärmallar"
+Description: "Typer av användningskontext som formulärmallar behöver men som saknas i HL7:s kodverk usage-context-type. Används i Questionnaire.useContext.code."
 * ^caseSensitive = true
-* ^experimental = true
+* ^experimental = false
 * ^content = #complete
-* #nationell "Nationell mall" "Mallen förvaltas nationellt och kan användas av alla vårdgivare."
-* #regional "Regional mall" "Mallen förvaltas av en region och kan användas av vårdgivare inom regionen."
-* #lokal "Lokal mall" "Mallen förvaltas av en enskild vårdgivare eller vårdenhet och används där."
+* #vardgivare "Vårdgivare" "Vårdgivare som formulärmallen delas med. Värdet är en referens till vårdgivaren."
 
-ValueSet: FormularMalltypVS
-Id: formular-malltyp
-Title: "Värdemängd för formulärmallens förvaltningsnivå"
-Description: "Alla koder i kodsystemet Formulärmallens förvaltningsnivå."
-* ^experimental = true
-* include codes from system FormularMalltypCS
+ValueSet: FormularDelningsomradeVS
+Id: formular-delningsomrade
+Title: "Delningsområde för formulärmallar"
+Description: "Områden som en formulärmall kan delas inom: hela Sverige (SE enligt ISO 3166) eller ett län (enligt ISO 3166-2). Motsvarar templatePropagate i tjänstekontraktet, som anger länen med koder enligt ISO 3166-2:SE."
+* ^experimental = false
+* $iso3166#SE
+* $iso3166-2#SE-AB "Stockholms län"
+* $iso3166-2#SE-AC "Västerbottens län"
+* $iso3166-2#SE-BD "Norrbottens län"
+* $iso3166-2#SE-C "Uppsala län"
+* $iso3166-2#SE-D "Södermanlands län"
+* $iso3166-2#SE-E "Östergötlands län"
+* $iso3166-2#SE-F "Jönköpings län"
+* $iso3166-2#SE-G "Kronobergs län"
+* $iso3166-2#SE-H "Kalmar län"
+* $iso3166-2#SE-I "Gotlands län"
+* $iso3166-2#SE-K "Blekinge län"
+* $iso3166-2#SE-M "Skåne län"
+* $iso3166-2#SE-N "Hallands län"
+* $iso3166-2#SE-O "Västra Götalands län"
+* $iso3166-2#SE-S "Värmlands län"
+* $iso3166-2#SE-T "Örebro län"
+* $iso3166-2#SE-U "Västmanlands län"
+* $iso3166-2#SE-W "Dalarnas län"
+* $iso3166-2#SE-X "Gävleborgs län"
+* $iso3166-2#SE-Y "Västernorrlands län"
+* $iso3166-2#SE-Z "Jämtlands län"

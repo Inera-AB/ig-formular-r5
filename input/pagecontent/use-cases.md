@@ -8,11 +8,15 @@ Användningsfallen beskriver vad ett vårdsystem gör mot Formulärtjänsten. Ak
 
 Ett vårdsystem med behörighet skapar en mall med `POST Questionnaire`. Formulärtjänsten kontrollerar mallen mot profilen [formular-questionnaire](StructureDefinition-formular-questionnaire.html) och sparar den. En ändring av en publicerad mall görs med `PUT Questionnaire/{id}` och ger en ny mallversion.
 
+Mallen kan delas nationellt, inom ett eller flera län eller med vissa vårdgivare. Delningen anges i `useContext`, se D-12 på sidan [Mappning mot forminteraction 2.1](mapping-forminteraction.html#designbeslut).
+
 Motsvarar `SaveFormTemplate`.
 
 ### Hitta och hämta formulärmall
 
 Vårdsystemet söker bland publicerade mallar, till exempel med `GET Questionnaire?status=active&title=hälsodeklaration`, och hämtar den mallversion som ska användas med `GET Questionnaire?url=…&version=…`. Mallens `url` och `version` används sedan i utskicket.
+
+Sökningen ger bara mallar som vårdenheten får använda: vårdenhetens egna mallar och mallar som delas nationellt, inom länet eller med vårdgivaren.
 
 Motsvarar `GetFormTemplates` och `GetFormTemplate`.
 

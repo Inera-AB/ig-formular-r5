@@ -34,7 +34,7 @@ QuestionnaireResponse (formulärsvar)  ← FormType
 | Interaktion | Version | FHIR | Kommentar |
 |---|---|---|---|
 | SaveFormTemplate | 2.1 | `POST`/`PUT Questionnaire` | En ändring av en publicerad mall ger en ny mallversion |
-| GetFormTemplates | 2.0 | `GET Questionnaire?…` | `_summary` eller `_elements` ger en kort mallbeskrivning |
+| GetFormTemplates | 2.0 | `GET Questionnaire?…` | `_summary` eller `_elements` ger en kort mallbeskrivning. Svaret innehåller bara mallar som vårdenheten får använda. Se D-12 |
 | GetFormTemplate | 2.1 | `GET Questionnaire/{id}` eller `?url=…&version=…` | |
 | CreateFormRequest | 2.0 | `POST ServiceRequest` | Flera begäran i ett anrop blir flera ServiceRequest |
 | GetForms | 2.0 | `GET ServiceRequest?…`, `GET QuestionnaireResponse?…` | |
@@ -68,7 +68,8 @@ QuestionnaireResponse (formulärsvar)  ← FormType
 | formCompleteText | 0..1 | Ingår inte | Se D-08 |
 | media | 0..1 | Ingår inte | Se D-08 |
 | minNumberOfPages, maxNumberOfPages, minNumberOfQuestions, maxNumberOfQuestions | 1..1 | Ingår inte | Följer av mallens struktur. Se D-08 |
-| templatePropagate | 0..1 | Ingår inte | Se D-08 |
+| templatePropagate | 0..1 | `useContext[delningOmrade]` | Se D-12 och konverteringsreglerna |
+| (Formulärmotorns API) careProviders | – | `useContext[delningVardgivare]` | Finns inte i tjänstekontraktet. Se D-12 |
 | calculationFormulas | 0..* | Ingår inte | Se D-08 |
 
 **TemplatePageType, TemplateQuestionBlockType** → `Questionnaire.item` med `type = group`
@@ -163,6 +164,7 @@ QuestionnaireResponse (formulärsvar)  ← FormType
 
 - **Datum och tid.** Tjänstekontraktet anger `YYYYMMDD` och `YYYYMMDDThhmmss` i svensk lokal tid. FHIR anger alltid tidszon, `+01:00` eller `+02:00`.
 - **Mallversion.** `templateVersion` är ett heltal. I FHIR är `version` en sträng som ska innehålla heltalet, till exempel `1`. Profilen kontrollerar det med regeln `formular-q-2`. Exempelmallen anger också `versionAlgorithmString` = `integer`, så att versionerna jämförs som tal.
+- **Malldelning.** Saknas `templatePropagate`, eller är `propagate` false, anges ingen delning. Är `propagate` true utan `countycodes` blir det en `useContext[delningOmrade]` med `urn:iso:std:iso:3166#SE`. Med `countycodes` blir varje länskod en `useContext[delningOmrade]` med koden i `urn:iso:std:iso:3166:-2`. Åt andra hållet ger `SE` eller ett län `propagate` = true, och länen blir `countycodes`.
 - **Text.** Beskrivningar i tjänstekontraktet kan innehålla DocBook. I FHIR anges de som markdown.
 - **Kodsystem.** `codeSystem` som är en OID anges som `urn:oid:<OID>`, om kodsystemet inte har en känd FHIR-adress.
 
@@ -176,7 +178,7 @@ QuestionnaireResponse (formulärsvar)  ← FormType
 
 **D-04 Mallens egenskaper som extensions.** `anonymousForm`, `mandatory` och `healthCareFacilityUnit` har ingen motsvarighet i `Questionnaire` eller i registrerade HL7-extensions. `healthcare-facility` tillåter en logisk referens med HSA-id, eftersom det inte finns något nationellt FHIR-register över vårdenheter.
 
-**D-05 Kategori i useContext.** Kategorin anger vad formuläret används till, och `useContext` med `focus` är avsett för det. Kardinaliteten är 0..1 och bindningen har styrkan `example`, eftersom det inte finns något fastställt kodverk.
+**D-05 Kategori i useContext.** Kategorin delar in mallarna så att de kan filtreras och sökas. Det är vad `useContext` med typen `topic` är avsett för. Typen `focus` passar inte, eftersom den anger det kliniska begrepp som mallen handlar om, till exempel en sjukdom. Kardinaliteten är 0..1 och bindningen har styrkan `example`, eftersom det inte finns något fastställt kodverk.
 
 **D-06 Svarsalternativ med och utan kod.** Ett svarsalternativ med kod blir `valueCoding`, så att koden följer med till svaret. Ett svarsalternativ utan kod blir `valueString`, eftersom ett `Coding` utan `system` inte kan tolkas och en egen kod för alternativets nummer inte tillför något utanför mallen. Har ett av svarsalternativen på en fråga kod ska alla ha det. `answerAlternativeNumber` mappas inte, eftersom alternativet identifieras av sin kod eller sin text.
 
@@ -192,6 +194,8 @@ Beräkningar ingår inte heller, varken formlerna (`calculationFormulas`), till 
 
 **D-11 PENDING_COMPLETION blir in-progress.** `QuestionnaireResponse.status` har ingen kod för ett svar som är ifyllt men inte inskickat. `PENDING_COMPLETION` blir därför `in-progress`, precis som `ONGOING`. Skillnaden visas inte i FHIR-gränssnittet, och ingen extension används för den. Den finns kvar i Formulärtjänsten.
 
+**D-12 Malldelning i useContext.** Delningen anger var mallen får användas. I R5 ska `useContext` med typen `jurisdiction` användas för det, i stället för det utfasade elementet `Questionnaire.jurisdiction`. Nationell delning anges med Sverige (`SE` enligt ISO 3166) och delning inom ett län med länets kod enligt ISO 3166-2, samma koder som i `countycodes`. Formulärmotorns API kan också dela en mall med vissa vårdgivare (`careProviders`), vilket tjänstekontraktet inte kan. HL7:s kodverk `usage-context-type` har ingen typ för det, så IG:n har en egen kod, [vardgivare](CodeSystem-formular-kontexttyp.html), och vårdgivaren anges med HSA-id. Delning med vårdgivare förutsätter att FHIR-gränssnittet använder motorns API. Det är Formulärtjänsten som avgör vilka mallar en vårdenhet erbjuds: en sökning ger vårdenhetens egna mallar och de mallar som delas med den. Se TK-007 och TK-008.
+
 ### PDL och Spärr
 
 Formulärtjänsten är en verksamhetstjänst som lagrar formulärsvar för den vårdgivare som har skickat formuläret. IG:n innehåller inga element för Spärr eller samtycke och använder inte `Provenance`. Vilken vårdenhet ett svar hör till framgår av utskickets `requester`. Om åtkomst till svar behöver begränsas utifrån PDL är en öppen fråga, se TK-006.
@@ -206,3 +210,5 @@ Formulärtjänsten är en verksamhetstjänst som lagrar formulärsvar för den v
 | TK-004 | Behövs `healthcare_CareGiver`, `healthcare_MedUnit` och `healthcare_systemID`? Vårdgivaren kan i så fall anges med `Organization.partOf` på vårdenheten |
 | TK-005 | Ett svar på ett formulär som invånaren själv har startat har inget utskick. Vilken vårdenhet hör svaret då till, mallens `healthcare-facility`? |
 | TK-006 | Behöver åtkomsten till formulärsvar begränsas utifrån PDL, och i så fall hur? |
+| TK-007 | Hur samverkar län och vårdgivare när Formulärmotorn delar en mall: erbjuds mallen den som omfattas av något av dem, eller bara den som omfattas av båda? Kan en mall också delas med enskilda vårdenheter? |
+| TK-008 | Hur anger ett vårdsystem som är anslutet för flera vårdenheter vilken vårdenhet som söker mallar? I tjänstekontraktet anges den med `healthcare_facility_CareUnit` i GetFormTemplates |
